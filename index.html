@@ -147,12 +147,11 @@ section article:nth-of-type(even){padding:42px 24px 26px}
 .contact-links a{font-family:'Pixelify Sans',monospace;font-size:20px}
 @media(max-width:600px){section article,section article:nth-of-type(even),#music article:last-of-type{padding:38px 12px 18px}section h2{font-size:38px}.links a{font-size:12px}}
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet"><style>section h2,section h3,.contact-card h2,.contact-links a,.links a{font-family:Arial,Helvetica,sans-serif}.contact-links a{text-transform:uppercase}</style><style>section h2,section h3,.contact-card h2,.contact-links a,.links a{font-family:'Golos Text',Arial,sans-serif!important;font-weight:500;letter-spacing:-.035em}section h2{font-weight:500}section h3{font-weight:500}.id h1{font-family:'Golos Text',Arial,sans-serif;font-size:clamp(19px,3.4vw,32px);line-height:1.05;letter-spacing:-.04em}.contact-links a{font-size:14px;letter-spacing:1px}.ticker,section h2:before{font-family:'Pixelify Sans',monospace;font-size:12px;letter-spacing:1px}.links a{font-size:13px;letter-spacing:.02em}.case-number,.id:before,.contact-card:before{font-family:'Pixelify Sans',monospace;font-size:12px}@media(max-width:600px){.id h1{font-size:19px}.links a{font-size:10px}}</style><style>body h1,body h2,body h3,body .links a,body .contact-links a{font-family:Arial,Helvetica,sans-serif!important;font-weight:400!important;letter-spacing:-.025em}body section h2{font-size:clamp(32px,5vw,64px)}body section h3{font-size:clamp(23px,3vw,38px)}body #production article:first-of-type h3{font-size:clamp(32px,5vw,64px)}body .id h1{font-size:clamp(19px,3vw,30px)}body .contact-links a{font-weight:600!important;letter-spacing:1px}</style><style>.screen.video-screen{display:block;position:relative;overflow:hidden;padding:0;aspect-ratio:16/9}.screen.video-screen:before,.screen.video-screen:after{display:none}.video-screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.video-source{display:inline-block;font-size:11px;margin-top:5px;color:inherit}</style><style>.video-cover{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:#111;cursor:pointer}.video-cover img{width:100%;height:100%;object-fit:cover;display:block}.video-cover b{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#c21e40;color:white;padding:8px 14px;font-size:18px;box-shadow:3px 3px 0 #fff}</style><style>.a4-short{margin-top:24px;max-width:210px}.short-tile .screen.video-screen{aspect-ratio:9/16}.short-tile .video-cover img{object-fit:contain}.short-likes{display:block}.a4-casting{border-top:2px dashed #c21e40;margin-top:32px;padding-top:24px}.a4-casting h4{font:400 clamp(23px,3vw,38px) Arial,sans-serif;margin:8px 0 20px}.casting-tiles{align-items:start}.casting-tiles .short-tile{max-width:190px;width:100%;justify-self:center}</style><style>.a4-executive{margin-top:28px;margin-bottom:16px}.a4-executive h4,.a4-casting h4{font:400 clamp(23px,3vw,38px)/1.15 Arial,Helvetica,sans-serif;letter-spacing:-.025em;margin:8px 0 12px}.a4-executive .a4-period{margin:0;font-size:14px}</style><style>.a4-executive h4,.a4-casting h4{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}.a4-executive h4 .a4-period,.a4-casting h4 .a4-period{font:400 14px Arial,sans-serif;letter-spacing:0;white-space:nowrap}</style><style>.screen.reel-screen{aspect-ratio:9/16}.reel-screen iframe{width:100%;height:100%}</style><style>.reel-screen img{width:100%;height:100%;object-fit:contain}.reel-screen>span{position:absolute;bottom:0;left:0;background:white;padding:6px}</style><style>.reel-screen .reel-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#c21e40;color:white;padding:8px 14px}.reel-screen img{object-fit:cover}</style><style>
-#production .a4-photo-grid{
+#production .a4-intro{
   display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-template-columns:minmax(0,1fr) clamp(150px,17vw,184px);
+  align-items:start;
   gap:clamp(12px,3vw,26px);
-  max-width:650px;
-  margin:24px auto 32px;
 }
 #production .a4-photo{
   margin:0;
@@ -160,7 +159,6 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   background:#FFD9E7;
   box-shadow:5px 5px 0 #C21E4040;
 }
-#production .a4-photo:nth-child(2){background:#F2EFE9}
 #production .a4-photo-caption{
   display:flex;
   align-items:center;
@@ -186,8 +184,9 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   margin:6px;
   border:1px solid #C21E40;
 }
-@media(max-width:420px){
-  #production .a4-photo-grid{grid-template-columns:minmax(0,1fr);max-width:320px}
+@media(max-width:600px){
+  #production .a4-intro{grid-template-columns:minmax(0,1fr)}
+  #production .a4-photo{width:min(100%,150px)}
 }
 </style><style>
 .a4-expedition {
@@ -310,15 +309,13 @@ section article:nth-of-type(even){padding:42px 24px 26px}
       </div>
     </div>
   </div>
-</section><div class="ticker" aria-hidden="true"><div>PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; </div></div><section id="production"><h2>Продакшн</h2><article><div class="case-number">PROJECT / 01</div><h3>A4 PRODUCTION</h3><p>YouTube канал А4 (Влад Бумага). Топ-15 в мире, 90+ млн подписчиков, лидер развлекательного контента СНГ.</p><div class="a4-executive"><h4>Исполнительный продюсер <span class="a4-period">06.2024 – 09.2025</span></h4></div>
-<div class="a4-photo-grid" role="group" aria-label="За кадром A4 PRODUCTION">
+</section><div class="ticker" aria-hidden="true"><div>PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; </div></div><section id="production"><h2>Продакшн</h2><article><div class="case-number">PROJECT / 01</div><div class="a4-intro">
+  <div>
+    <h3>A4 PRODUCTION</h3><p>YouTube канал А4 (Влад Бумага). Топ-15 в мире, 90+ млн подписчиков, лидер развлекательного контента СНГ.</p><div class="a4-executive"><h4>Исполнительный продюсер <span class="a4-period">06.2024 – 09.2025</span></h4></div>
+  </div>
   <figure class="a4-photo">
     <figcaption class="a4-photo-caption">На съёмочной площадке</figcaption>
     <img src="a4-set.jpg" width="720" height="960" loading="lazy" decoding="async" alt="Алиса с биглем на фоне грузовика A4">
-  </figure>
-  <figure class="a4-photo">
-    <figcaption class="a4-photo-caption">Образ из упаковок чипсов</figcaption>
-    <img src="a4-chips.jpg" width="720" height="960" loading="lazy" decoding="async" alt="Алиса в худи A4 PRODUCTION и куртке из упаковок чипсов">
   </figure>
 </div><div class="tiles "><div class="tile"><div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: Популярный ролик" data-video="XQa2s0lVYtg"><img src="https://i.ytimg.com/vi/XQa2s0lVYtg/hqdefault.jpg" alt="Популярный ролик" loading="lazy"><b aria-hidden="true">▶</b></button></div><span>Популярный ролик</span><a class="video-source" href="https://youtu.be/XQa2s0lVYtg" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div><div class="tile"><div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: 150+ человек на площадке" data-video="KuN1npjDwSw"><img src="https://i.ytimg.com/vi/KuN1npjDwSw/hqdefault.jpg" alt="150+ человек на площадке" loading="lazy"><b aria-hidden="true">▶</b></button></div><span>150+ человек на площадке</span><a class="video-source" href="https://youtu.be/KuN1npjDwSw" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
 <div class="a4-expedition" role="group" aria-labelledby="a4-expedition-title">
