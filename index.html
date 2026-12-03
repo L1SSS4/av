@@ -37,17 +37,24 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   white-space:nowrap;
 }
 #education .education-windows{
-  width:min(100%,560px);
+  display:grid;
+  grid-template-columns:minmax(280px,1fr) clamp(26px,4vw,48px) minmax(280px,1fr);
+  width:min(100%,1168px);
   margin-inline:auto;
-  container-type:inline-size;
+  padding:0 10px 12px 0;
+  overflow-x:auto;
 }
 #education .education-window{
-  --cut:clamp(5px,2cqi,12px);
+  display:grid;
+  container-type:inline-size;
+  --cut:10px;
   --step:calc(var(--cut) / 2);
   --outline:polygon(var(--cut) 0,calc(100% - var(--cut)) 0,calc(100% - var(--cut)) var(--step),calc(100% - var(--step)) var(--step),calc(100% - var(--step)) var(--cut),100% var(--cut),100% calc(100% - var(--cut)),calc(100% - var(--step)) calc(100% - var(--cut)),calc(100% - var(--step)) calc(100% - var(--step)),calc(100% - var(--cut)) calc(100% - var(--step)),calc(100% - var(--cut)) 100%,var(--cut) 100%,var(--cut) calc(100% - var(--step)),var(--step) calc(100% - var(--step)),var(--step) calc(100% - var(--cut)),0 calc(100% - var(--cut)),0 var(--cut),var(--step) var(--cut),var(--step) var(--step),var(--cut) var(--step));
-  filter:drop-shadow(clamp(4px,1.5cqi,9px) clamp(4px,1.5cqi,9px) 0 #C21E4050);
+  filter:drop-shadow(7px 7px 0 #C21E4050);
 }
 #education .education-frame{
+  display:grid;
+  grid-template-rows:auto 1fr;
   background:#C21E40;
   padding:0 2px 2px;
   clip-path:var(--outline);
@@ -82,7 +89,6 @@ section article:nth-of-type(even){padding:42px 24px 26px}
 #education .education-window:last-child .education-card-content{
   background:#F2EFE9;
   grid-template-columns:37% minmax(0,1fr);
-  min-height:19cqi;
 }
 #education .education-abbr{
   place-self:center;
@@ -118,24 +124,24 @@ section article:nth-of-type(even){padding:42px 24px 26px}
 }
 #education .education-connector{
   position:relative;
-  margin:clamp(5px,2cqi,12px) auto;
-  width:0;
-  height:clamp(23px,7.3cqi,44px);
-  border-left:2px dotted #C21E40;
+  align-self:center;
+  height:0;
+  margin-inline:4px;
+  border-top:2px dotted #C21E40;
 }
 #education .education-connector::before,
 #education .education-connector::after{
   content:"";
   position:absolute;
-  left:-1px;
-  transform:translateX(-50%);
-  width:clamp(5px,1.7cqi,10px);
+  top:-1px;
+  transform:translateY(-50%);
+  width:7px;
   aspect-ratio:1;
   background:#FFF1F6;
   border:1px solid #C21E40;
 }
-#education .education-connector::before{top:-1px}
-#education .education-connector::after{bottom:-1px}
+#education .education-connector::before{left:-1px}
+#education .education-connector::after{right:-1px}
 .tile span{font-family:'Golos Text',Arial,sans-serif;font-size:13px;line-height:1.4}
 .screen,#production .screen,#music .screen,#marketing .screen{border:2px solid currentColor;box-shadow:4px 4px 0 #d59eaf;clip-path:polygon(0 6px,6px 6px,6px 0,calc(100% - 6px) 0,calc(100% - 6px) 6px,100% 6px,100% calc(100% - 6px),calc(100% - 6px) calc(100% - 6px),calc(100% - 6px) 100%,6px 100%,6px calc(100% - 6px),0 calc(100% - 6px))}
 .contact-links a{font-family:'Pixelify Sans',monospace;font-size:20px}
