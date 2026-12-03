@@ -23,8 +23,10 @@ section article:nth-of-type(even){padding:42px 24px 26px}
 #marketing article:before{content:"▥  CASE FILE";background:#f8d6e2;color:#30242c}
 #marketing article:after{color:#30242c}
 #education{
-  background:#F2EFE9;
-  padding:clamp(28px,5vw,52px) 20px;
+  background-color:#FFF1F6;
+  background-image:radial-gradient(#efb9ca 1px,transparent 1px);
+  background-size:16px 16px;
+  padding:clamp(34px,5vw,56px) 20px;
 }
 #education .education-heading{
   position:absolute;
@@ -35,7 +37,7 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   white-space:nowrap;
 }
 #education .education-windows{
-  width:min(100%,600px);
+  width:min(100%,560px);
   margin-inline:auto;
   container-type:inline-size;
 }
@@ -43,7 +45,7 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   --cut:clamp(5px,2cqi,12px);
   --step:calc(var(--cut) / 2);
   --outline:polygon(var(--cut) 0,calc(100% - var(--cut)) 0,calc(100% - var(--cut)) var(--step),calc(100% - var(--step)) var(--step),calc(100% - var(--step)) var(--cut),100% var(--cut),100% calc(100% - var(--cut)),calc(100% - var(--step)) calc(100% - var(--cut)),calc(100% - var(--step)) calc(100% - var(--step)),calc(100% - var(--cut)) calc(100% - var(--step)),calc(100% - var(--cut)) 100%,var(--cut) 100%,var(--cut) calc(100% - var(--step)),var(--step) calc(100% - var(--step)),var(--step) calc(100% - var(--cut)),0 calc(100% - var(--cut)),0 var(--cut),var(--step) var(--cut),var(--step) var(--step),var(--cut) var(--step));
-  filter:drop-shadow(clamp(4px,1.5cqi,9px) clamp(4px,1.5cqi,9px) 0 #C21E4040);
+  filter:drop-shadow(clamp(4px,1.5cqi,9px) clamp(4px,1.5cqi,9px) 0 #C21E4050);
 }
 #education .education-frame{
   background:#C21E40;
@@ -65,7 +67,7 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   background:currentColor;
 }
 #education .education-close{
-  font:700 clamp(16px,4.6cqi,27px)/1 monospace;
+  font:700 clamp(16px,4.6cqi,27px)/1 'Pixelify Sans',monospace;
 }
 #education .education-card-content{
   display:grid;
@@ -100,7 +102,7 @@ section article:nth-of-type(even){padding:42px 24px 26px}
 }
 #education .education-detail h3{
   margin:0;
-  font-weight:700!important;
+  font-weight:500!important;
   font-size:clamp(11px,3.23cqi,19px);
   line-height:1.12;
   letter-spacing:-.025em;
@@ -129,7 +131,7 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   transform:translateX(-50%);
   width:clamp(5px,1.7cqi,10px);
   aspect-ratio:1;
-  background:#F2EFE9;
+  background:#FFF1F6;
   border:1px solid #C21E40;
 }
 #education .education-connector::before{top:-1px}
