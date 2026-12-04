@@ -163,16 +163,14 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   font-size: 15px;
 }
 #production .a4-executive-details {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-  gap: 12px;
-  margin: 18px 0 24px;
+  margin: 14px 0 24px;
 }
 #production .a4-executive-details > div {
-  padding: 14px;
-  border: 1px solid var(--red);
-  background: #fff0f4;
-  box-shadow: 2px 2px 0 var(--pink);
+  border-top: 1px solid var(--pink);
+  padding: 14px 0 4px;
+}
+#production .a4-executive-details > div + div {
+  margin-top: 14px;
 }
 #production .a4-executive-details p {
   margin: 8px 0 0;
