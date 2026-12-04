@@ -156,6 +156,47 @@ section article:nth-of-type(even){padding:42px 24px 26px}
 #production .a4-intro-achievements li + li { margin-top: 6px; }
 #production .a4-intro-achievements li::marker,
 #production .a4-intro-achievements strong { color: var(--red); }
+
+#production .a4-executive h5 {
+  margin: 0;
+  color: var(--red);
+  font-size: 15px;
+}
+#production .a4-executive-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 12px;
+  margin: 18px 0 24px;
+}
+#production .a4-executive-details > div {
+  padding: 14px;
+  border: 1px solid var(--red);
+  background: #fff0f4;
+  box-shadow: 2px 2px 0 var(--pink);
+}
+#production .a4-executive-details p {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+#production .a4-executive-partners {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  margin: 12px 0 0;
+  list-style: none;
+}
+#production .a4-executive-partners li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px;
+  background: #fffaf5;
+  border: 1px solid var(--pink);
+  font-size: 13px;
+}
+#production .a4-executive-partners img { object-fit: contain; }
+#production .a4-executive > .tiles { margin-top: 12px; }
 #production .a4-intro{
   display:grid;
   grid-template-columns:minmax(0,1fr) clamp(150px,17vw,184px);
@@ -167,24 +208,6 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   border:2px solid #C21E40;
   background:#FFD9E7;
   box-shadow:5px 5px 0 #C21E4040;
-}
-#production .a4-photo-caption{
-  display:flex;
-  align-items:center;
-  gap:8px;
-  min-height:32px;
-  padding:4px 8px;
-  background:#C21E40;
-  color:#FFF1F6;
-  font:500 13px/1.2 'Pixelify Sans',Arial,sans-serif;
-}
-#production .a4-photo-caption::before{
-  content:"";
-  flex:0 0 5px;
-  height:5px;
-  background:currentColor;
-  box-shadow:8px 0 currentColor;
-  margin-right:8px;
 }
 #production .a4-photo img{
   display:block;
@@ -446,7 +469,6 @@ section article:nth-of-type(even){padding:42px 24px 26px}
     </ul>
   </div>
   <figure class="a4-photo">
-    <figcaption class="a4-photo-caption">На съёмочной площадке</figcaption>
     <img src="a4-set.jpg" width="720" height="960" loading="lazy" decoding="async" alt="Алиса с биглем на фоне грузовика A4">
   </figure>
 </div>
@@ -502,8 +524,31 @@ section article:nth-of-type(even){padding:42px 24px 26px}
     </div>
   </div>
 </div>
-<div class="a4-executive"><h4>Исполнительный продюсер <span class="a4-period">06.2024 – 09.2025</span></h4></div>
-<div class="tiles "><div class="tile"><div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: Популярный ролик" data-video="XQa2s0lVYtg"><img src="https://i.ytimg.com/vi/XQa2s0lVYtg/hqdefault.jpg" alt="Популярный ролик" loading="lazy"><b aria-hidden="true">▶</b></button></div><span>Популярный ролик</span><a class="video-source" href="https://youtu.be/XQa2s0lVYtg" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div><div class="tile"><div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: 150+ человек на площадке" data-video="KuN1npjDwSw"><img src="https://i.ytimg.com/vi/KuN1npjDwSw/hqdefault.jpg" alt="150+ человек на площадке" loading="lazy"><b aria-hidden="true">▶</b></button></div><span>150+ человек на площадке</span><a class="video-source" href="https://youtu.be/KuN1npjDwSw" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+<div class="a4-executive"><h4>Исполнительный продюсер <span class="a4-period">06.2024 – 09.2025</span></h4>
+  <div class="a4-executive-details">
+    <div>
+      <h5>Локации и согласования</h5>
+      <p>Организация съёмок на крупных объектах и взаимодействие с государственными учреждениями и ведомствами.</p>
+      <p>ВТБ Арена, Дептранс, школы, цирк, музеи, ТРЦ и отели.</p>
+    </div>
+    <div>
+      <h5>Партнёрские сделки</h5>
+      <p>Переговоры и заключение партнёрских сделок с крупными компаниями.</p>
+      <ul class="a4-executive-partners">
+        <li><img src="https://rskrf.ru/upload/iblock/1d8/e4lap9equhgs2juzr5rraw7xm880kudr.png" width="22" height="22" alt="" referrerpolicy="no-referrer"> Магнит</li>
+        <li><img src="https://seeklogo.com/images/B/burger-king-new-2021-logo-F43BDE45C7-seeklogo.com.png" width="22" height="22" alt="" referrerpolicy="no-referrer"> Burger King</li>
+        <li><img src="https://fcdynamo.ru/cdn/dynamo/team/9/329e75a1-1148-41d2-b269-62e0cf9785af/828617.png" width="22" height="22" alt="" referrerpolicy="no-referrer"> Динамо</li>
+      </ul>
+    </div>
+    <div>
+      <h5>Съёмки повышенной сложности</h5>
+      <p>Организация технически сложных съёмок в условиях повышенного риска и обеспечение безопасности съёмочного процесса.</p>
+      <p>Работа с каскадёрами, спецэффектами, пиротехникой и спецтехникой. Взаимодействие с медицинскими и пожарными службами, МЧС.</p>
+    </div>
+  </div>
+  <h5>Избранные проекты</h5>
+  <div class="tiles "><div class="tile"><div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: Популярный ролик" data-video="XQa2s0lVYtg"><img src="https://i.ytimg.com/vi/XQa2s0lVYtg/hqdefault.jpg" alt="Популярный ролик" loading="lazy"><b aria-hidden="true">▶</b></button></div><span>Популярный ролик</span><a class="video-source" href="https://youtu.be/XQa2s0lVYtg" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div><div class="tile"><div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: 150+ человек на площадке" data-video="BrEYc7xEWnU"><img src="https://i.ytimg.com/vi/BrEYc7xEWnU/hqdefault.jpg" alt="150+ человек на площадке" loading="lazy"><b aria-hidden="true">▶</b></button></div><span>150+ человек на площадке</span><a class="video-source" href="https://youtu.be/BrEYc7xEWnU" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+</div>
 <div class="a4-expedition" role="group" aria-labelledby="a4-expedition-title">
   <div class="a4-expedition-bar"><span aria-hidden="true">▪▪▪</span> A4 Production / кейс <span class="a4-expedition-close" aria-hidden="true">×</span></div>
   <div class="a4-expedition-content">
