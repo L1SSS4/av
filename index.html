@@ -498,7 +498,12 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   color: var(--red);
 }
 </style>
-</head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="id"><img src="portrait.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / ПРОДАКШН ↗</a><a href="#music">02 / МУЗЫКА ↗</a><a href="#marketing">03 / МАРКЕТИНГ ↗</a></div></div><section id="education" aria-labelledby="education-heading">
+<style>
+#production .igonin-cover img { object-fit: contain; }
+#production .igonin-cover:focus-visible { outline: 3px solid white; outline-offset: -5px; }
+#production .igonin-player { display: block; width: 100%; height: 100%; object-fit: contain; background: #111; }
+#production .igonin-social { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; }
+</style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="id"><img src="portrait.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / ПРОДАКШН ↗</a><a href="#music">02 / МУЗЫКА ↗</a><a href="#marketing">03 / МАРКЕТИНГ ↗</a></div></div><section id="education" aria-labelledby="education-heading">
   <h2 class="education-heading" id="education-heading">Образование</h2>
   <div class="education-windows">
     <div class="education-window">
@@ -680,9 +685,15 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   <p>Исполнительный продюсер</p>
   <div class="tiles clip-reels">
     <div class="tile">
-      <h4>IGONIN (группа НА-НА)</h4>
-      <div class="screen video-screen reel-screen"><iframe src="https://www.instagram.com/reel/DVeCPyTyHiv/embed/" title="IGONIN (группа НА-НА) — Instagram Reel" loading="lazy" allowfullscreen></iframe></div>
-      <a class="video-source" href="https://www.instagram.com/reel/DVeCPyTyHiv/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      <h4 id="igonin">IGONIN (группа НА-НА)</h4>
+      <div class="screen video-screen reel-screen">
+        <button class="video-cover igonin-cover" type="button" aria-label="Смотреть IGONIN">
+          <img src="igonin-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b>
+        </button>
+      </div>
+      <a class="video-source igonin-social" href="https://www.instagram.com/reel/DVeCPyTyHiv/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал IGONIN в Instagram">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
     </div>
     <div class="tile">
       <h4>SAINTY</h4>
@@ -733,4 +744,17 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   });
   showLilPhoto(0);
   lilControls.hidden = false;
+</script><script>
+  const igoninCover = document.querySelector('.igonin-cover');
+  igoninCover.addEventListener('click', () => {
+    const player = document.createElement('video');
+    player.className = 'igonin-player';
+    player.src = 'igonin.mp4';
+    player.controls = true;
+    player.playsInline = true;
+    player.setAttribute('aria-label', 'Видео IGONIN');
+    igoninCover.replaceWith(player);
+    player.focus({ preventScroll: true });
+    player.play().catch(() => {});
+  }, { once: true });
 </script></body></html>
