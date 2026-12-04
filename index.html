@@ -527,6 +527,27 @@ section article:nth-of-type(even){padding:42px 24px 26px}
 }
 #production .local-clip-social:hover { background: #a51b34; }
 #production .local-clip-social:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+</style><style>
+#production .clip-reels .artist-title,
+#production .artist-title.clip-gallery-title {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  min-height: 38px;
+  margin-bottom: 0;
+  padding: 6px 8px;
+  background: var(--red);
+  color: #fff;
+  font: 900 clamp(18px, 3.2vw, 25px)/1.05 Arial, sans-serif;
+  letter-spacing: -.04em;
+}
+#production .artist-title small {
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+#production .artist-title.clip-gallery-title { width: min(100%, 840px); }
 </style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="id"><img src="portrait.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / ПРОДАКШН ↗</a><a href="#music">02 / МУЗЫКА ↗</a><a href="#marketing">03 / МАРКЕТИНГ ↗</a></div></div><section id="education" aria-labelledby="education-heading">
   <h2 class="education-heading" id="education-heading">Образование</h2>
   <div class="education-windows">
@@ -709,7 +730,7 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   <p>Исполнительный продюсер</p>
   <div class="tiles clip-reels">
     <div class="tile">
-      <h4 id="igonin">IGONIN (группа НА-НА)</h4>
+      <h4 class="artist-title" id="igonin">IGONIN <small>(группа НА-НА)</small></h4>
       <div class="screen video-screen reel-screen">
         <button class="video-cover local-clip-cover" type="button" data-clip-src="igonin.mp4" data-clip-title="IGONIN" aria-label="Смотреть IGONIN">
           <img src="igonin-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b>
@@ -723,7 +744,7 @@ section article:nth-of-type(even){padding:42px 24px 26px}
       </div>
     </div>
     <div class="tile">
-      <h4 id="sainty">SAINTY</h4>
+      <h4 class="artist-title" id="sainty">SAINTY</h4>
       <div class="screen video-screen reel-screen">
         <button class="video-cover local-clip-cover" type="button" data-clip-src="sainty.mp4" data-clip-title="SAINTY" aria-label="Смотреть SAINTY">
           <img src="sainty-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b>
@@ -737,10 +758,10 @@ section article:nth-of-type(even){padding:42px 24px 26px}
       </div>
     </div>
     <div class="tile">
-      <h4 id="armodine">ARMODINE</h4>
+      <h4 class="artist-title" id="armodine">ARMODINE</h4>
       <div class="screen video-screen reel-screen">
         <button class="video-cover local-clip-cover" type="button" data-clip-src="armodine.mp4" data-clip-title="ARMODINE" aria-label="Смотреть ARMODINE">
-          <img src="armodine-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b>
+          <img src="armodine-cover-v2.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b>
         </button>
       </div>
       <div class="local-clip-social-row">
@@ -751,7 +772,7 @@ section article:nth-of-type(even){padding:42px 24px 26px}
       </div>
     </div>
   </div>
-  <h4 class="clip-gallery-title" id="lil-li">Lil li</h4>
+  <h4 class="clip-gallery-title artist-title" id="lil-li">LIL LI</h4>
   <div class="clip-gallery" role="group" aria-labelledby="lil-li">
     <a href="lil-li-1.jpg"><img src="lil-li-1.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Lil li среди розовых шаров"></a>
     <a href="lil-li-2.jpg"><img src="lil-li-2.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Lil li у микрофона на розовой площадке"></a>
