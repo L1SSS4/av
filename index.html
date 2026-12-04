@@ -163,50 +163,72 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   font-size: 15px;
 }
 #production .a4-executive-details {
-  display: grid;
-  gap: 14px;
-  margin: 14px 0 24px;
+  margin: 18px 0 24px;
+  padding: 18px clamp(12px, 2.4vw, 22px) 0;
+  background: #fcf6f8;
 }
 #production .a4-executive-details > div {
-  padding: 14px;
-  border: 1px solid var(--red);
-  background: #fffaf5;
-  box-shadow: 3px 3px 0 var(--pink);
+  padding: 0 0 24px;
+  border-bottom: 1px solid #e8bbc9;
 }
+#production .a4-executive-details > div + div { padding-top: 24px; }
+#production .a4-executive-details > div:last-child { border-color: var(--red); }
 #production .a4-executive-details h5 {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
+  font-size: clamp(17px, 2.3vw, 21px);
+  line-height: 1.25;
 }
-#production .a4-executive-details h5 svg {
-  flex: 0 0 20px;
-  box-sizing: content-box;
-  padding: 5px;
-  border: 1px solid var(--red);
-  background: var(--pink);
-}
+#production .a4-executive-details svg { flex-shrink: 0; color: var(--red); }
 #production .a4-executive-details p {
-  margin: 8px 0 0;
+  margin: 10px 0 0;
+  max-width: none;
   font-size: 14px;
 }
+#production .a4-executive-details ul {
+  padding: 0;
+  margin: 10px 0 0;
+  list-style: none;
+}
+#production .a4-executive-locations,
 #production .a4-executive-partners {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  padding: 0;
-  margin: 12px 0 0;
-  list-style: none;
+  gap: 5px;
 }
-#production .a4-executive-partners li {
+#production .a4-executive-locations li {
+  padding: 5px 8px;
+  border: 1px solid #d598ad;
+  background: #fff0f4;
+  font-size: 13px;
+}
+#production .a4-executive-partners { gap: 8px 16px; }
+#production .a4-executive-partners li,
+#production .a4-executive-complex li {
   display: flex;
   align-items: center;
   gap: 6px;
-  padding: 4px 6px;
-  background: #fffaf5;
-  border: 1px solid var(--pink);
   font-size: 13px;
 }
-#production .a4-executive-partners img { object-fit: contain; }
+#production .a4-executive-partners img {
+  box-sizing: content-box;
+  width: 20px;
+  height: 20px;
+  padding: 2px;
+  border: 1px solid #e8bbc9;
+  border-radius: 50%;
+  background: white;
+  object-fit: contain;
+}
+#production .a4-executive-complex {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 12px;
+}
+@media (max-width: 460px) {
+  #production .a4-executive-complex { grid-template-columns: minmax(0, 1fr); }
+}
 #production .a4-executive > .tiles { margin-top: 12px; }
 #production .a4-title{display:flex;align-items:baseline;gap:0 16px;flex-wrap:wrap}
 #production .a4-intro{
@@ -539,12 +561,20 @@ section article:nth-of-type(even){padding:42px 24px 26px}
 <div class="a4-executive"><h4>Исполнительный продюсер</h4>
   <div class="a4-executive-details">
     <div>
-      <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Локации и согласования</h5>
-      <p>Организация съёмок на крупных объектах и взаимодействие с государственными учреждениями и ведомствами.</p>
-      <p>ВТБ Арена, Дептранс, школы, цирк, музеи, ТРЦ и отели.</p>
+      <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21h20M4 21V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v15m0-13h4a2 2 0 0 1 2 2v11M9 21v-4"/></svg>Локации и согласования</h5>
+      <p>Организация съёмок на крупных объектах. Взаимодействие с государственными учреждениями и ведомствами.</p>
+      <ul class="a4-executive-locations">
+        <li>ВТБ Арена</li>
+        <li>Дептранс</li>
+        <li>Школы</li>
+        <li>Цирк</li>
+        <li>Музеи</li>
+        <li>ТРЦ</li>
+        <li>Отели</li>
+      </ul>
     </div>
     <div>
-      <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="13" height="14" rx="1"/><path d="m16 10 5-3v10l-5-3"/></svg>Съёмки с крупными компаниями</h5>
+      <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 4 1 4-2 4 1 4 1 4-1-1 12-4 3-4-1-3 2-8-7 1-9m4 4 4-4m-5 5 2 2 4-3 7 7m-6-2 4 4m-7-2 3 3"/></svg>Съёмки с крупными компаниями</h5>
       <p>Привлечение партнёров и согласование условий сотрудничества.</p>
       <ul class="a4-executive-partners">
         <li><img src="https://rskrf.ru/upload/iblock/1d8/e4lap9equhgs2juzr5rraw7xm880kudr.png" width="22" height="22" alt="" referrerpolicy="no-referrer"> Магнит</li>
@@ -554,9 +584,18 @@ section article:nth-of-type(even){padding:42px 24px 26px}
       </ul>
     </div>
     <div>
-      <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-3 7-10V5l-7-3-7 3v7c0 7 7 10 7 10Z"/><path d="m9 12 2 2 4-4"/></svg>Съёмки повышенной сложности</h5>
-      <p>Организация технически сложных съёмок в условиях повышенного риска и обеспечение безопасности съёмочного процесса.</p>
-      <p>Работа с каскадёрами, спецэффектами, пиротехникой и спецтехникой. Взаимодействие с медицинскими и пожарными службами, МЧС.</p>
+      <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="m4 10-1-4 15-4 2 4-16 4m5-2 2-5m3 4 2-5"/></svg>Съёмки повышенной сложности</h5>
+      <p>Организация технически сложных съёмок в условиях повышенного риска. Взаимодействие с экстренными и специализированными службами.</p>
+      <ul class="a4-executive-complex">
+        <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5-2 8-5 8-10V5l-8-3-8 3v7c0 5 3 8 8 10Z"/></svg>Каскадёры</li>
+        <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2c1 6 3 8 9 9-6 1-8 3-9 9-1-6-3-8-9-9 6-1 8-3 9-9Z"/><circle cx="19" cy="5" r="2"/></svg>Спецэффекты</li>
+        <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 5 7 7 7 13a7 7 0 0 1-14 0c0-3 2-5 4-7 0 3 1 4 2 4 2-3 2-6 1-10Z"/></svg>Пиротехника</li>
+        <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h12v13H2zM14 9h4l4 4v5h-8"/><circle cx="6" cy="18" r="2" fill="#fcf6f8"/><circle cx="18" cy="18" r="2" fill="#fcf6f8"/></svg>Спецтехника</li>
+        <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h12v13H2zM14 9h4l4 4v5h-8"/><circle cx="6" cy="18" r="2" fill="#fcf6f8"/><circle cx="18" cy="18" r="2" fill="#fcf6f8"/><path d="M8 7v7m-3.5-3.5h7"/></svg>Медицинские службы</li>
+        <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21h7V8H9zM8 8h9m-5 0V4h5m-8 7H6v6m4-13h4"/></svg>Пожарные службы</li>
+        <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5-2 8-5 8-10V5l-8-3-8 3v7c0 5 3 8 8 10Z"/><path d="m9 12 2 2 4-5"/></svg>МЧС</li>
+        <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-2a8 8 0 0 1 6-8m4 0a8 8 0 0 1 6 8v2M10 11V5h4v6M2 17h20v4H2z"/></svg>Обеспечение безопасности</li>
+      </ul>
     </div>
   </div>
   <h5>Избранные проекты</h5>
