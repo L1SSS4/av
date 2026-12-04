@@ -499,14 +499,14 @@ section article:nth-of-type(even){padding:42px 24px 26px}
 }
 </style>
 <style>
-#production .igonin-cover img { object-fit: contain; }
-#production .igonin-cover:focus-visible { outline: 3px solid white; outline-offset: -5px; }
-#production .igonin-player { display: block; width: 100%; height: 100%; object-fit: contain; background: #111; }
-#production .igonin-social-row {
+#production .local-clip-cover img { object-fit: contain; }
+#production .local-clip-cover:focus-visible { outline: 3px solid white; outline-offset: -5px; }
+#production .local-clip-player { display: block; width: 100%; height: 100%; object-fit: contain; background: #111; }
+#production .local-clip-social-row {
   position: relative;
   min-height: 32px;
 }
-#production .igonin-social {
+#production .local-clip-social {
   position: absolute;
   z-index: 1;
   top: 0;
@@ -525,8 +525,8 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   font-size: 13px;
   font-weight: bold;
 }
-#production .igonin-social:hover { background: #a51b34; }
-#production .igonin-social:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+#production .local-clip-social:hover { background: #a51b34; }
+#production .local-clip-social:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
 </style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="id"><img src="portrait.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / ПРОДАКШН ↗</a><a href="#music">02 / МУЗЫКА ↗</a><a href="#marketing">03 / МАРКЕТИНГ ↗</a></div></div><section id="education" aria-labelledby="education-heading">
   <h2 class="education-heading" id="education-heading">Образование</h2>
   <div class="education-windows">
@@ -711,14 +711,14 @@ section article:nth-of-type(even){padding:42px 24px 26px}
     <div class="tile">
       <h4 id="igonin">IGONIN (группа НА-НА)</h4>
       <div class="screen video-screen reel-screen">
-        <button class="video-cover igonin-cover" type="button" aria-label="Смотреть IGONIN">
+        <button class="video-cover local-clip-cover" type="button" data-clip-src="igonin.mp4" data-clip-title="IGONIN" aria-label="Смотреть IGONIN">
           <img src="igonin-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b>
         </button>
       </div>
-      <div class="igonin-social-row">
-        <a class="video-source igonin-social" href="https://www.instagram.com/reel/DVeCPyTyHiv/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал IGONIN в Instagram">
+      <div class="local-clip-social-row">
+        <a class="video-source local-clip-social" href="https://www.instagram.com/reel/DVeCPyTyHiv/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал IGONIN в Instagram">
           <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-          <span>Instagram</span><span aria-hidden="true">↗</span>
+          <span>LINK</span><span aria-hidden="true">↗</span>
         </a>
       </div>
     </div>
@@ -728,9 +728,18 @@ section article:nth-of-type(even){padding:42px 24px 26px}
       <a class="video-source" href="https://www.instagram.com/reel/DWJDGoZIG8q/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
     </div>
     <div class="tile">
-      <h4>ARMODINE</h4>
-      <div class="screen video-screen reel-screen"><iframe src="https://www.instagram.com/reel/DSs5FLbjUIO/embed/" title="ARMODINE — Instagram Reel" loading="lazy" allowfullscreen></iframe></div>
-      <a class="video-source" href="https://www.instagram.com/reel/DSs5FLbjUIO/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      <h4 id="armodine">ARMODINE</h4>
+      <div class="screen video-screen reel-screen">
+        <button class="video-cover local-clip-cover" type="button" data-clip-src="armodine.mp4" data-clip-title="ARMODINE" aria-label="Смотреть ARMODINE">
+          <img src="armodine-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b>
+        </button>
+      </div>
+      <div class="local-clip-social-row">
+        <a class="video-source local-clip-social" href="https://www.instagram.com/reel/DSs5FLbjUIO/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал ARMODINE в Instagram">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          <span>LINK</span><span aria-hidden="true">↗</span>
+        </a>
+      </div>
     </div>
   </div>
   <h4 class="clip-gallery-title" id="lil-li">Lil li</h4>
@@ -772,16 +781,17 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   showLilPhoto(0);
   lilControls.hidden = false;
 </script><script>
-  const igoninCover = document.querySelector('.igonin-cover');
-  igoninCover.addEventListener('click', () => {
-    const player = document.createElement('video');
-    player.className = 'igonin-player';
-    player.src = 'igonin.mp4';
-    player.controls = true;
-    player.playsInline = true;
-    player.setAttribute('aria-label', 'Видео IGONIN');
-    igoninCover.replaceWith(player);
-    player.focus({ preventScroll: true });
-    player.play().catch(() => {});
-  }, { once: true });
+  document.querySelectorAll('.local-clip-cover[data-clip-src]').forEach(cover => {
+    cover.addEventListener('click', () => {
+      const player = document.createElement('video');
+      player.className = 'local-clip-player';
+      player.src = cover.dataset.clipSrc;
+      player.controls = true;
+      player.playsInline = true;
+      player.setAttribute('aria-label', 'Видео ' + cover.dataset.clipTitle);
+      cover.replaceWith(player);
+      player.focus({ preventScroll: true });
+      player.play().catch(() => {});
+    }, { once: true });
+  });
 </script></body></html>
