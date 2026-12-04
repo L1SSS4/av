@@ -163,14 +163,27 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   font-size: 15px;
 }
 #production .a4-executive-details {
+  display: grid;
+  gap: 14px;
   margin: 14px 0 24px;
 }
 #production .a4-executive-details > div {
-  border-top: 1px solid var(--pink);
-  padding: 14px 0 4px;
+  padding: 14px;
+  border: 1px solid var(--red);
+  background: #fffaf5;
+  box-shadow: 3px 3px 0 var(--pink);
 }
-#production .a4-executive-details > div + div {
-  margin-top: 14px;
+#production .a4-executive-details h5 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#production .a4-executive-details h5 svg {
+  flex: 0 0 20px;
+  box-sizing: content-box;
+  padding: 5px;
+  border: 1px solid var(--red);
+  background: var(--pink);
 }
 #production .a4-executive-details p {
   margin: 8px 0 0;
@@ -526,12 +539,12 @@ section article:nth-of-type(even){padding:42px 24px 26px}
 <div class="a4-executive"><h4>Исполнительный продюсер</h4>
   <div class="a4-executive-details">
     <div>
-      <h5>Локации и согласования</h5>
+      <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Локации и согласования</h5>
       <p>Организация съёмок на крупных объектах и взаимодействие с государственными учреждениями и ведомствами.</p>
       <p>ВТБ Арена, Дептранс, школы, цирк, музеи, ТРЦ и отели.</p>
     </div>
     <div>
-      <h5>Съёмки с крупными компаниями</h5>
+      <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="13" height="14" rx="1"/><path d="m16 10 5-3v10l-5-3"/></svg>Съёмки с крупными компаниями</h5>
       <p>Привлечение партнёров и согласование условий сотрудничества.</p>
       <ul class="a4-executive-partners">
         <li><img src="https://rskrf.ru/upload/iblock/1d8/e4lap9equhgs2juzr5rraw7xm880kudr.png" width="22" height="22" alt="" referrerpolicy="no-referrer"> Магнит</li>
@@ -541,7 +554,7 @@ section article:nth-of-type(even){padding:42px 24px 26px}
       </ul>
     </div>
     <div>
-      <h5>Съёмки повышенной сложности</h5>
+      <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-3 7-10V5l-7-3-7 3v7c0 7 7 10 7 10Z"/><path d="m9 12 2 2 4-4"/></svg>Съёмки повышенной сложности</h5>
       <p>Организация технически сложных съёмок в условиях повышенного риска и обеспечение безопасности съёмочного процесса.</p>
       <p>Работа с каскадёрами, спецэффектами, пиротехникой и спецтехникой. Взаимодействие с медицинскими и пожарными службами, МЧС.</p>
     </div>
