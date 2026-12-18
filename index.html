@@ -694,7 +694,6 @@ section > h2:before { width:max-content; max-width:100%; }
 }
 #music article.retro-imba::before { content:"♫  MUSIC AGENCY"; }
 #music article.retro-nemiga::before { content:"♫  CASE / NEMIGA"; }
-#music article.retro-festival::before { content:"♫  FESTIVAL FILE"; }
 #music .retro-project h3.retro-wordmark {
   margin:0; scroll-margin-top:94px;
   color:var(--retro-dark); font-family:'Arial Black',Arial,sans-serif!important;
@@ -736,7 +735,7 @@ section > h2:before { width:max-content; max-width:100%; }
   transform:rotate(-25deg); pointer-events:none;
 }
 #music .retro-orbit svg { position:absolute; z-index:2; width:25px; left:-6px; top:8%; color:var(--retro-dark); }
-#music .retro-agency, #music .retro-festival-label {
+#music .retro-agency {
   display:block; padding:8px 11px; border:1px solid var(--retro-dark);
   font-size:clamp(12px,1.8vw,16px); line-height:1.18; font-weight:850; text-transform:uppercase;
   background:var(--retro-paper); box-shadow:2px 2px 0 #f5adbf;
@@ -755,32 +754,6 @@ section > h2:before { width:max-content; max-width:100%; }
 #music .retro-imba-art svg:not(.retro-headphones) { position:absolute; width:16%; height:auto; }
 #music .retro-imba-art svg:nth-child(2) { right:-4%; bottom:7%; }
 #music .retro-imba-art svg:nth-child(3) { left:0; top:6%; width:10%; color:#e2638b; }
-#music .retro-ticket {
-  position:relative; display:grid; grid-template-columns:minmax(0, 1fr) minmax(155px, .42fr); gap:17px;
-  padding:clamp(17px,3vw,32px) clamp(19px,4vw,42px); overflow:hidden;
-  border:1px solid var(--retro-dark);
-  background:radial-gradient(#e57f9b55 .75px,transparent 1px) 0 0/4px 4px,linear-gradient(150deg,#fff2e9,#ffd5e3);
-}
-#music .retro-ticket::before, #music .retro-ticket::after {
-  content:""; position:absolute; top:0; bottom:0; width:9px;
-  background:radial-gradient(circle at 0 50%,var(--retro-red) 0 6px,var(--retro-dark) 6.5px 7px,transparent 7.5px) 0 0/9px 24px;
-  pointer-events:none;
-}
-#music .retro-ticket::before { left:0; }
-#music .retro-ticket::after { right:0; transform:scaleX(-1); }
-#music .retro-festival h3.retro-wordmark { font-size:clamp(38px,7.8vw,89px); }
-#music .retro-ticket-stub {
-  display:grid; align-content:start; gap:12px; padding-left:clamp(11px,3vw,25px);
-  border-left:2px dashed #be5071; min-width:0;
-}
-#music .retro-access { display:flex; align-items:center; justify-content:space-between; gap:7px; font-weight:850; line-height:1.2; }
-#music .retro-access strong { color:var(--retro-red); }
-#music .retro-globe { width:41px; height:41px; flex:none; color:var(--retro-dark); }
-#music .retro-festival-label { transform:skewX(-7deg); }
-#music .retro-barcode {
-  height:30px; width:min(100%,160px); margin-left:auto;
-  background:repeating-linear-gradient(90deg,var(--retro-ink) 0 1px,transparent 1px 3px,var(--retro-ink) 3px 6px,transparent 6px 8px,var(--retro-ink) 8px 9px,transparent 9px 12px);
-}
 #music .retro-chips {
   display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 0; padding:0; list-style:none;
 }
@@ -835,32 +808,110 @@ section > h2:before { width:max-content; max-width:100%; }
   #music .retro-project .retro-cases { grid-template-columns:repeat(2,minmax(0,1fr)); }
   #music .retro-imba-lead { grid-template-columns:minmax(0,1fr) 77px; gap:6px; }
   #music .retro-imba-art { align-self:start; }
-  #music .retro-ticket { grid-template-columns:minmax(0,1fr); gap:14px; }
-  #music .retro-ticket-stub { grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; border-left:0; border-top:1px dashed #be5071; padding:10px 0 0; }
-  #music .retro-barcode { grid-column:1/-1; width:100%; margin:0; height:16px; }
-  #music .retro-globe { width:24px; height:24px; }
   #music .retro-lighthouse-body { grid-template-columns:minmax(0,1fr); }
   #music .retro-lighthouse-body .retro-media-slot { min-height:90px; }
 }
 @media (max-width: 360px) {
   #music .retro-imba-lead { grid-template-columns:minmax(0,1fr) 57px; }
-  #music .retro-festival h3.retro-wordmark { font-size:34px; }
   #music .retro-metrics > div { grid-template-columns:minmax(0,1fr); }
   #music .retro-metrics > div > span { display:none; }
   #music .retro-metrics dt, #music .retro-metrics dd { grid-column:1; }
 }
 </style><style>
-#music .retro-festival-band {
-  position:relative; isolation:isolate; display:grid; align-items:center;
-  min-height:86px; margin-top:10px; padding:13px;
-  overflow:hidden; border:1px solid var(--retro-dark); color:#ffb3cf;
-  background:radial-gradient(#ffe1ed50 .7px,transparent 1px) 0 0/4px 4px,linear-gradient(140deg,#7c0a2e,#ca2e62);
+#music article.retro-festival {
+  --fest-wine:#69051f;
+  --fest-red:#a80c36;
+  --fest-cream:#ffede5;
+  --fest-edge:clamp(12px,3vw,34px);
+  --fest-check:conic-gradient(#ad103a 0 25%,#ffb1c9 0 50%,#e74376 0 75%,transparent 0);
+  padding:0 var(--fest-edge) 10px;
+  background:radial-gradient(#9d123522 .65px,transparent 1px) 0 0/4px 4px,
+    linear-gradient(135deg,#fff1e8,#ffe3dd 65%,#fff0e8);
+  box-shadow:inset 0 0 0 2px #fff1e8, inset 0 0 0 4px #dc416c,
+    5px 5px 0 #f07d9d,6px 6px 0 1px #69051f,10px 10px 0 #ffafc6,11px 11px 0 1px #69051f;
+  scroll-margin-top:100px;
 }
-#music .retro-festival-band svg { position:absolute; inset:0; width:100%; height:100%; opacity:.7; }
-#music .retro-festival-band span {
-  position:relative; justify-self:end; padding:5px 10px;
-  transform:rotate(-7deg); border:2px dashed var(--retro-dark); outline:3px solid #ffc1d3;
-  background:#ffc1d3; color:var(--retro-dark); font:800 14px/1.05 Arial,sans-serif;
+#music article.retro-festival::before,#music article.retro-festival::after { content:none; }
+#music .retro-festival .fest-titlebar {
+  display:flex; align-items:center; gap:9px; margin:4px calc(4px - var(--fest-edge)) 0;
+  padding:6px clamp(5px,1.3vw,14px); border-bottom:3px solid #ed6791;
+  background:linear-gradient(100deg,#a30931,#760522); color:var(--fest-cream);
+}
+#music .retro-festival .fest-titlebar h3 {
+  flex:1; margin:0; color:inherit; font-size:clamp(12px,2.4vw,25px);
+  font-style:italic; font-weight:900; letter-spacing:-.025em; text-transform:uppercase;
+}
+#music .retro-festival .fest-controls { display:flex; gap:3px; }
+#music .retro-festival .fest-controls b {
+  display:grid; place-items:center; width:clamp(13px,2.1vw,25px); aspect-ratio:1;
+  background:#ffe5df; border:1px solid #f69ab5; color:#69051f; font:900 14px/1 monospace;
+}
+#music .retro-festival .fest-lineup {
+  display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+  align-items:center; gap:clamp(4px,1.5vw,19px); margin:clamp(20px,4vw,48px) 0 clamp(16px,3vw,32px);
+}
+#music .retro-festival .fest-name {
+  position:relative; isolation:isolate; display:grid; place-items:center;
+  min-height:clamp(47px,12vw,145px); margin:0; white-space:nowrap; color:var(--fest-wine);
+  font:900 italic clamp(20px,5.6vw,76px)/1 'Arial Black','Golos Text',Arial,sans-serif;
+  letter-spacing:-.065em; text-align:center;
+}
+#music .retro-festival .fest-name::before,#music .retro-festival .fest-name::after {
+  content:""; position:absolute; z-index:-1; inset:0; transform:skewX(-11deg);
+  clip-path:polygon(5% 0,98% 0,97% 10%,100% 10%,99% 22%,100% 22%,97% 86%,94% 86%,93% 100%,0 100%,1% 83%,0 83%,3% 30%,1% 30%,2% 14%,4% 14%);
+}
+#music .retro-festival .fest-name::before { background:var(--fest-wine); }
+#music .retro-festival .fest-name::after { inset:2px; background:linear-gradient(125deg,#ffd2df,#ff92b2); }
+#music .retro-festival .fest-name.plus { color:var(--fest-cream); }
+#music .retro-festival .fest-name.plus::after { background:linear-gradient(135deg,#c40a40,#890423 80%,#be0f42); }
+#music .retro-festival .fest-orbit { position:absolute; inset:-27% -2% -25% auto; width:64%; height:152%; z-index:-1; overflow:visible; }
+#music .retro-festival .fest-burst { position:absolute; top:-11%; right:0; width:17%; height:auto; z-index:-1; }
+#music .retro-festival .fest-star { color:var(--fest-wine); font-size:clamp(14px,3vw,32px); line-height:1; }
+#music .retro-festival .fest-skills {
+  display:flex; align-items:center; justify-content:space-between; gap:clamp(3px,1.7vw,22px);
+  margin:0 0 clamp(22px,3.8vw,48px); padding:0; list-style:none;
+}
+#music .retro-festival .fest-skills li {
+  flex:0 1 17%; padding:clamp(4px,.9vw,10px) clamp(4px,1.4vw,16px); text-align:center;
+  transform:skewX(-14deg); border:1px solid var(--fest-wine); color:var(--fest-wine); background:#fff0e8;
+  box-shadow:2px 3px #ec5986; font-size:clamp(12px,2.2vw,24px); font-weight:900; text-transform:uppercase;
+}
+#music .retro-festival .fest-skills li span { display:block; transform:skewX(14deg); }
+#music .retro-festival .fest-skills li + li { margin-left:clamp(3px,1.2vw,14px); }
+#music .retro-festival .fest-skills::before,#music .retro-festival .fest-skills::after,#music .retro-festival .fest-corner {
+  content:""; width:clamp(15px,9vw,110px); height:clamp(10px,2.2vw,23px);
+  background:var(--fest-check) 0 0 / auto; background-size:clamp(10px,2.2vw,23px) 100%; transform:skewX(-13deg);
+}
+#music .retro-festival .fest-divider {
+  display:flex; align-items:center; gap:clamp(8px,2vw,24px); margin:0 0 12px;
+  color:var(--fest-wine); font-size:clamp(14px,2.6vw,28px); font-weight:900; text-transform:uppercase;
+}
+#music .retro-festival .fest-divider span {
+  padding:5px clamp(7px,2vw,22px); transform:skewX(-14deg);
+  border:1px solid var(--fest-wine); background:#ffb1c9; box-shadow:3px 4px #ed5380;
+}
+#music .retro-festival .fest-divider::after {
+  content:""; flex:1; height:clamp(10px,2vw,23px); transform:skewX(-14deg);
+  background:repeating-linear-gradient(130deg,transparent 0 8px,#ffe4da 8px 15px),
+    linear-gradient(#f75f94 48%,#ffe4da 48% 53%,#bc123f 53%);
+}
+#music .retro-festival .retro-cases { margin-top:0; }
+#music .retro-festival .retro-cases .reel-screen { border:1px solid var(--fest-wine); border-radius:7px; }
+#music .retro-festival .fest-footer {
+  display:grid; grid-template-columns:auto auto minmax(0,1fr) auto auto; align-items:center;
+  gap:clamp(6px,2vw,24px); min-height:80px; color:var(--fest-red);
+}
+#music .retro-festival .fest-footer .fest-globe { width:clamp(35px,8vw,88px); }
+#music .retro-festival .fest-footer .fest-wave { width:clamp(32px,12vw,136px); }
+#music .retro-festival .fest-rule { height:1px; min-width:0; background:#ad103a; }
+#music .retro-festival .fest-badge { width:clamp(75px,15vw,160px); margin:9px 0 2px; transform:rotate(11deg); filter:drop-shadow(4px 4px 0 #e95380); }
+#music .retro-festival .fest-corner { position:absolute; pointer-events:none; width:clamp(13px,4.6vw,54px); }
+#music .retro-festival .fest-corner.top { top:49px; left:-5px; transform:rotate(-82deg); }
+#music .retro-festival .fest-corner.bottom { right:-7px; bottom:0; transform:rotate(-36deg); }
+@media (max-width:620px) {
+  #music .retro-festival .fest-name { letter-spacing:-.055em; }
+  #music .retro-festival .fest-skills li { flex-basis:auto; }
+  #music .retro-festival .fest-footer { min-height:58px; }
 }
 </style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="id"><img src="portrait.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / ПРОДАКШН ↗</a><a href="#music">02 / МУЗЫКА ↗</a><a href="#marketing">03 / МАРКЕТИНГ ↗</a></div></div><section id="education" aria-labelledby="education-heading">
   <h2 class="education-heading" id="education-heading">Образование</h2>
@@ -1148,22 +1199,26 @@ section > h2:before { width:max-content; max-width:100%; }
     <div class="retro-media-slot retro-stat-slot"><span aria-hidden="true">▥</span>Скриншоты статистики</div>
   </div>
 </div>
-</article><article class="retro-project retro-festival">
-<div class="retro-ticket">
-  <div class="retro-ticket-main">
-    <h3 id="music-festivals" class="retro-wordmark">PLUS ONE /<br>SELECTA</h3>
-    <ul class="retro-chips"><li>Идеи</li><li>Съёмки</li><li>Монтаж</li></ul>
-  </div>
-  <div class="retro-ticket-stub">
-    <div class="retro-access"><span>ACCESS /<br><strong>BACKSTAGE</strong></span><svg viewBox="0 0 64 64" aria-hidden="true" class="retro-globe"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="32" r="28"/><ellipse cx="32" cy="32" rx="14" ry="28"/><path d="M4 32h56M9 17h46M9 47h46M32 4v56"/></g></svg></div>
-    <span class="retro-festival-label">Фестивали электронной музыки</span>
-    <div class="retro-barcode" aria-hidden="true"></div>
-  </div>
+</article><article id="music-festivals" class="retro-project retro-festival">
+<header class="fest-titlebar">
+  <span aria-hidden="true">♫</span><h3>Музыкальные фестивали</h3>
+  <span class="fest-controls" aria-hidden="true"><b>−</b><b>×</b></span>
+</header>
+<div class="fest-lineup">
+  <h4 class="fest-name plus">PLUS ONE
+    <svg class="fest-orbit" viewBox="0 0 250 155" aria-hidden="true" fill="none">
+      <path d="M95 38C161 0 235-10 237 25M9 123C-6 153 38 172 106 139" stroke="#a80c36" stroke-width="4"/>
+      <path d="M37 139C105 141 205 92 237 25" stroke="#ffede5" stroke-width="4"/>
+      <path d="m237 9 4 14 12 3-12 4-4 14-4-14-12-4 12-3z" fill="#ffede5" stroke="#a80c36" stroke-width="1"/>
+    </svg>
+  </h4>
+  <span class="fest-star" aria-hidden="true">✦</span>
+  <h4 class="fest-name">СЕЛЕКТА
+    <svg class="fest-burst" viewBox="0 0 80 80" aria-hidden="true"><path fill="#85062b" d="m45 0-5 34 31-15-24 23 33 8-35 2 12 27-22-22-12 21 4-26-27 4 24-13L8 18l24 17z"/></svg>
+  </h4>
 </div>
-<div class="retro-festival-band" aria-hidden="true">
-  <svg viewBox="0 0 640 96" preserveAspectRatio="none"><path fill="none" stroke="currentColor" stroke-width="2" d="M0 68h24V50h24v10h24V32h24v32h24V44h24v-9h24v21h24V18h24v56h24V40h24v9h24V25h24v56h24V12h24v45h24V33h24v41h24V49h24V25h24v43h24V40h24v16h24V30h24v31h24V44h24v24h64"/></svg>
-  <span>FESTIVAL<br>CONTENT</span>
-</div>
+<ul class="fest-skills"><li><span>Идеи</span></li><li><span>Съёмки</span></li><li><span>Монтаж</span></li></ul>
+<h4 class="fest-divider"><span>Видеокейсы</span></h4>
 <div class="tiles vertical retro-cases">
     <div class="tile">
       <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-reel-src="https://www.instagram.com/reel/DVEYP6mCPTw/embed/" data-clip-title="DJ Podlesnov &amp; DJ S.A.Y" aria-label="Смотреть DJ Podlesnov &amp; DJ S.A.Y"><img src="ig-DVEYP6mCPTw.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
@@ -1185,7 +1240,30 @@ section > h2:before { width:max-content; max-width:100%; }
       <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://www.instagram.com/reel/DWMZ67cjN6x/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: DJ Viktor Strogonov"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>LINK</span><span aria-hidden="true">↗</span></a></div>
       <h4 class="artist-title festival-artist-title">DJ Viktor Strogonov</h4>
     </div>
-  </div></article><article><div class="case-number">PROJECT / 04</div><h3 id="personal-tiktok">Личный музыкальный аккаунт</h3>
+  </div>
+<div class="fest-footer" aria-hidden="true">
+  <svg class="fest-globe" viewBox="0 0 92 58" fill="none" stroke="currentColor" stroke-width="1.7">
+    <g transform="rotate(-8 46 29)"><ellipse cx="46" cy="29" rx="43" ry="25"/><ellipse cx="46" cy="29" rx="26" ry="25"/><ellipse cx="46" cy="29" rx="11" ry="25"/><path d="M3 29h86M13 13q33 15 66 0M13 45q33-15 66 0"/></g>
+  </svg>
+  <svg class="fest-wave" viewBox="0 0 120 44" fill="none" stroke="currentColor" stroke-width="2">
+    <path d="M2 20v4m5-7v10m5-14v18m5-25v32m5-30v28m5-24v20m5-31v42m5-29v16m5-23v30m5-27v24m5-29v34m5-21v8m5-22v36m5-27v18m5-21v24m5-29v34m5-25v16m5-21v26m5-13v5m5-12v14m5-10v6m5-4v2"/>
+  </svg>
+  <span class="fest-rule"></span><span class="fest-star">✦</span>
+  <svg class="fest-badge" viewBox="0 0 165 136">
+    <path d="M133 2h30l-48 59-23-8z" fill="#a90c35" stroke="#65051f" stroke-width="2"/>
+    <path d="m145 2-43 55" stroke="#eb5080" stroke-width="3"/>
+    <rect x="14" y="46" width="115" height="85" rx="10" fill="#c83765" stroke="#65051f" stroke-width="3"/>
+    <rect x="19" y="49" width="105" height="77" rx="7" fill="#ffacc4" stroke="#ffdde6" stroke-width="3"/>
+    <rect x="58" y="48" width="28" height="7" rx="3.5" fill="#65051f"/>
+    <g fill="#ffede5" stroke="#65051f" stroke-width="2"><rect x="91" y="26" width="23" height="17" rx="6" transform="rotate(32 102 34)"/><path d="M79 52c-4 4-11-2-8-7l19-16c4-3 10 2 7 6z"/><circle cx="92" cy="34" r="2"/></g>
+    <text x="71" y="82" text-anchor="middle" fill="#850727" font-family="Arial, sans-serif" font-size="16" font-style="italic" font-weight="900">BACKSTAGE</text>
+    <path fill="#fff0e8" d="M27 92h89v26H27z"/>
+    <path stroke="#65051f" stroke-width="1.1" d="M31 96v18m3-18v18m2-18v18m6-18v18m2-18v18m3-18v18m6-18v18m3-18v18m3-18v18m2-18v18m6-18v18m2-18v18m5-18v18m3-18v18m2-18v18m6-18v18m6-18v18m2-18v18m3-18v18m6-18v18m2-18v18m2-18v18m5-18v18"/>
+    <path stroke="#65051f" stroke-width="2.4" d="M39 96v18m11-18v18m14-18v18m8-18v18m10-18v18m6-18v18m12-18v18m9-18v18"/>
+  </svg>
+</div>
+<span class="fest-corner top" aria-hidden="true"></span><span class="fest-corner bottom" aria-hidden="true"></span>
+</article><article><div class="case-number">PROJECT / 04</div><h3 id="personal-tiktok">Личный музыкальный аккаунт</h3>
 <div class="personal-tiktok-feature">
   <div class="tile">
     <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="personal-tiktok-1.mp4" data-clip-title="Самый популярный кавер" aria-label="Смотреть: Самый популярный кавер"><img src="tiktok-cover-l1c4.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
