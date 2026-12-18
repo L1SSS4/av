@@ -1072,6 +1072,11 @@ section > h2:before { width:max-content; max-width:100%; }
 #marketing .mk-cover img { position:absolute; inset:0; }
 #marketing .mk-cover img[hidden] { display:none; }
 @media (max-width:620px) { nav div:has(a[href="#marketing"]) { gap:8px 13px; } }
+#marketing .mk-profile .mk-portrait { position:relative; overflow:hidden; padding:0; border-style:solid; }
+#marketing .mk-portrait img { position:absolute; inset:0; object-position:center; }
+#marketing .mk-stats a { overflow:hidden; padding:0; border-style:solid; }
+#marketing .mk-stats img { height:auto; object-fit:contain; }
+@media (max-width:440px) { #marketing .mk-portrait { min-height:0; aspect-ratio:1; } }
 </style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#production">PRODUCTION</a><a href="#music">MUSIC</a><a href="#marketing">MARKETING</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="id"><img src="portrait.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / PRODUCTION ↗</a><a href="#music">02 / MUSIC ↗</a><a href="#marketing">03 / MARKETING ↗</a></div></div><section id="education" aria-labelledby="education-heading">
   <div class="edu-window">
     <div class="edu-bar">
@@ -1105,14 +1110,14 @@ section > h2:before { width:max-content; max-width:100%; }
 </section><div class="ticker" aria-hidden="true"><div>PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; </div></div><section id="production"><h2>PRODUCTION</h2><article><div class="case-number">PROJECT / 01</div><div class="a4-intro">
   <div>
     <div class="a4-title"><h3>A4 PRODUCTION</h3><span class="a4-period">03.2024–09.2025</span></div>
-    <p>YouTube-канал А4 (Влад Бумага) — топ-15 в мире, 90+ млн подписчиков, лидер развлекательного контента СНГ. Медиахолдинг специализируется на создании вирусного развлекательного контента и продакшне полного цикла.</p>
+    <p>YouTube-канал А4 (Влад Бумага) — топ-15 в мире, 90+ млн подписчиков, лидер развлекательного контента СНГ. Медиахолдинг специализируется на создании вирусного развлекательного контента и продакшне полного цикла</p>
     <ul class="a4-intro-achievements" aria-label="Опыт работы исполнительным продюсером">
-      <li>Внесла вклад в рост аудитории: за период моей работы команда увеличила число подписчиков <strong>с 50 до 90 млн</strong> и сохранила лидерство по просмотрам в СНГ.</li>
-      <li>Организовала предпродакшн и продакшн роликов, шортсов, рекламы, экспедиций и мероприятий с командой <strong>более 100 человек</strong>.</li>
-      <li>Организовала съёмки с участием <strong>200+ человек</strong> на площадке.</li>
-      <li>Обеспечила выполнение проектов с отклонением фактических затрат от запланированных смет <strong>не более 4%</strong>.</li>
-      <li>Сформировала базу подрядчиков.</li>
-      <li>Выстроила систему контактов с ключевыми партнёрами индустрии — от владельцев локаций до поставщиков реквизита и услуг.</li>
+      <li>Внесла вклад в рост аудитории: за период моей работы команда увеличила число подписчиков <strong>с 50 до 90 млн</strong> и сохранила лидерство по просмотрам в СНГ</li>
+      <li>Организовала предпродакшн и продакшн роликов, шортсов, рекламы, экспедиций и мероприятий с командой <strong>более 100 человек</strong></li>
+      <li>Организовала съёмки с участием <strong>200+ человек</strong> на площадке</li>
+      <li>Обеспечила выполнение проектов с отклонением фактических затрат от запланированных смет <strong>не более 4%</strong></li>
+      <li>Сформировала базу подрядчиков</li>
+      <li>Выстроила систему контактов с ключевыми партнёрами индустрии — от владельцев локаций до поставщиков реквизита и услуг</li>
     </ul>
   </div>
   <figure class="a4-photo">
@@ -1175,7 +1180,7 @@ section > h2:before { width:max-content; max-width:100%; }
   <div class="a4-executive-details">
     <div>
       <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21h20M4 21V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v15m0-13h4a2 2 0 0 1 2 2v11M9 21v-4"/></svg>Локации и согласования</h5>
-      <p>Организация съёмок на крупных объектах. Взаимодействие с государственными учреждениями и ведомствами.</p>
+      <p>Организация съёмок на крупных объектах. Взаимодействие с государственными учреждениями и ведомствами</p>
       <ul class="a4-executive-locations">
         <li>ВТБ Арена</li>
         <li>Дептранс</li>
@@ -1188,7 +1193,7 @@ section > h2:before { width:max-content; max-width:100%; }
     </div>
     <div>
       <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 4 1 4-2 4 1 4 1 4-1-1 12-4 3-4-1-3 2-8-7 1-9m4 4 4-4m-5 5 2 2 4-3 7 7m-6-2 4 4m-7-2 3 3"/></svg>Съёмки с крупными компаниями</h5>
-      <p>Привлечение партнёров и согласование условий сотрудничества.</p>
+      <p>Привлечение партнёров и согласование условий сотрудничества</p>
       <ul class="a4-executive-partners">
         <li><img src="https://rskrf.ru/upload/iblock/1d8/e4lap9equhgs2juzr5rraw7xm880kudr.png" width="22" height="22" alt="" referrerpolicy="no-referrer"> Магнит</li>
         <li><img src="https://seeklogo.com/images/B/burger-king-new-2021-logo-F43BDE45C7-seeklogo.com.png" width="22" height="22" alt="" referrerpolicy="no-referrer"> Burger King</li>
@@ -1198,7 +1203,7 @@ section > h2:before { width:max-content; max-width:100%; }
     </div>
     <div>
       <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="m4 10-1-4 15-4 2 4-16 4m5-2 2-5m3 4 2-5"/></svg>Съёмки повышенной сложности</h5>
-      <p>Организация технически сложных съёмок в условиях повышенного риска. Взаимодействие с экстренными и специализированными службами.</p>
+      <p>Организация технически сложных съёмок в условиях повышенного риска. Взаимодействие с экстренными и специализированными службами</p>
       <ul class="a4-executive-complex">
         <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5-2 8-5 8-10V5l-8-3-8 3v7c0 5 3 8 8 10Z"/></svg>Каскадёры</li>
         <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2c1 6 3 8 9 9-6 1-8 3-9 9-1-6-3-8-9-9 6-1 8-3 9-9Z"/><circle cx="19" cy="5" r="2"/></svg>Спецэффекты</li>
@@ -1236,12 +1241,12 @@ section > h2:before { width:max-content; max-width:100%; }
     </div>
     <h6>Моя работа на проекте</h6>
     <ul class="a4-expedition-tasks">
-      <li><svg class="" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h13v13H2zM15 10h4l3 4v4h-7"/><circle cx="6" cy="18" r="2" fill="var(--paper)"/><circle cx="18" cy="18" r="2" fill="var(--paper)"/></svg><div><strong>Логистика</strong><p>Организация экспедиции: перелёты, трансферы, проживание и перемещения группы.</p></div></li>
-      <li><svg class="" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="15" cy="5" rx="6" ry="3"/><path d="M9 5v9c0 4 12 4 12 0V5m-12 5c0 4 12 4 12 0M3 12v6c0 3 6 4 9 2M3 12c0-2 3-3 6-3m-6 3c0 2 3 3 6 3"/></svg><div><strong>Бюджеты</strong><p>Планирование, контроль и оптимизация расходов на выездной продакшн.</p></div></li>
-      <li><svg class="" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 9c0 4-5 9-5 9s-5-5-5-9a5 5 0 0 1 10 0Z"/><circle cx="12" cy="9" r="1.5"/></svg><div><strong>Работа с локациями и застройками</strong><p>Поиск, согласование и подготовка съёмочных площадок.</p></div></li>
-      <li><svg class="" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M6 20v-3a6 6 0 0 1 12 0v3H6ZM5 5a3 3 0 0 0 0 6m14-6a3 3 0 0 1 0 6M4 13a4 4 0 0 0-3 4v2h3m16-6a4 4 0 0 1 3 4v2h-3"/></svg><div><strong>Координация</strong><p>Управление процессом съёмок и синхронизация всех департаментов.</p></div></li>
-      <li><svg class="" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m2 10 4-5 4 2h5l3-2 4 5-4 6-5 4-7-5-4-5Zm8-3-3 4 2 2 4-3 5 6m-6 0 3 3m-6-2 3 3"/></svg><div><strong>Поиск локальных подрядчиков</strong><p>Подбор и организация работы местных специалистов.</p></div></li>
-      <li><svg class="" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 10-13h-7l1-7Z"/></svg><div><strong>Антикризисный менеджмент</strong><p>Оперативное решение непредвиденных ситуаций на площадке.</p></div></li>
+      <li><svg class="" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h13v13H2zM15 10h4l3 4v4h-7"/><circle cx="6" cy="18" r="2" fill="var(--paper)"/><circle cx="18" cy="18" r="2" fill="var(--paper)"/></svg><div><strong>Логистика</strong><p>Организация экспедиции: перелёты, трансферы, проживание и перемещения группы</p></div></li>
+      <li><svg class="" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="15" cy="5" rx="6" ry="3"/><path d="M9 5v9c0 4 12 4 12 0V5m-12 5c0 4 12 4 12 0M3 12v6c0 3 6 4 9 2M3 12c0-2 3-3 6-3m-6 3c0 2 3 3 6 3"/></svg><div><strong>Бюджеты</strong><p>Планирование, контроль и оптимизация расходов на выездной продакшн</p></div></li>
+      <li><svg class="" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 9c0 4-5 9-5 9s-5-5-5-9a5 5 0 0 1 10 0Z"/><circle cx="12" cy="9" r="1.5"/></svg><div><strong>Работа с локациями и застройками</strong><p>Поиск, согласование и подготовка съёмочных площадок</p></div></li>
+      <li><svg class="" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M6 20v-3a6 6 0 0 1 12 0v3H6ZM5 5a3 3 0 0 0 0 6m14-6a3 3 0 0 1 0 6M4 13a4 4 0 0 0-3 4v2h3m16-6a4 4 0 0 1 3 4v2h-3"/></svg><div><strong>Координация</strong><p>Управление процессом съёмок и синхронизация всех департаментов</p></div></li>
+      <li><svg class="" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m2 10 4-5 4 2h5l3-2 4 5-4 6-5 4-7-5-4-5Zm8-3-3 4 2 2 4-3 5 6m-6 0 3 3m-6-2 3 3"/></svg><div><strong>Поиск локальных подрядчиков</strong><p>Подбор и организация работы местных специалистов</p></div></li>
+      <li><svg class="" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 10-13h-7l1-7Z"/></svg><div><strong>Антикризисный менеджмент</strong><p>Оперативное решение непредвиденных ситуаций на площадке</p></div></li>
     </ul>
   </div>
 </div>
@@ -1316,7 +1321,7 @@ section > h2:before { width:max-content; max-width:100%; }
       <span class="retro-agency">Музыкальное агентство</span>
     </div>
     <div class="retro-role-line"><svg class="retro-wave" viewBox="0 0 120 44" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M2 20v4m5-7v10m5-14v18m5-25v32m5-30v28m5-24v20m5-31v42m5-29v16m5-23v30m5-24v18m5-27v36m5-25v14m5-22v30m5-25v20m5-23v26m5-34v42m5-29v16m5-22v28m5-21v14m5-26v38m5-27v16m5-12v8m5-6v4"/></svg><span>Контент-продюсер</span><b aria-hidden="true">❯❯❯</b></div>
-    <p>Разработка контент-стратегий, генерация креативных идей, продюсирование и реализация видеоконтента для артистов.</p>
+    <p>Разработка контент-стратегий, генерация креативных идей, продюсирование и реализация видеоконтента для артистов</p>
   </div>
   <div class="retro-imba-art" aria-hidden="true"><svg class="retro-headphones" viewBox="0 0 160 148" aria-hidden="true" shape-rendering="crispEdges">
 <path fill="#f795b1" stroke="#690522" stroke-width="4" d="M22 93V56h6V38h10V25h13V16h17V9h31v7h17v9h13v13h9v19h5v37h-15V57h-6V42h-10V31h-15v-6H70v6H55v11H45v15h-6v36Z"/>
@@ -1467,7 +1472,7 @@ section > h2:before { width:max-content; max-width:100%; }
   </div>
   <div class="personal-tiktok-story">
     <h4>VIRAL SOUND</h4>
-    <p>Создала <strong>кавер</strong> с вирусным потенциалом, под который органически начали снимать контент <strong>популярные артисты и блогеры</strong>.</p>
+    <p>Создала <strong>кавер</strong> с вирусным потенциалом, под который органически начали снимать контент <strong>популярные артисты и блогеры</strong></p>
     <div class="tiktok-profile-window">
   <div class="tiktok-profile-bar"><span>TIKTOK / @l1.c4</span><span aria-hidden="true">▪ ▪</span></div>
   <img src="tica-tiktok-profile.jpg" width="1320" height="389" alt="Профиль Lica, @l1.c4. 427 тыс. подписчиков и 11 млн лайков." loading="lazy" decoding="async">
@@ -1502,7 +1507,7 @@ section > h2:before { width:max-content; max-width:100%; }
     <div class="mk-content">
       <div class="mk-lead">
         <h3 id="mk-assistant">MUSIC <br>MARKETING <br>ASSISTANT</h3>
-        <p>Участие в продвижении музыкальных релизов, организация посевов, работа с блогерами и тематическими аккаунтами, подбор площадок и форматов продвижения, координация размещений и мониторинг эффективности.</p>
+        <p>Участие в продвижении музыкальных релизов, организация посевов, работа с блогерами и тематическими аккаунтами, подбор площадок и форматов продвижения, координация размещений и мониторинг эффективности</p>
         <svg class="mk-lead-art" viewBox="0 0 170 95" aria-hidden="true">
           <path fill="none" stroke="#dc789e" stroke-width="1.5" d="M10 60h14V43h13v23h14V32h14v40h14V22h14v43h14V37h14v21h14V47h20"/>
           <path fill="#f3a5bd" d="M137 12h2v5h5v2h-5v5h-2v-5h-5v-2h5zM29 73h2v4h4v2h-4v4h-2v-4h-4v-2h4z"/>
@@ -1523,7 +1528,7 @@ section > h2:before { width:max-content; max-width:100%; }
           <span class="mk-arrow" aria-hidden="true">↗</span>
         </a></li>
         <li><a class="mk-release" href="https://vt.tiktok.com/ZS9a5AU9bRPR3-YXrwC/" target="_blank" rel="noopener noreferrer">
-          <span class="mk-cover" aria-hidden="true">♫</span>
+          <span class="mk-cover" aria-hidden="true">♫<img src="jony-tiktok-cover.jpg" alt="" loading="lazy" onerror="this.hidden=true"></span>
           <span class="mk-track"><strong>JONY</strong><em>«С тобой»</em></span>
           <span class="mk-count"><strong>11 000</strong><span>клипов</span></span>
           <span class="mk-arrow" aria-hidden="true">↗</span>
@@ -1535,7 +1540,7 @@ section > h2:before { width:max-content; max-width:100%; }
           <span class="mk-arrow" aria-hidden="true">↗</span>
         </a></li>
         <li><a class="mk-release" href="https://vt.tiktok.com/ZS9a5AHV3n791-TgbDf/" target="_blank" rel="noopener noreferrer">
-          <span class="mk-cover" aria-hidden="true">♫</span>
+          <span class="mk-cover" aria-hidden="true">♫<img src="https://i.scdn.co/image/ab67616d0000aa546ee1770b30cb323d96752e05" alt="" loading="lazy" onerror="this.hidden=true"></span>
           <span class="mk-track"><strong>IOWA, HOLLYFLAME</strong><em>«Ловлю»</em></span>
           <span class="mk-count"><strong>22 000</strong><span>клипов</span></span>
           <span class="mk-arrow" aria-hidden="true">↗</span>
@@ -1559,7 +1564,7 @@ section > h2:before { width:max-content; max-width:100%; }
           <span class="mk-arrow" aria-hidden="true">↗</span>
         </a></li>
       </ul>
-      <p class="mk-note">Указано общее количество клипов под каждый звук в TikTok.</p>
+      <p class="mk-note">Указано общее количество клипов под каждый звук в TikTok</p>
     </div>
   </article>
   <article class="mk-window" aria-labelledby="mk-marketer">
@@ -1567,42 +1572,43 @@ section > h2:before { width:max-content; max-width:100%; }
     <div class="mk-content">
       <div class="mk-global">
         <div class="mk-profile">
-          <div class="mk-portrait mk-empty">Фото артиста или обложка релиза</div>
+          <a class="mk-portrait mk-empty" href="https://open.spotify.com/artist/2lv3vWvUPtgZzpN8vLAgFb?si=mYCcyhAKSDuWuPBm1E3z6w&amp;utm_source=copy-link" target="_blank" rel="noopener noreferrer" aria-label="PAPAFUNK в Spotify"><img src="https://i.scdn.co/image/ab676161000086f78948c07ee741dbe19d2a0326" alt="Фото PAPAFUNK из Spotify" loading="lazy"></a>
           <div class="mk-details">
             <span class="mk-tag">GLOBAL PROJECT</span>
-            <h4>Зарубежный фонк-артист</h4>
-            <p>Самостоятельное продвижение зарубежного фонк-артиста на международном рынке.</p>
+            <h4>PAPAFUNK</h4>
+            <p>Продвижение зарубежного фонк-артиста на международном рынке</p>
             <ul>
-              <li>Разработка стратегии продвижения.</li>
-              <li>Организация контент-посевов.</li>
-              <li>Работа с зарубежными эдитерами.</li>
-              <li>Анализ эффективности продвижения.</li>
+              <li>Разработка стратегии продвижения</li>
+              <li>Организация контент-посевов</li>
+              <li>Организация контент-завода с эдиторами и ИИ-специалистами</li>
+              <li>Работа с зарубежными эдитерами</li>
+              <li>Анализ эффективности продвижения</li>
             </ul>
           </div>
         </div>
         <div class="mk-results">
-          <a class="mk-feature" target="_blank" rel="noopener noreferrer">
+          <a class="mk-feature" href="https://vt.tiktok.com/ZS9a5GtUKgxqn-nkJYO/" target="_blank" rel="noopener noreferrer">
             <span><strong>5 000</strong><span>Клипов под звук <span class="mk-future-arrow" aria-hidden="true">↗</span></span></span>
             <svg viewBox="0 0 90 44" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 19v6m6-10v14m6-18v22m6-15v8m6-23v38m6-31v24m6-20v16m6-11v6m6-22v38m6-32v26m6-21v16m6-12v8m6-18v28m6-21v14m6-10v6"/></svg>
           </a>
           <div class="mk-spotify">
             <h4>Spotify Analytics</h4>
             <div class="mk-stats">
-              <a class="mk-empty" target="_blank" rel="noopener noreferrer">Скриншот статистики 1</a>
-              <a class="mk-empty" target="_blank" rel="noopener noreferrer">Скриншот статистики 2</a>
+              <a class="mk-empty" href="papafunk-streams.jpg" target="_blank" rel="noopener noreferrer"><img src="papafunk-streams.jpg" alt="Прослушивания: 266 760, рост на 1080%" loading="lazy"></a>
+              <a class="mk-empty" href="papafunk-listeners.jpg" target="_blank" rel="noopener noreferrer"><img src="papafunk-listeners.jpg" alt="Слушатели: 67 914, рост на 396%" loading="lazy"></a>
             </div>
           </div>
         </div>
       </div>
       <div class="mk-network">
         <svg viewBox="0 0 80 50" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><ellipse cx="40" cy="25" rx="37" ry="22"/><ellipse cx="40" cy="25" rx="23" ry="22"/><ellipse cx="40" cy="25" rx="11" ry="22"/><path d="M3 25h74M10 12q30 10 60 0M10 38q30-10 60 0"/></svg>
-        <h4>CREATOR NETWORK</h4>
-        <p>Собственная база рабочих контактов с зарубежными эдитерами и контент-креаторами для продвижения музыкальных релизов на международном рынке.</p>
+        <h4>PROJECT: PAPAFUNK</h4>
+        <p>Собственная база рабочих контактов с зарубежными эдитерами и контент-креаторами для продвижения музыкальных релизов на международном рынке</p>
         <span aria-hidden="true">↗</span>
       </div>
     </div>
   </article>
-</section><footer id="contacts"><div class="contact-card"><div class="note">AV / CONTACTS ✳</div><h2>Спасибо!</h2><p>Буду рада присоединиться к команде.</p><div class="contact-links"><a href="https://t.me/l1caaaa">TELEGRAM <span>↗</span></a><a href="https://www.instagram.com/l.1caa">INSTAGRAM <span>↗</span></a></div><small>ALISA VOROBEVA / PRODUCER</small></div></footer><script>const bar=document.getElementById('progress');function progress(){bar.style.width=(100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+'%'}addEventListener('scroll',progress,{passive:true});progress();const card=document.querySelector('.id');if(matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').matches){card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect();card.style.transform='rotateX('+((r.top+r.height/2-e.clientY)/18)+'deg) rotateY('+((e.clientX-r.left-r.width/2)/18)+'deg)'});card.addEventListener('pointerleave',()=>card.style.transform='')};</script><script>document.querySelectorAll('.video-cover[data-video]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.video+'?autoplay=1';f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.replaceWith(f)}));</script><script>
+</section><footer id="contacts"><div class="contact-card"><div class="note">AV / CONTACTS ✳</div><h2>Спасибо!</h2><p>Буду рада присоединиться к команде</p><div class="contact-links"><a href="https://t.me/l1caaaa">TELEGRAM <span>↗</span></a><a href="https://www.instagram.com/l.1caa">INSTAGRAM <span>↗</span></a></div><small>ALISA VOROBEVA / PRODUCER</small></div></footer><script>const bar=document.getElementById('progress');function progress(){bar.style.width=(100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+'%'}addEventListener('scroll',progress,{passive:true});progress();const card=document.querySelector('.id');if(matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').matches){card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect();card.style.transform='rotateX('+((r.top+r.height/2-e.clientY)/18)+'deg) rotateY('+((e.clientX-r.left-r.width/2)/18)+'deg)'});card.addEventListener('pointerleave',()=>card.style.transform='')};</script><script>document.querySelectorAll('.video-cover[data-video]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.video+'?autoplay=1';f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.replaceWith(f)}));</script><script>
   const lilGallery = document.querySelector('.clip-gallery');
   const lilPhotos = Array.from(lilGallery.querySelectorAll(':scope > a'));
   const lilControls = lilGallery.querySelector('.clip-gallery-controls');
