@@ -839,7 +839,7 @@ section > h2:before { width:max-content; max-width:100%; }
 }
 #music .retro-festival .fest-titlebar h3 {
   flex:1; margin:0; color:inherit; font-size:clamp(12px,2.4vw,25px);
-  font-style:italic; font-weight:900; letter-spacing:-.025em; text-transform:uppercase;
+  font-style:italic; font-weight:900!important; letter-spacing:-.025em; text-transform:uppercase;
 }
 #music .retro-festival .fest-controls { display:flex; gap:3px; }
 #music .retro-festival .fest-controls b {
@@ -864,8 +864,9 @@ section > h2:before { width:max-content; max-width:100%; }
 #music .retro-festival .fest-name::after { inset:2px; background:linear-gradient(125deg,#ffd2df,#ff92b2); }
 #music .retro-festival .fest-name.plus { color:var(--fest-cream); }
 #music .retro-festival .fest-name.plus::after { background:linear-gradient(135deg,#c40a40,#890423 80%,#be0f42); }
-#music .retro-festival .fest-orbit { position:absolute; inset:-27% -2% -25% auto; width:64%; height:152%; z-index:-1; overflow:visible; }
-#music .retro-festival .fest-burst { position:absolute; top:-11%; right:0; width:17%; height:auto; z-index:-1; }
+#music .retro-festival .fest-orbit { position:absolute; inset:-27% -2% -25% auto; width:64%; height:152%; overflow:visible; }
+#music .retro-festival .fest-burst { position:absolute; top:-10%; right:1%; width:15%; height:auto; }
+#music .retro-festival .fest-name > span { position:relative; z-index:1; }
 #music .retro-festival .fest-star { color:var(--fest-wine); font-size:clamp(14px,3vw,32px); line-height:1; }
 #music .retro-festival .fest-skills {
   display:flex; align-items:center; justify-content:space-between; gap:clamp(3px,1.7vw,22px);
@@ -1205,15 +1206,15 @@ section > h2:before { width:max-content; max-width:100%; }
   <span class="fest-controls" aria-hidden="true"><b>−</b><b>×</b></span>
 </header>
 <div class="fest-lineup">
-  <h4 class="fest-name plus">PLUS ONE
+  <h4 class="fest-name plus"><span>PLUS ONE</span>
     <svg class="fest-orbit" viewBox="0 0 250 155" aria-hidden="true" fill="none">
       <path d="M95 38C161 0 235-10 237 25M9 123C-6 153 38 172 106 139" stroke="#a80c36" stroke-width="4"/>
-      <path d="M37 139C105 141 205 92 237 25" stroke="#ffede5" stroke-width="4"/>
+      <path d="M37 139C80 141 169 111 231 38" stroke="#ffede5" stroke-width="4"/>
       <path d="m237 9 4 14 12 3-12 4-4 14-4-14-12-4 12-3z" fill="#ffede5" stroke="#a80c36" stroke-width="1"/>
     </svg>
   </h4>
   <span class="fest-star" aria-hidden="true">✦</span>
-  <h4 class="fest-name">СЕЛЕКТА
+  <h4 class="fest-name"><span>СЕЛЕКТА</span>
     <svg class="fest-burst" viewBox="0 0 80 80" aria-hidden="true"><path fill="#85062b" d="m45 0-5 34 31-15-24 23 33 8-35 2 12 27-22-22-12 21 4-26-27 4 24-13L8 18l24 17z"/></svg>
   </h4>
 </div>
