@@ -641,6 +641,214 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   color: #86142b;
   box-shadow: inset 0 0 0 1px var(--red);
 }
+</style><style>
+/* Shared pixel accents */
+:root {
+  --retro-ink: #560520;
+  --retro-red: #b71343;
+  --retro-dark: #790a2c;
+  --retro-paper: #fff3ec;
+  --retro-pink: #f7a6bf;
+  --retro-check: conic-gradient(#e96a97 25%, #fbd2de 0 50%, #e96a97 0 75%, #fbd2de 0);
+  --retro-star: polygon(46% 0,54% 0,54% 32%,62% 32%,62% 44%,100% 44%,100% 56%,62% 56%,62% 68%,54% 68%,54% 100%,46% 100%,46% 68%,38% 68%,38% 56%,0 56%,0 44%,38% 44%,38% 32%,46% 32%);
+}
+body { background:#fffaf6; }
+nav { background:#fff6f0; box-shadow:0 3px 0 #f4c2d0; }
+nav a:hover, nav a:focus-visible { text-decoration:underline; text-underline-offset:4px; }
+.hero { background:radial-gradient(ellipse at 50% 45%,#ffe4ec 0%,#fff5ee 68%,#fffaf6 100%); }
+.hero .spark { color:#b71343; }
+.hero .note { box-shadow:3px 3px 0 #efafc3; }
+.links a:nth-child(3) { background:#fff3ec; color:#790a2c; border-color:#790a2c; }
+section > h2 { position:relative; padding-right:68px; }
+section > h2::after {
+  content:""; position:absolute; right:0; bottom:11px; width:52px; height:26px;
+  background:var(--retro-check) 0 0/13px 13px;
+  clip-path:polygon(13% 0,100% 0,100% 52%,86% 52%,86% 100%,0 100%,0 48%,13% 48%);
+}
+section > h2:before { width:max-content; max-width:100%; }
+#music {
+  background:
+    linear-gradient(155deg,#ffe4ec 0%,#fff5ef 39%,#ffedf3 100%);
+}
+#music article.retro-project {
+  --red:var(--retro-red);
+  --pink:#ffc2d4;
+  position:relative; isolation:isolate; width:100%;
+  margin:0 0 clamp(32px,5vw,56px); padding:clamp(54px,7vw,68px) clamp(14px,3vw,30px) clamp(20px,4vw,36px);
+  border:2px solid var(--retro-ink); transform:none;
+  color:#2f1522;
+  background:linear-gradient(145deg,#fff1e9,#fff6f0 54%,#ffe4eb);
+  box-shadow:5px 5px 0 #f28aa9,6px 6px 0 1px var(--retro-ink),11px 11px 0 #f8b4c8,12px 12px 0 1px var(--retro-ink);
+}
+#music article.retro-project::before {
+  height:36px; top:2px; left:2px; right:2px;
+  padding:6px 12px; border-bottom:3px solid #ee6b93;
+  background:linear-gradient(100deg,#830a30,#b71343 62%,#8a0b33);
+  font:700 clamp(14px,2.4vw,20px)/1.12 'Pixelify Sans',monospace;
+  letter-spacing:.04em;
+}
+#music article.retro-project::after {
+  content:"− ×"; top:9px; right:9px; padding:0 4px;
+  background:#ffe5ed; color:var(--retro-ink);
+  font:700 15px/18px monospace; box-shadow:2px 2px 0 #ed7197;
+}
+#music article.retro-imba::before { content:"♫  MUSIC AGENCY"; }
+#music article.retro-nemiga::before { content:"♫  CASE / NEMIGA"; }
+#music article.retro-festival::before { content:"♫  FESTIVAL FILE"; }
+#music .retro-project h3.retro-wordmark {
+  margin:0; scroll-margin-top:94px;
+  color:var(--retro-dark); font-family:'Arial Black',Arial,sans-serif!important;
+  font-weight:950!important; font-style:italic; letter-spacing:-.075em; line-height:.9;
+  font-size:clamp(48px,10vw,112px);
+  text-shadow:2px 2px 0 #e75581,4px 4px 0 #ffc1d3;
+}
+#music .retro-divider {
+  display:flex; align-items:center; gap:0; margin:0;
+  color:var(--retro-dark); font:700 clamp(14px,2.5vw,20px)/1.2 Arial,sans-serif;
+  text-transform:uppercase;
+}
+#music .retro-divider span {
+  flex:0 1 auto; padding:6px 15px 6px 9px;
+  border:1px solid var(--retro-dark); background:var(--retro-paper);
+  box-shadow:3px 2px 0 #e98ba6;
+}
+#music .retro-divider::after {
+  content:""; flex:1; min-width:12px; height:13px;
+  background:var(--retro-check) 0 0/13px 13px;
+  border-block:1px solid #e9628a; transform:skewX(-13deg); transform-origin:left bottom;
+}
+#music .retro-project .retro-cases {
+  max-width:none; grid-template-columns:repeat(4,minmax(0,1fr));
+  margin:14px 0 0; gap:clamp(8px,1.4vw,16px);
+}
+#music .retro-project .retro-cases > .tile { margin-top:0; }
+#music .retro-project .retro-cases .screen { border:1px solid var(--retro-dark); }
+#music .retro-project .retro-cases .artist-title {
+  min-height:36px; font-size:clamp(12px,1.5vw,16px);
+  line-height:1.15; padding:7px; letter-spacing:0;
+}
+#music .retro-imba-lead { display:grid; grid-template-columns:minmax(0,1fr) clamp(90px,21vw,225px); align-items:center; gap:18px; }
+#music .retro-imba-title { display:flex; align-items:center; flex-wrap:wrap; gap:clamp(12px,3vw,32px); }
+#music .retro-orbit { position:relative; width:max-content; max-width:100%; padding:0 13px 6px 3px; }
+#music .retro-orbit::after {
+  content:""; position:absolute; z-index:1; width:75%; height:58%; bottom:2%; right:-1%;
+  border:2px solid var(--retro-dark); border-left-color:transparent; border-radius:50%;
+  transform:rotate(-25deg); pointer-events:none;
+}
+#music .retro-orbit svg { position:absolute; z-index:2; width:25px; left:-6px; top:8%; color:var(--retro-dark); }
+#music .retro-agency, #music .retro-festival-label {
+  display:block; padding:8px 11px; border:1px solid var(--retro-dark);
+  font-size:clamp(12px,1.8vw,16px); line-height:1.18; font-weight:850; text-transform:uppercase;
+  background:var(--retro-paper); box-shadow:2px 2px 0 #f5adbf;
+}
+#music .retro-role-line { display:flex; align-items:center; flex-wrap:wrap; gap:9px; margin-top:13px; color:var(--retro-red); }
+#music .retro-role-line span {
+  padding:6px 11px; background:var(--retro-red); color:#fff;
+  box-shadow:3px 3px 0 #ed8da9; font-size:clamp(14px,2.6vw,27px); font-weight:850; text-transform:uppercase;
+}
+#music .retro-wave { width:clamp(43px,9vw,112px); height:auto; }
+#music .retro-imba-copy p, #music .retro-nemiga-info p, #music .retro-lighthouse-body p {
+  margin:12px 0; font-size:clamp(14px,1.8vw,17px); line-height:1.4;
+}
+#music .retro-imba-art { position:relative; color:var(--retro-red); }
+#music .retro-headphones { display:block; width:100%; height:auto; }
+#music .retro-imba-art svg:not(.retro-headphones) { position:absolute; width:16%; height:auto; }
+#music .retro-imba-art svg:nth-child(2) { right:-4%; bottom:7%; }
+#music .retro-imba-art svg:nth-child(3) { left:0; top:6%; width:10%; color:#e2638b; }
+#music .retro-ticket {
+  position:relative; display:grid; grid-template-columns:minmax(0, 1fr) minmax(155px, .42fr); gap:17px;
+  padding:clamp(17px,3vw,32px) clamp(19px,4vw,42px); overflow:hidden;
+  border:1px solid var(--retro-dark);
+  background:radial-gradient(#e57f9b55 .75px,transparent 1px) 0 0/4px 4px,linear-gradient(150deg,#fff2e9,#ffd5e3);
+}
+#music .retro-ticket::before, #music .retro-ticket::after {
+  content:""; position:absolute; top:0; bottom:0; width:9px;
+  background:radial-gradient(circle at 0 50%,var(--retro-red) 0 6px,var(--retro-dark) 6.5px 7px,transparent 7.5px) 0 0/9px 24px;
+  pointer-events:none;
+}
+#music .retro-ticket::before { left:0; }
+#music .retro-ticket::after { right:0; transform:scaleX(-1); }
+#music .retro-festival h3.retro-wordmark { font-size:clamp(38px,7.8vw,89px); }
+#music .retro-ticket-stub {
+  display:grid; align-content:start; gap:12px; padding-left:clamp(11px,3vw,25px);
+  border-left:2px dashed #be5071; min-width:0;
+}
+#music .retro-access { display:flex; align-items:center; justify-content:space-between; gap:7px; font-weight:850; line-height:1.2; }
+#music .retro-access strong { color:var(--retro-red); }
+#music .retro-globe { width:41px; height:41px; flex:none; color:var(--retro-dark); }
+#music .retro-festival-label { transform:skewX(-7deg); }
+#music .retro-barcode {
+  height:30px; width:min(100%,160px); margin-left:auto;
+  background:repeating-linear-gradient(90deg,var(--retro-ink) 0 1px,transparent 1px 3px,var(--retro-ink) 3px 6px,transparent 6px 8px,var(--retro-ink) 8px 9px,transparent 9px 12px);
+}
+#music .retro-chips {
+  display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 0; padding:0; list-style:none;
+}
+#music .retro-chips li {
+  padding:5px 9px; border:1px solid var(--retro-dark);
+  background:#fff3ec; box-shadow:3px 2px 0 #ef8ca9; color:var(--retro-dark);
+  text-transform:uppercase; font-weight:850; font-size:clamp(12px,1.65vw,16px); line-height:1.2;
+}
+#music .retro-nemiga-grid { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.23fr); align-items:start; gap:clamp(12px,3vw,26px); }
+#music .retro-nemiga-title { display:flex; align-items:center; gap:10px; }
+#music .retro-nemiga-title svg { width:clamp(17px,4vw,40px); flex:none; color:var(--retro-dark); }
+#music .retro-nemiga h3.retro-wordmark { font-size:clamp(47px,7.1vw,89px); }
+#music .retro-nemiga-info .retro-duo { margin:8px 0 0; font-weight:700; text-transform:uppercase; }
+#music .retro-nemiga .retro-chips li { transform:skewX(-9deg); }
+#music .retro-month {
+  display:flex; gap:12px; align-items:center; padding:10px 16px;
+  color:var(--retro-dark); background:#ffd5e3; border:1px solid var(--retro-dark);
+  border-radius:0 16px 0 16px; box-shadow:3px 3px 0 #ea83a3;
+}
+#music .retro-month > span { font-size:26px; }
+#music .retro-month p { margin:0; }
+#music .retro-month strong, #music .retro-metrics dd {
+  font:700 clamp(23px,3.8vw,39px)/1 'Pixelify Sans',monospace;
+  letter-spacing:-.025em; color:var(--retro-dark);
+}
+#music .retro-lighthouse { padding:0 0 0 clamp(10px,2.4vw,22px); border-left:1px solid #cb577a; min-width:0; }
+#music .retro-lighthouse-body { display:grid; grid-template-columns:minmax(0,.66fr) minmax(0,1.5fr); gap:12px; margin-top:12px; }
+#music .retro-lighthouse-body p { margin:0 0 11px; }
+#music .retro-media-slot {
+  display:grid; grid-auto-rows:max-content; justify-items:center; align-content:center; gap:6px;
+  min-height:100px; padding:9px; border:1px dashed #b44d70; color:#78092c;
+  background:repeating-linear-gradient(135deg,#fff3ed 0 8px,#ffe5ed 8px 9px);
+  text-align:center; font-size:13px; line-height:1.25;
+}
+#music .retro-media-slot span { font-size:25px; }
+#music .retro-stat-slot { display:flex; align-items:center; justify-content:center; min-height:44px; margin-top:10px; }
+#music .retro-stat-slot span { font-size:17px; }
+#music .retro-metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:0; }
+#music .retro-metrics > div {
+  display:grid; grid-template-columns:auto minmax(0,1fr); align-content:center; gap:4px 7px;
+  padding:8px; border:1px solid var(--retro-dark); border-radius:10px 0 10px 0; background:#fff2eb;
+}
+#music .retro-metrics > div > span { grid-row:1 / 3; color:var(--retro-red); font-size:20px; }
+#music .retro-metrics dt { grid-column:2; grid-row:2; font-size:12px; line-height:1.2; overflow-wrap:anywhere; }
+#music .retro-metrics dd { grid-column:2; grid-row:1; margin:0; font-size:clamp(17px,2.6vw,29px); }
+@media (max-width: 930px) {
+  #music .retro-nemiga-grid { grid-template-columns:minmax(0,1fr); }
+  #music .retro-lighthouse { border-left:0; padding-left:0; }
+}
+@media (max-width: 620px) {
+  #music article.retro-project { box-shadow:4px 4px 0 #f28aa9,5px 5px 0 1px var(--retro-ink),8px 8px 0 #f8b4c8,9px 9px 0 1px var(--retro-ink); }
+  #music .retro-project .retro-cases { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #music .retro-imba-lead { grid-template-columns:minmax(0,1fr) 77px; gap:6px; }
+  #music .retro-imba-art { align-self:start; }
+  #music .retro-ticket { grid-template-columns:minmax(0,1fr); gap:14px; }
+  #music .retro-ticket-stub { grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; border-left:0; border-top:1px dashed #be5071; padding:10px 0 0; }
+  #music .retro-barcode { grid-column:1/-1; width:100%; margin:0; height:16px; }
+  #music .retro-globe { width:24px; height:24px; }
+  #music .retro-lighthouse-body { grid-template-columns:minmax(0,1fr); }
+  #music .retro-lighthouse-body .retro-media-slot { min-height:90px; }
+}
+@media (max-width: 360px) {
+  #music .retro-imba-lead { grid-template-columns:minmax(0,1fr) 57px; }
+  #music .retro-festival h3.retro-wordmark { font-size:34px; }
+  #music .retro-metrics > div { grid-template-columns:minmax(0,1fr); }
+  #music .retro-metrics > div > span { display:none; }
+  #music .retro-metrics dt, #music .retro-metrics dd { grid-column:1; }
+}
 </style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="id"><img src="portrait.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / ПРОДАКШН ↗</a><a href="#music">02 / МУЗЫКА ↗</a><a href="#marketing">03 / МАРКЕТИНГ ↗</a></div></div><section id="education" aria-labelledby="education-heading">
   <h2 class="education-heading" id="education-heading">Образование</h2>
   <div class="education-windows">
@@ -893,7 +1101,64 @@ section article:nth-of-type(even){padding:42px 24px 26px}
       <button type="button" aria-label="Следующий кадр" data-photo-step="1">→</button>
     </div>
   </div>
-</article></section><section id="music"><h2>Музыка</h2><article><div class="case-number">PROJECT / 01</div><h3 id="imba">IMBA</h3><div class="imba-credit"><span>Музыкальное агентство</span><span class="project-role">Контент-продюсер</span></div><div class="tiles vertical"><div class="tile"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-basta.mp4" data-clip-title="Баста, Elena Jaya" aria-label="Смотреть: Баста, Elena Jaya"><img src="imba-basta-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSGX27ffu/" target="_blank" rel="noopener noreferrer" aria-label="Баста и Elena Jaya в TikTok">LINK <span aria-hidden="true">↗</span></a></div><h4 class="artist-title imba-artist-title">Баста, Elena Jaya</h4></div><div class="tile"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-1.mp4" data-clip-title="Асия" aria-label="Смотреть: Асия"><img src="imba-1-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://www.instagram.com/share/EHsA61X38" target="_blank" rel="noopener noreferrer" aria-label="Асия в Instagram">LINK <span aria-hidden="true">↗</span></a></div><h4 class="artist-title imba-artist-title">Асия</h4></div><div class="tile"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-2.mp4" data-clip-title="Степан" aria-label="Смотреть: Степан"><img src="imba-2-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSGXYFRCA/" target="_blank" rel="noopener noreferrer" aria-label="Степан в TikTok">LINK <span aria-hidden="true">↗</span></a></div><h4 class="artist-title imba-artist-title">Степан</h4></div><div class="tile"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-3.mp4" data-clip-title="TaRi" aria-label="Смотреть: TaRi"><img src="imba-3-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSGXY4Lp2/" target="_blank" rel="noopener noreferrer" aria-label="TaRi в TikTok">LINK <span aria-hidden="true">↗</span></a></div><h4 class="artist-title imba-artist-title">TaRi</h4></div></div></article><article><div class="case-number">PROJECT / 02</div><h3>NEMIGA</h3><p>Контент-завод и маркетинг</p><div class="tiles vertical"><div class="tile"><div class="screen" aria-label="Место для видео">▷</div><span>Кейс 01</span></div><div class="tile"><div class="screen" aria-label="Место для видео">▷</div><span>Кейс 02</span></div><div class="tile"><div class="screen" aria-label="Место для видео">▷</div><span>Кейс 03</span></div></div></article><article><div class="case-number">PROJECT / 03</div><h3 id="music-festivals">PLUS ONE / SELECTA</h3><p>Фестивали электронной музыки<br>Идеи, съёмки, монтаж.</p><div class="tiles vertical">
+</article></section><section id="music"><h2>Музыка</h2><article class="retro-project retro-imba">
+<div class="retro-imba-lead">
+  <div class="retro-imba-copy">
+    <div class="retro-imba-title">
+      <div class="retro-orbit"><h3 id="imba" class="retro-wordmark">IMBA</h3><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 0h2v8h2v2h9v3h-9v2h-2v9h-2v-9H9v-2H0v-3h9V8h2z"/></svg></div>
+      <span class="retro-agency">Музыкальное агентство</span>
+    </div>
+    <div class="retro-role-line"><svg class="retro-wave" viewBox="0 0 120 44" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M2 20v4m5-7v10m5-14v18m5-25v32m5-30v28m5-24v20m5-31v42m5-29v16m5-23v30m5-24v18m5-27v36m5-25v14m5-22v30m5-25v20m5-23v26m5-34v42m5-29v16m5-22v28m5-21v14m5-26v38m5-27v16m5-12v8m5-6v4"/></svg><span>Контент-продюсер</span><b aria-hidden="true">❯❯❯</b></div>
+    <p>Разработка контент-стратегий, генерация креативных идей, продюсирование и реализация видеоконтента для артистов.</p>
+  </div>
+  <div class="retro-imba-art" aria-hidden="true"><svg class="retro-headphones" viewBox="0 0 160 148" aria-hidden="true" shape-rendering="crispEdges">
+<path fill="#f795b1" stroke="#690522" stroke-width="4" d="M22 93V56h6V38h10V25h13V16h17V9h31v7h17v9h13v13h9v19h5v37h-15V57h-6V42h-10V31h-15v-6H70v6H55v11H45v15h-6v36Z"/>
+<path fill="#a50838" d="M28 52h10V36h12V24h19v-8h29v8h18v10h10v13h7V36h-8V25h-13V16H99V9H68v7H51v9H38v13H28Z"/>
+<path fill="#cc2459" stroke="#690522" stroke-width="4" d="M17 79h18v7h9v37h-9v10H17v-6H9V88h8ZM112 81h23v8h10v36h-8v10h-23v-7h-8V91h6Z"/>
+<path fill="#ffb5c9" stroke="#690522" stroke-width="3" d="M22 88h13v9h5v22h-7v7H20v-8h-4V97h6Zm99 2h13v8h6v22h-7v8h-14v-7h-6V99h8Z"/>
+<path fill="#fff0eb" d="M119 100h11v15h-11zM22 98h7v16h-7zM67 28h23v4H67z"/>
+</svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 0h2v8h2v2h9v3h-9v2h-2v9h-2v-9H9v-2H0v-3h9V8h2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 0h2v8h2v2h9v3h-9v2h-2v9h-2v-9H9v-2H0v-3h9V8h2z"/></svg></div>
+</div>
+<h4 class="retro-divider"><span>Кейсы / Артисты</span></h4>
+<div class="tiles vertical retro-cases"><div class="tile"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-basta.mp4" data-clip-title="Баста, Elena Jaya" aria-label="Смотреть: Баста, Elena Jaya"><img src="imba-basta-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSGX27ffu/" target="_blank" rel="noopener noreferrer" aria-label="Баста и Elena Jaya в TikTok">LINK <span aria-hidden="true">↗</span></a></div><h4 class="artist-title imba-artist-title">Баста, Elena Jaya</h4></div><div class="tile"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-1.mp4" data-clip-title="Асия" aria-label="Смотреть: Асия"><img src="imba-1-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://www.instagram.com/share/EHsA61X38" target="_blank" rel="noopener noreferrer" aria-label="Асия в Instagram">LINK <span aria-hidden="true">↗</span></a></div><h4 class="artist-title imba-artist-title">Асия</h4></div><div class="tile"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-2.mp4" data-clip-title="Степан" aria-label="Смотреть: Степан"><img src="imba-2-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSGXYFRCA/" target="_blank" rel="noopener noreferrer" aria-label="Степан в TikTok">LINK <span aria-hidden="true">↗</span></a></div><h4 class="artist-title imba-artist-title">Степан</h4></div><div class="tile"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-3.mp4" data-clip-title="TaRi" aria-label="Смотреть: TaRi"><img src="imba-3-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSGXY4Lp2/" target="_blank" rel="noopener noreferrer" aria-label="TaRi в TikTok">LINK <span aria-hidden="true">↗</span></a></div><h4 class="artist-title imba-artist-title">TaRi</h4></div></div></article><article class="retro-project retro-nemiga">
+<div class="retro-nemiga-grid">
+  <div class="retro-nemiga-info">
+    <div class="retro-nemiga-title"><h3 id="nemiga" class="retro-wordmark">NEMIGA</h3><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 0h2v8h2v2h9v3h-9v2h-2v9h-2v-9H9v-2H0v-3h9V8h2z"/></svg></div>
+    <p class="retro-duo">Музыкальный дуэт</p>
+    <ul class="retro-chips"><li>Контент-завод</li><li>Посевы</li><li>Музыкальный маркетинг</li></ul>
+    <p>Ведение контент-завода, организация посевов в социальных сетях, генерация креативных идей для контент-завода и видео артистов.</p>
+    <div class="retro-month"><span aria-hidden="true">▣</span><p><strong>70–100</strong><br>видео ежемесячно</p></div>
+  </div>
+  <div class="retro-lighthouse">
+    <h4 class="retro-divider"><span>Кейс / «Маяк»</span></h4>
+    <div class="retro-lighthouse-body">
+      <div class="retro-media-slot"><span aria-hidden="true">▧</span>Обложка трека «Маяк»</div>
+      <div>
+        <p>Масштабирование музыкального релиза через пользовательский контент.</p>
+        <dl class="retro-metrics">
+          <div><span aria-hidden="true">♪</span><dt>видео в TikTok</dt><dd>137 000</dd></div>
+          <div><span aria-hidden="true">◎</span><dt>видео в Instagram на официальный звук</dt><dd>61 000</dd></div>
+          <div><span aria-hidden="true">↗</span><dt>новых видео в TikTok за два месяца работы</dt><dd>~70 000</dd></div>
+          <div><span aria-hidden="true">♫</span><dt>ежедневных прослушиваний на Яндекс Музыке</dt><dd>70–100 тыс.</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="retro-media-slot retro-stat-slot"><span aria-hidden="true">▥</span>Скриншоты статистики</div>
+  </div>
+</div>
+</article><article class="retro-project retro-festival">
+<div class="retro-ticket">
+  <div class="retro-ticket-main">
+    <h3 id="music-festivals" class="retro-wordmark">PLUS ONE /<br>SELECTA</h3>
+    <ul class="retro-chips"><li>Идеи</li><li>Съёмки</li><li>Монтаж</li></ul>
+  </div>
+  <div class="retro-ticket-stub">
+    <div class="retro-access"><span>ACCESS /<br><strong>BACKSTAGE</strong></span><svg viewBox="0 0 64 64" aria-hidden="true" class="retro-globe"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="32" r="28"/><ellipse cx="32" cy="32" rx="14" ry="28"/><path d="M4 32h56M9 17h46M9 47h46M32 4v56"/></g></svg></div>
+    <span class="retro-festival-label">Фестивали электронной музыки</span>
+    <div class="retro-barcode" aria-hidden="true"></div>
+  </div>
+</div>
+<div class="tiles vertical retro-cases">
     <div class="tile">
       <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-reel-src="https://www.instagram.com/reel/DVEYP6mCPTw/embed/" data-clip-title="DJ Podlesnov &amp; DJ S.A.Y" aria-label="Смотреть DJ Podlesnov &amp; DJ S.A.Y"><img src="ig-DVEYP6mCPTw.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
       <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://www.instagram.com/reel/DVEYP6mCPTw/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: DJ Podlesnov &amp; DJ S.A.Y"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>LINK</span><span aria-hidden="true">↗</span></a></div>
