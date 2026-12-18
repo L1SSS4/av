@@ -1036,11 +1036,9 @@ section > h2:before { width:max-content; max-width:100%; }
   padding:clamp(8px,1.7vw,18px); border:1px solid var(--mk-edge); border-radius:9px;
   color:var(--mk-paper); background:linear-gradient(145deg,#272125 62%,#513041);
 }
-#marketing .mk-stat > span:first-child { padding-right:16px; font-size:clamp(11px,1.35vw,16px); overflow-wrap:anywhere; }
+#marketing .mk-stat > span:first-child { font-size:clamp(11px,1.35vw,16px); overflow-wrap:anywhere; }
 #marketing .mk-stat strong { font-size:clamp(19px,3.8vw,42px); line-height:1; white-space:nowrap; }
 #marketing .mk-stat b { padding:3px 6px; border-radius:5px; background:var(--mk-pink); color:#381727; font-size:clamp(11px,1.3vw,15px); }
-#marketing .mk-stat .mk-arrow { position:absolute; top:7px; right:8px; }
-#marketing .mk-stat:hover,#marketing .mk-stat:focus-visible { outline:2px solid var(--mk-pink); outline-offset:1px; }
 @media (max-width:760px) {
   #marketing .mk-details { padding:0 0 14px; border-right:0; border-bottom:1px solid var(--mk-edge); }
 }
@@ -1064,13 +1062,12 @@ section > h2:before { width:max-content; max-width:100%; }
 #marketing .mk-spotify { padding:11px; border:1px solid var(--mk-edge); border-radius:9px; }
 #marketing .mk-stats { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:8px; }
 #marketing .mk-network {
-  display:grid; grid-template-columns:auto minmax(0,.8fr) minmax(0,1.3fr) auto; align-items:center;
+  display:grid; grid-template-columns:auto minmax(0,.8fr) minmax(0,1.3fr); align-items:center;
   gap:clamp(8px,2vw,20px); margin-top:18px; padding:clamp(9px,1.7vw,17px); border:1px solid var(--mk-edge); border-radius:8px; background:#2c242a;
 }
 #marketing .mk-network svg { width:clamp(30px,5.75vw,66px); color:var(--mk-pink); }
 #marketing .mk-network h4 { font-style:italic; font-size:clamp(14px,2.25vw,27px); }
 #marketing .mk-network p { margin:0; padding-left:clamp(8px,1.5vw,17px); border-left:1px solid var(--mk-edge); }
-#marketing .mk-network > span { color:var(--mk-pink); }
 @media (max-width:760px) {
   #marketing .mk-library,#marketing .mk-global { grid-template-columns:minmax(0,1fr); }
   #marketing .mk-lead { grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); }
@@ -1080,7 +1077,7 @@ section > h2:before { width:max-content; max-width:100%; }
   #marketing .mk-lead { grid-template-columns:minmax(0,1fr); }
   #marketing .mk-lead h3 br { display:none; }
   #marketing .mk-lead p { border-left:0; padding:0; }
-  #marketing .mk-network { grid-template-columns:auto minmax(0,1fr) auto; }
+  #marketing .mk-network { grid-template-columns:auto minmax(0,1fr); }
   #marketing .mk-network p { grid-column:1/-1; grid-row:2; border-left:0; padding:0; }
 }
 #marketing .mk-cover { position:relative; }
@@ -1602,12 +1599,12 @@ section > h2:before { width:max-content; max-width:100%; }
           <div class="mk-spotify">
             <h4><svg viewBox="0 0 32 32" width="29" height="29" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="currentColor"/><path d="M7 12c6-2 12-1.6 18 2m-17 3c5-1.5 10-.9 15 1.8m-14 3c4-1.1 8-.5 12 1.6" fill="none" stroke="#242124" stroke-width="2.1" stroke-linecap="round"/></svg>Spotify Analytics</h4>
             <div class="mk-stats">
-              <a class="mk-stat" href="papafunk-streams.jpg" target="_blank" rel="noopener noreferrer">
-                <span>Прослушивания</span><strong>266 760</strong><b aria-label="Рост на 1080%">▲ 1080%</b><span class="mk-arrow" aria-hidden="true">↗</span>
-              </a>
-              <a class="mk-stat" href="papafunk-listeners.jpg" target="_blank" rel="noopener noreferrer">
-                <span>Слушатели</span><strong>67 914</strong><b aria-label="Рост на 396%">▲ 396%</b><span class="mk-arrow" aria-hidden="true">↗</span>
-              </a>
+              <div class="mk-stat">
+                <span>Прослушивания</span><strong>266 760</strong><b aria-label="Рост на 1080%">▲ 1080%</b>
+              </div>
+              <div class="mk-stat">
+                <span>Слушатели</span><strong>67 914</strong><b aria-label="Рост на 396%">▲ 396%</b>
+              </div>
             </div>
           </div>
         </div>
@@ -1616,7 +1613,6 @@ section > h2:before { width:max-content; max-width:100%; }
         <svg viewBox="0 0 80 50" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><ellipse cx="40" cy="25" rx="37" ry="22"/><ellipse cx="40" cy="25" rx="23" ry="22"/><ellipse cx="40" cy="25" rx="11" ry="22"/><path d="M3 25h74M10 12q30 10 60 0M10 38q30-10 60 0"/></svg>
         <h4>CREATOR CONTACTS</h4>
         <p>Собственная база рабочих контактов с зарубежными эдиторами и контент-креаторами для продвижения музыкальных релизов на международном рынке</p>
-        <span aria-hidden="true">↗</span>
       </div>
     </div>
   </article>
