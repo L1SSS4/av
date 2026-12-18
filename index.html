@@ -51,10 +51,10 @@ section article:nth-of-type(even){padding:42px 24px 26px}
   display:grid; grid-template-columns:minmax(0,1.48fr) minmax(0,.92fr) minmax(35px,.49fr);
   align-items:center; gap:clamp(7px,3vw,36px); margin:0 0 clamp(19px,4vw,47px);
 }
-#education .edu-brand { position:relative; isolation:isolate; padding:3% 3% 5%; }
+#education .edu-brand { position:relative; isolation:isolate; container-type:inline-size; padding:3% 3% 5%; }
 #education .edu-brand h2 {
-  margin:0; padding:0; color:var(--edu-ink); font-family:'Arial Black','Golos Text',Arial,sans-serif!important;
-  font-size:clamp(25px,5.25vw,70px); line-height:.97; font-weight:950!important; font-style:italic; letter-spacing:-.08em;
+  margin:0; padding:0; border:0; color:var(--edu-ink); font-family:'Arial Black','Golos Text',Arial,sans-serif!important;
+  font-size:clamp(16px,11.8cqi,64px); line-height:.97; font-weight:950!important; font-style:italic; letter-spacing:-.08em;
   text-transform:uppercase;
 }
 #education .edu-brand h2::before,#education .edu-brand h2::after { content:none; }
@@ -106,9 +106,8 @@ section article:nth-of-type(even){padding:42px 24px 26px}
 @media (max-width:620px) {
   #education .edu-lead { grid-template-columns:minmax(0,1.48fr) minmax(0,1fr); gap:8px; }
   #education .edu-check { display:none; }
-  #education .edu-brand h2 { font-size:clamp(21px,6.15vw,36px); }
   #education .edu-intro { font-size:clamp(11px,3.25vw,18px); }
-  #education .edu-cards { grid-template-columns:minmax(0,1fr); gap:14px; padding:0 5px; }
+  #education .edu-cards { grid-template-columns:minmax(0,1fr); grid-auto-rows:1fr; gap:14px; padding:0 5px; }
   #education .edu-school h3 { gap:12px; }
   #education .edu-name { font-size:clamp(11px,3.3vw,16px); }
   #education .edu-school p { font-size:clamp(13px,3.8vw,18px); }
