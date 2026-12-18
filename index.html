@@ -721,7 +721,7 @@ section > h2:before { width:max-content; max-width:100%; }
   max-width:none; grid-template-columns:repeat(4,minmax(0,1fr));
   margin:14px 0 0; gap:clamp(8px,1.4vw,16px);
 }
-#music .retro-project .retro-cases > .tile { margin-top:0; }
+#music article.retro-project .retro-cases > .tile:nth-child(n) { margin-top:0; }
 #music .retro-project .retro-cases .screen { border:1px solid var(--retro-dark); }
 #music .retro-project .retro-cases .artist-title {
   min-height:36px; font-size:clamp(12px,1.5vw,16px);
@@ -848,6 +848,19 @@ section > h2:before { width:max-content; max-width:100%; }
   #music .retro-metrics > div { grid-template-columns:minmax(0,1fr); }
   #music .retro-metrics > div > span { display:none; }
   #music .retro-metrics dt, #music .retro-metrics dd { grid-column:1; }
+}
+</style><style>
+#music .retro-festival-band {
+  position:relative; isolation:isolate; display:grid; align-items:center;
+  min-height:86px; margin-top:10px; padding:13px;
+  overflow:hidden; border:1px solid var(--retro-dark); color:#ffb3cf;
+  background:radial-gradient(#ffe1ed50 .7px,transparent 1px) 0 0/4px 4px,linear-gradient(140deg,#7c0a2e,#ca2e62);
+}
+#music .retro-festival-band svg { position:absolute; inset:0; width:100%; height:100%; opacity:.7; }
+#music .retro-festival-band span {
+  position:relative; justify-self:end; padding:5px 10px;
+  transform:rotate(-7deg); border:2px dashed var(--retro-dark); outline:3px solid #ffc1d3;
+  background:#ffc1d3; color:var(--retro-dark); font:800 14px/1.05 Arial,sans-serif;
 }
 </style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="id"><img src="portrait.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / ПРОДАКШН ↗</a><a href="#music">02 / МУЗЫКА ↗</a><a href="#marketing">03 / МАРКЕТИНГ ↗</a></div></div><section id="education" aria-labelledby="education-heading">
   <h2 class="education-heading" id="education-heading">Образование</h2>
@@ -1157,6 +1170,10 @@ section > h2:before { width:max-content; max-width:100%; }
     <span class="retro-festival-label">Фестивали электронной музыки</span>
     <div class="retro-barcode" aria-hidden="true"></div>
   </div>
+</div>
+<div class="retro-festival-band" aria-hidden="true">
+  <svg viewBox="0 0 640 96" preserveAspectRatio="none"><path fill="none" stroke="currentColor" stroke-width="2" d="M0 68h24V50h24v10h24V32h24v32h24V44h24v-9h24v21h24V18h24v56h24V40h24v9h24V25h24v56h24V12h24v45h24V33h24v41h24V49h24V25h24v43h24V40h24v16h24V30h24v31h24V44h24v24h64"/></svg>
+  <span>FESTIVAL<br>CONTENT</span>
 </div>
 <div class="tiles vertical retro-cases">
     <div class="tile">
