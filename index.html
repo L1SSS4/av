@@ -1063,6 +1063,17 @@ section > h2:before { width:max-content; max-width:100%; }
   #music .nf-work { border-right:0; padding:0 0 12px; border-bottom:1px solid #e39bb0; }
   #music .nf-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
+#music .nf-case { min-width:0; display:grid; grid-template-rows:auto 1fr auto; gap:5px; }
+#music .nf-case .nf-slot { padding:0; clip-path:none; box-shadow:none; border:1px solid #be718a; }
+#music .nf-case .nf-slot::before,#music .nf-case .nf-slot::after { display:block; z-index:1; pointer-events:none; }
+#music .nf-case .nf-slot:has(video)::before,#music .nf-case .nf-slot:has(video)::after { display:none; }
+#music .nf-case .video-cover b { padding:5px 9px; }
+#music .nf-case h5 { margin:2px 0 0; font-size:clamp(12px,1.3vw,16px); line-height:1.2; }
+#music .nf-source {
+  justify-self:start; display:inline-flex; align-items:center; gap:5px; padding:4px 6px;
+  color:var(--pa-line); border:1px solid currentColor; border-radius:4px; font-size:11px; font-weight:700;
+}
+#music .nf-source:hover,#music .nf-source:focus-visible { background:var(--pa-line); color:var(--pa-paper); }
 </style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#production">PRODUCTION</a><a href="#music">MUSIC</a><a href="#marketing">MARKETING</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="id"><img src="portrait.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / PRODUCTION ↗</a><a href="#music">02 / MUSIC ↗</a><a href="#marketing">03 / MARKETING ↗</a></div></div><section id="education" aria-labelledby="education-heading">
   <div class="edu-window">
     <div class="edu-bar">
@@ -1347,10 +1358,34 @@ section > h2:before { width:max-content; max-width:100%; }
       <div class="nf-examples">
         <h4>Примеры контента</h4>
         <div class="nf-grid">
-          <div class="nf-slot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg><span>Видео позже</span></div>
-          <div class="nf-slot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg><span>Видео позже</span></div>
-          <div class="nf-slot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg><span>Видео позже</span></div>
-          <div class="nf-slot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg><span>Видео позже</span></div>
+          <div class="nf-case">
+            <div class="screen video-screen reel-screen nf-slot">
+              <button type="button" class="video-cover local-clip-cover" data-clip-src="nemiga-1.mp4" data-clip-title="Футажи" aria-label="Смотреть: Футажи"><img src="nemiga-1.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button>
+            </div>
+            <h5>Футажи</h5>
+            <a class="nf-source" href="https://www.instagram.com/share/Bo4uMVf3N0" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: Футажи">Instagram <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="nf-case">
+            <div class="screen video-screen reel-screen nf-slot">
+              <button type="button" class="video-cover local-clip-cover" data-clip-src="nemiga-2.mp4" data-clip-title="Мемы" aria-label="Смотреть: Мемы"><img src="nemiga-2.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button>
+            </div>
+            <h5>Мемы</h5>
+            <a class="nf-source" href="https://www.instagram.com/share/DvAtKS0Vo" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: Мемы">Instagram <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="nf-case">
+            <div class="screen video-screen reel-screen nf-slot">
+              <button type="button" class="video-cover local-clip-cover" data-clip-src="nemiga-3.mp4" data-clip-title="Нарезки с интервью" aria-label="Смотреть: Нарезки с интервью"><img src="nemiga-3.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button>
+            </div>
+            <h5>Нарезки с интервью</h5>
+            <a class="nf-source" href="https://www.instagram.com/share/QG9e3b82M" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: Нарезки с интервью">Instagram <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="nf-case">
+            <div class="screen video-screen reel-screen nf-slot">
+              <button type="button" class="video-cover local-clip-cover" data-clip-src="nemiga-4.mp4" data-clip-title="Нарезки с клипов" aria-label="Смотреть: Нарезки с клипов"><img src="nemiga-4.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button>
+            </div>
+            <h5>Нарезки с клипов</h5>
+            <a class="nf-source" href="https://www.instagram.com/share/EOHM-P3tR" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: Нарезки с клипов">Instagram <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
       </div>
     </div>
