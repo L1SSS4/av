@@ -525,73 +525,6 @@ section article:nth-of-type(even){padding:42px 24px 26px}
 #music .festival-artist-title { margin-top: 0; text-transform: uppercase; }
 :is(#music, #production) .reel-screen:has(.local-clip-cover, .local-clip-player, .reel-embed-player) { aspect-ratio: 9 / 16; }
 </style><style>#music .tiktok-video-cover { aspect-ratio: 9 / 16; } #music .tiktok-video-cover img { width: 100%; height: 100%; object-fit: cover; }</style><style>
-#music .personal-tiktok-feature {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-  align-items: start;
-  gap: 14px;
-  max-width: 950px;
-  margin-top: 16px;
-}
-#music .personal-tiktok-story { min-width: 0; }
-#music .personal-tiktok-story > h4 {
-  margin: 0;
-  color: var(--red);
-  font-size: clamp(24px, 3.2vw, 36px);
-  line-height: 1.1;
-  letter-spacing: -.03em;
-}
-#music .personal-tiktok-story p { margin: 12px 0; }
-#music .personal-tiktok-story strong { color: var(--red); }
-#music .tiktok-profile-window {
-  margin: 12px 0 8px;
-  border: 1px solid var(--red);
-  box-shadow: 3px 3px 0 var(--pink);
-  background: white;
-}
-#music .tiktok-profile-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 9px;
-  background: var(--red);
-  color: white;
-  font-size: 13px;
-  font-weight: bold;
-}
-#music .tiktok-profile-window img { display: block; width: 100%; height: auto; }
-#music .tiktok-profile-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  min-height: 44px;
-  color: var(--red);
-  font-size: 14px;
-  font-weight: bold;
-}
-#music .tiktok-profile-button:hover { text-decoration: underline; text-underline-offset: 3px; }
-#music .tiktok-profile-code { font-size: 12px; }
-#music .personal-tiktok-artists {
-  margin: 24px 0 0;
-  color: var(--red);
-  font-size: 18px;
-}
-#music .personal-tiktok-videos {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin-top: 14px;
-}
-#music .personal-tiktok-caption {
-  margin: 0;
-  padding: 5px 7px;
-  background: var(--red);
-  color: white;
-  font-size: 12px;
-}
-@media (max-width: 640px) {
-  #music .personal-tiktok-feature { grid-template-columns: minmax(0, 1fr); }
-  #music .personal-tiktok-videos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
 </style><style>
 #production .project-role, #music .project-role {
   display: inline-flex;
@@ -1084,6 +1017,120 @@ section > h2:before { width:max-content; max-width:100%; }
 #marketing .mk-cover img { position:absolute; inset:0; }
 #marketing .mk-cover img[hidden] { display:none; }
 @media (max-width:620px) { nav div:has(a[href="#marketing"]) { gap:8px 13px; } }
+#music article.personal-account {
+  --pa-ink:#242124; --pa-paper:#fff4ed; --pa-pink:#ffb1c9; --pa-line:#ac173e;
+  width:100%; margin:0; padding:0; border:1px solid var(--pa-line); border-radius:12px;
+  background:#fff3ee; color:var(--pa-ink); box-shadow:4px 4px #f4c3d1; transform:none;
+  scroll-margin-top:135px;
+}
+#music article.personal-account::before,#music article.personal-account::after { content:none; }
+#music .pa-bar {
+  display:flex; justify-content:space-between; align-items:center; padding:9px clamp(12px,2.4vw,27px);
+  border-bottom:1px solid var(--pa-line); border-radius:11px 11px 0 0; background:#fff8f1;
+  font:700 clamp(14px,1.8vw,20px)/1.15 'Pixelify Sans',monospace;
+}
+#music .pa-bar b { color:var(--pa-line); }
+#music .pa-content { padding:clamp(12px,2.4vw,27px); }
+#music .pa-intro {
+  display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,1.12fr) minmax(0,1.48fr);
+  gap:clamp(11px,1.75vw,22px); align-items:center;
+}
+#music .pa-heading-wrap { position:relative; container-type:inline-size; }
+#music .pa-heading-wrap h3 {
+  margin:0; color:var(--pa-ink); font:900 italic clamp(20px,12cqi,43px)/.95 'Arial Black',Arial,sans-serif!important;
+  letter-spacing:-.065em; text-transform:uppercase;
+}
+#music .pa-pixels {
+  position:absolute; right:3px; top:0; width:8px; height:8px;
+  background:#e4527e; box-shadow:-8px 8px #ae153c,-16px 16px #f3a5bd;
+}
+#music .pa-story { border-left:1px solid var(--pa-line); padding-left:clamp(9px,1.8vw,22px); }
+#music .pa-tag {
+  display:inline-block; padding:4px 7px; color:var(--pa-line); border:1px solid currentColor; border-radius:4px;
+  font:700 12px/1 'Pixelify Sans',monospace; letter-spacing:.04em;
+}
+#music .pa-story p { margin:7px 0 0; font-size:clamp(13px,1.28vw,16px); line-height:1.4; }
+#music .pa-stats { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(7px,1vw,12px); }
+#music .pa-stats a {
+  position:relative; display:grid; align-content:start; gap:7px; min-width:0;
+  padding:clamp(8px,1.4vw,16px); border:1px solid #d87d9a; border-radius:9px;
+  background:var(--pa-ink); color:var(--pa-paper);
+}
+#music .pa-stats strong {
+  color:var(--pa-pink); font:900 italic clamp(18px,2.65vw,37px)/1 'Arial Black',Arial,sans-serif;
+  letter-spacing:-.07em; text-transform:uppercase; white-space:nowrap;
+}
+#music .pa-stats a > span {
+  padding-right:11px; font-size:clamp(10px,1.15vw,14px); line-height:1.22; text-transform:uppercase;
+}
+#music .pa-stats b { position:absolute; bottom:7px; right:8px; color:var(--pa-pink); }
+#music .pa-profile {
+  display:flex; align-items:center; gap:clamp(8px,1.4vw,17px); margin-top:clamp(15px,2vw,24px);
+  padding:10px 0 clamp(12px,1.55vw,19px); border-top:1px solid #db4873;
+}
+#music .pa-avatar {
+  position:relative; display:block; flex:none; width:clamp(38px,5vw,57px); aspect-ratio:1;
+  overflow:hidden; border:1px solid #ec92ad; border-radius:50%; background:#f6c0d0;
+}
+#music .pa-avatar img { position:absolute; left:-419%; top:-46%; width:550%; max-width:none; height:auto; }
+#music .pa-name { display:grid; gap:2px; padding-right:clamp(7px,1.55vw,18px); border-right:1px solid var(--pa-line); }
+#music .pa-name strong { font-size:clamp(17px,2vw,25px); line-height:1; }
+#music .pa-name span { font-size:13px; }
+#music .pa-profile-link {
+  display:inline-flex; align-items:center; gap:5px; padding:8px clamp(6px,1.2vw,13px);
+  background:var(--pa-ink); color:var(--pa-pink); border:1px solid #d87d9a; border-radius:6px;
+  font:700 clamp(11px,1.25vw,15px)/1 'Pixelify Sans',monospace; white-space:nowrap;
+}
+#music .pa-stats a:focus-visible,#music .pa-profile-link:focus-visible { outline:2px solid var(--pa-line); outline-offset:2px; }
+#music .pa-stats a:hover,#music .pa-profile-link:hover { background:#433039; }
+#music .pa-slices {
+  margin-left:auto; width:clamp(15px,4vw,43px); height:21px; transform:skewX(-26deg);
+  background:repeating-linear-gradient(90deg,transparent 0 25%,#df346a 25% 31%);
+}
+#music .pa-cases {
+  --pa-gap:clamp(7px,1.1vw,14px); --pa-pad:clamp(8px,1.25vw,15px); --pa-arrow:clamp(20px,3vw,37px);
+  --pa-caption:50px; --pa-group-title:32px;
+  display:grid; align-items:stretch; gap:var(--pa-gap);
+  /* Give the original and the three grouped cases identical media widths. */
+  grid-template-columns:calc((100% - var(--pa-arrow) - 4 * var(--pa-gap) - 4 * var(--pa-pad) - 4px) / 4 + 2 * var(--pa-pad) + 2px) var(--pa-arrow) minmax(0,1fr);
+}
+#music .pa-original,#music .pa-spread { min-width:0; padding:var(--pa-pad); border:1px solid var(--pa-line); border-radius:10px; }
+#music .pa-original { background:var(--pa-ink); color:var(--pa-paper); border-color:#ce7393; }
+#music .pa-spread { background:#fff0ee; }
+#music .pa-original h4,#music .pa-spread h4 {
+  margin:0; font-size:clamp(15px,1.8vw,23px); line-height:1.15; font-weight:850;
+}
+#music .pa-original h4 { display:grid; align-content:center; gap:4px; min-height:calc(var(--pa-group-title) + var(--pa-caption)); }
+#music .pa-original h4 em { font-size:.72em; font-weight:500; color:var(--pa-pink); }
+#music .pa-spread h4 { display:flex; align-items:center; min-height:var(--pa-group-title); border-bottom:1px dashed #e39bb0; }
+#music .pa-flow { align-self:center; justify-self:center; color:var(--pa-line); font:800 clamp(21px,3vw,38px)/1 Arial,sans-serif; }
+#music .pa-video-row { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--pa-gap); }
+#music .pa-media { min-width:0; }
+#music .pa-media h5 {
+  display:grid; align-content:center; min-height:var(--pa-caption); margin:0; padding:4px 0;
+  font-size:clamp(11px,1.25vw,16px); line-height:1.15; text-align:center;
+}
+#music .pa-media h5 small { font-size:.82em; font-weight:500; }
+#music .pa-media .screen.reel-screen { aspect-ratio:9/16; border:1px solid #bf6d87; border-radius:6px; clip-path:none; box-shadow:none; }
+#music .pa-media .local-clip-social-row { display:flex; justify-content:flex-end; padding-top:5px; }
+#music .pa-media .local-clip-social { position:static; min-height:33px; transform:none; padding:0 6px; gap:4px; font-size:11px; box-shadow:none; border-color:#e498b0; }
+#music .pa-media .video-cover b { padding:5px 10px; }
+.music-marketing-ticker.ticker { background:#242124; color:#ffb1c9; border-block:1px solid #86374e; }
+@media (max-width:900px) {
+  #music .pa-intro { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #music .pa-stats { grid-column:1/-1; }
+}
+@media (max-width:640px) {
+  #music .pa-cases { grid-template-columns:minmax(0,1fr); --pa-caption:60px; --pa-group-title:34px; }
+  #music .pa-flow { transform:rotate(90deg); }
+  #music .pa-original h4 { min-height:0; margin-bottom:8px; text-align:center; }
+  #music .pa-original .pa-media { width:calc((100% - 2 * var(--pa-gap)) / 3); margin-inline:auto; }
+}
+@media (max-width:410px) {
+  #music .pa-intro { grid-template-columns:minmax(0,1fr); }
+  #music .pa-story { border-left:0; padding-left:0; }
+  #music .pa-heading-wrap { width:min(100%,255px); }
+}
 </style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#production">PRODUCTION</a><a href="#music">MUSIC</a><a href="#marketing">MARKETING</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="id"><img src="portrait.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / PRODUCTION ↗</a><a href="#music">02 / MUSIC ↗</a><a href="#marketing">03 / MARKETING ↗</a></div></div><section id="education" aria-labelledby="education-heading">
   <div class="edu-window">
     <div class="edu-bar">
@@ -1470,41 +1517,55 @@ section > h2:before { width:max-content; max-width:100%; }
   </svg>
 </div>
 <span class="fest-corner top" aria-hidden="true"></span><span class="fest-corner bottom" aria-hidden="true"></span>
-</article><article><div class="case-number">PROJECT / 04</div><h3 id="personal-tiktok">Личный музыкальный аккаунт</h3>
-<div class="personal-tiktok-feature">
-  <div class="tile">
-    <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="personal-tiktok-1.mp4" data-clip-title="Самый популярный кавер" aria-label="Смотреть: Самый популярный кавер"><img src="tiktok-cover-l1c4.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
-    <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSskNjRVd/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в TikTok: Самый популярный кавер">LINK <span aria-hidden="true">↗</span></a></div>
-    <h4 class="personal-tiktok-caption">Мой кавер / Original sound</h4>
+</article><article id="personal-tiktok" class="personal-account" aria-labelledby="pa-heading">
+  <header class="pa-bar"><span>PROJECT / <b>04</b></span><b aria-hidden="true">−</b></header>
+  <div class="pa-content">
+    <div class="pa-intro">
+      <div class="pa-heading-wrap"><h3 id="pa-heading">Личный <br>музыкальный <br>аккаунт</h3><span class="pa-pixels" aria-hidden="true"></span></div>
+      <div class="pa-story"><span class="pa-tag">VIRAL SOUND</span><p>Создала <strong>кавер</strong> с вирусным потенциалом, под который органически начали снимать контент <strong>популярные артисты и блогеры</strong></p></div>
+      <div class="pa-stats">
+        <a href="tica-tiktok-profile.jpg" target="_blank" rel="noopener noreferrer" aria-label="427 тыс. подписчиков в профиле. Открыть скриншот"><strong>427 тыс.</strong><span>Подписчиков в профиле</span><b aria-hidden="true">↗</b></a>
+        <a href="tica-tiktok-profile.jpg" target="_blank" rel="noopener noreferrer" aria-label="11 млн лайков в профиле. Открыть скриншот"><strong>11 млн</strong><span>Лайков в профиле</span><b aria-hidden="true">↗</b></a>
+      </div>
+    </div>
+    <div class="pa-profile">
+      <span class="pa-avatar" aria-hidden="true"><img src="tica-tiktok-profile.jpg" alt="" loading="lazy" decoding="async"></span>
+      <div class="pa-name"><strong>Lica</strong><span>@l1.c4</span></div>
+      <a class="pa-profile-link" href="https://www.tiktok.com/@l1.c4" target="_blank" rel="noopener noreferrer" aria-label="Открыть профиль Lica в TikTok">VIEW PROFILE <span aria-hidden="true">↗</span></a>
+      <span class="pa-slices" aria-hidden="true"></span>
+    </div>
+    <div class="pa-cases">
+      <div class="pa-original">
+        <h4>Мой кавер <em>Original sound</em></h4>
+        <div class="pa-media">
+          <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="personal-tiktok-1.mp4" data-clip-title="Самый популярный кавер" aria-label="Смотреть: Самый популярный кавер"><img src="tiktok-cover-l1c4.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
+          <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSskNjRVd/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в TikTok: Самый популярный кавер">LINK <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </div>
+      <span class="pa-flow" aria-hidden="true">→</span>
+      <div class="pa-spread">
+        <h4>Под мой звук снимали</h4>
+        <div class="pa-video-row">
+          <div class="pa-media">
+            <h5>Клава Кока</h5>
+            <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="personal-tiktok-2.mp4" data-clip-title="Клава Кока" aria-label="Смотреть: Клава Кока"><img src="tiktok-cover-klava.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
+            <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSsh3XDWr/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в TikTok: Клава Кока">LINK <span aria-hidden="true">↗</span></a></div>
+          </div>
+          <div class="pa-media">
+            <h5>Дава и Даша Дошик</h5>
+            <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="personal-tiktok-3.mp4" data-clip-title="Дава и Даша Дошик" aria-label="Смотреть: Дава и Даша Дошик"><img src="personal-tiktok-3-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
+            <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSsG7weBR/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в TikTok: Дава и Даша Дошик">LINK <span aria-hidden="true">↗</span></a></div>
+          </div>
+          <div class="pa-media">
+            <h5>Надя Дорофеева <small>(Время и Стекло)</small></h5>
+            <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="personal-tiktok-4.mp4" data-clip-title="Надя Дорофеева (Время и Стекло)" aria-label="Смотреть: Надя Дорофеева (Время и Стекло)"><img src="personal-tiktok-4.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
+            <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSsGvSknu/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в TikTok: Надя Дорофеева (Время и Стекло)">LINK <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
-  <div class="personal-tiktok-story">
-    <h4>VIRAL SOUND</h4>
-    <p>Создала <strong>кавер</strong> с вирусным потенциалом, под который органически начали снимать контент <strong>популярные артисты и блогеры</strong></p>
-    <div class="tiktok-profile-window">
-  <div class="tiktok-profile-bar"><span>TIKTOK / @l1.c4</span><span aria-hidden="true">▪ ▪</span></div>
-  <img src="tica-tiktok-profile.jpg" width="1320" height="389" alt="Профиль Lica, @l1.c4. 427 тыс. подписчиков и 11 млн лайков." loading="lazy" decoding="async">
-</div>
-    <a class="tiktok-profile-button" href="https://www.tiktok.com/@l1.c4" target="_blank" rel="noopener noreferrer" aria-label="Открыть профиль Lica в TikTok"><span aria-hidden="true">▶</span> VIEW PROFILE <span class="tiktok-profile-code" aria-hidden="true">[ TT ]</span></a>
-  </div>
-</div>
-<h4 class="personal-tiktok-artists">Под мой звук снимали</h4>
-<div class="tiles vertical personal-tiktok-videos">
-  <div class="tile">
-    <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="personal-tiktok-2.mp4" data-clip-title="Клава Кока" aria-label="Смотреть: Клава Кока"><img src="tiktok-cover-klava.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
-    <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSsh3XDWr/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в TikTok: Клава Кока">LINK <span aria-hidden="true">↗</span></a></div>
-    <h4 class="personal-tiktok-caption">Клава Кока</h4>
-  </div>
-  <div class="tile">
-    <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="personal-tiktok-3.mp4" data-clip-title="Дава и Даша Дошик" aria-label="Смотреть: Дава и Даша Дошик"><img src="personal-tiktok-3-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
-    <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSsG7weBR/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в TikTok: Дава и Даша Дошик">LINK <span aria-hidden="true">↗</span></a></div>
-    <h4 class="personal-tiktok-caption">Дава и Даша Дошик</h4>
-  </div>
-  <div class="tile">
-    <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="personal-tiktok-4.mp4" data-clip-title="Надя Дорофеева (Время и Стекло)" aria-label="Смотреть: Надя Дорофеева (Время и Стекло)"><img src="personal-tiktok-4.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
-    <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSsGvSknu/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в TikTok: Надя Дорофеева (Время и Стекло)">LINK <span aria-hidden="true">↗</span></a></div>
-    <h4 class="personal-tiktok-caption">Надя Дорофеева (Время и Стекло)</h4>
-  </div>
-</div></article></section><div class="ticker" aria-hidden="true"><div>PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; </div></div><section id="marketing" aria-labelledby="marketing-title">
+</article></section><div class="ticker music-marketing-ticker" aria-hidden="true"><div>PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; </div></div><section id="marketing" aria-labelledby="marketing-title">
   <header class="mk-heading">
     <h2 id="marketing-title">MARKETING</h2>
     <div class="mk-disc" aria-hidden="true"></div>
