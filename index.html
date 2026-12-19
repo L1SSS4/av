@@ -1235,128 +1235,120 @@ body nav a, #projects .hero-layout .links a, .case-number, .ticker,
   #music .mf-fest .mf-meter{flex-basis:19%}
   #music .mf-imba h3{font-size:42px}
 }
-</style><style>
-#production .a4-flat{--a4-wine:#880e31;--a4-paper:#fff6f3;--a4-pink:#fce0e9;border:1px solid var(--a4-wine);border-radius:0;background:var(--a4-paper);box-shadow:none;padding-top:0}
+</style><style>#music .pa-avatar img{position:static;display:block;width:100%;height:100%;object-fit:cover}</style><style>
+/* A4 project. The expedition and the rest of the site use their existing styles. */
+#production .a4-flat{--a4-wine:#740b2a;--a4-paper:#fff6f3;--a4-pink:#fce1e8;border:1px solid var(--a4-wine);border-radius:0;background:var(--a4-paper);box-shadow:none;padding-top:0}
 #production .a4-flat::before,#production .a4-flat::after{content:none}
-#production .a4-flat-body{color:#262225;font-family:var(--digital-sans)}
-#production .a4-flat-bar{display:flex;justify-content:space-between;margin:0 -24px;padding:8px 14px;background:var(--a4-wine);color:var(--a4-paper);font:700 13px/1.2 var(--digital-mono)}
-#production .a4-flat-intro{position:relative;padding-top:clamp(16px,2.7vw,34px)}
-#production .a4-flat-intro>.digital-plus{--plus-top:12px;--plus-right:0;--plus-size:16px}
-#production .a4-flat-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:12px}
-#production .a4-flat-tag{display:inline-block;width:fit-content;padding:6px 10px;color:var(--a4-wine);background:var(--a4-pink);border:1px solid currentColor;font:700 clamp(11px,1.35vw,15px)/1.2 var(--digital-mono);text-transform:uppercase}
-#production .a4-flat-heading{display:grid;grid-template-columns:1.28fr 1fr;align-items:center;gap:clamp(12px,3vw,34px)}
-#production .a4-flat-heading h3,#production .a4-role-head h4{font-family:var(--digital-mono)!important;font-weight:800!important;line-height:1.03;color:var(--a4-wine);margin:0;letter-spacing:-.06em;text-transform:uppercase}
-#production .a4-flat-heading h3{font-size:clamp(26px,5.15vw,65px)}
-#production .a4-flat-heading p{margin:0;padding-left:clamp(12px,3vw,30px);border-left:1px solid var(--a4-wine);font-size:clamp(14px,1.5vw,19px);line-height:1.35}
-#production .a4-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:22px 0 12px;border:1px solid var(--a4-wine);background:var(--a4-pink)}
-#production .a4-metrics>div{padding:clamp(9px,1.6vw,19px);border-right:1px solid #aa4663}
-#production .a4-metrics>div:last-child{border-right:0}
-#production .a4-metrics dt{color:var(--a4-wine);font:800 clamp(14px,2.35vw,30px)/1.1 var(--digital-mono);letter-spacing:-.055em}
-#production .a4-metrics dd{margin:6px 0 0;font-size:clamp(12px,1.25vw,16px);line-height:1.25}
-#production .a4-flat-notes,#production .a4-flat-body .casting-responsibilities{display:flex;flex-wrap:wrap;gap:6px 13px;list-style:none;padding:0;margin:0}
-#production .a4-flat-notes li{flex:1 1 43%;padding:5px 8px 5px 12px;border-left:2px solid #e96a97;font-size:14px}
-#production .a4-flat-casting,#production .a4-flat-exec{margin-top:24px;padding-top:20px;border-top:1px dashed var(--a4-wine)}
-#production .a4-role-head,#production .a4-flat-tail{display:flex;align-items:center;gap:clamp(8px,2vw,24px);color:var(--a4-wine)}
-#production .a4-role-head h4{font-size:clamp(18px,3.05vw,39px)}
-#production .a4-role-head .a4-period{white-space:nowrap;font-size:clamp(11px,1.45vw,18px)}
+#production .a4-flat-body{color:#241b21;font-family:var(--digital-sans)}
+#production .a4-flat-bar{display:flex;justify-content:space-between;margin:0 -24px;padding:8px 12px;background:#680521;color:var(--a4-paper);font:700 13px/1.2 var(--digital-mono)}
+#production .a4-flat-intro{position:relative;padding-top:15px}
+#production .a4-flat-intro>.digital-plus{--plus-top:12px;--plus-right:2px;--plus-size:18px}
+#production .a4-flat-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+#production .a4-flat-body .a4-flat-tag{display:inline-block;width:fit-content;margin:0;padding:5px 9px;color:var(--a4-wine);background:var(--a4-pink);border:1px solid currentColor;font:700 clamp(11px,1.45vw,16px)/1.15 var(--digital-mono);text-transform:uppercase}
+#production .a4-flat-meta .a4-flat-tag{background:transparent}
+#production .a4-flat-body .a4-period{white-space:nowrap;color:var(--a4-wine);font:700 clamp(11px,1.5vw,17px)/1.2 var(--digital-mono)!important}
+#production .a4-hero-layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(72px,15.8%,158px);gap:clamp(10px,2vw,22px);align-items:center}
+#production .a4-flat-heading{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:center;gap:clamp(10px,2vw,22px)}
+#production .a4-flat-heading h3,#production .a4-role-head h4{font-family:var(--digital-mono)!important;font-weight:800!important;line-height:1.04;color:var(--a4-wine);margin:0;letter-spacing:-.055em;text-transform:uppercase}
+#production .a4-flat-heading h3{font-size:clamp(27px,5.7vw,72px);scroll-margin-top:135px}
+#production .a4-flat-heading p{margin:0;padding-left:clamp(10px,2vw,22px);border-left:1px solid var(--a4-wine);font-size:clamp(13px,1.85vw,20px);line-height:1.25}
+#production .a4-dog{margin:0;border:1px solid var(--a4-wine)}
+#production .a4-dog img{display:block;width:100%;height:auto}
+#production .a4-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative;grid-auto-rows:1fr;margin:14px 0 10px;padding:10px 0;border:1px solid var(--a4-wine);background:var(--a4-pink)}
+#production .a4-metrics>div{padding:1px clamp(8px,1.7vw,22px);border-right:1px solid var(--a4-wine)}
+#production .a4-metrics>div:last-of-type{border-right:0;padding-right:24px}
+#production .a4-metrics dt{color:var(--a4-wine);font:800 clamp(16px,2.7vw,34px)/1.12 var(--digital-mono);letter-spacing:-.065em}
+#production .a4-metrics dd{margin:4px 0 0;font-size:clamp(12px,1.4vw,16px);line-height:1.16}
+#production .a4-flat-body .a4-flat-notes,#production .a4-flat-body .casting-responsibilities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 14px;list-style:none;padding:0;margin:0}
+#production .a4-flat-body .a4-flat-notes li,#production .a4-flat-body .casting-responsibilities li{display:flex;gap:6px;align-items:flex-start;border:0;background:none;padding:0;font-size:clamp(12px,1.25vw,15px);line-height:1.25}
+#production .a4-mini-icon{width:15px;height:15px;flex:none;color:var(--a4-wine)}
+#production .a4-flat-casting,#production .a4-flat-exec{margin-top:19px;padding-top:17px;border-top:1px solid var(--a4-wine)}
+#production .a4-flat-exec{border-top-style:dashed}
+#production .a4-role-head,#production .a4-flat-tail{display:flex;align-items:center;gap:clamp(7px,1.8vw,22px);color:var(--a4-wine)}
+#production .a4-role-head h4{font-size:clamp(19px,3.8vw,47px)}
 #production .a4-role-head>span:first-of-type,#production .a4-flat-tail>span{border-top:1px solid currentColor;flex:1}
-#production .a4-slashes{position:relative;flex:0 0 22px;height:16px;border-inline:2px solid currentColor;transform:skewX(-29deg);margin:0 3px}
+#production .a4-slashes{position:relative;flex:0 0 23px;height:19px;border-inline:2px solid currentColor;transform:skewX(-29deg);margin:0 4px;color:#a50634}
 #production .a4-slashes::after{content:"";position:absolute;inset:0 auto 0 50%;border-left:2px solid currentColor}
-#production .a4-flat-body .casting-dossier{display:grid;grid-template-columns:1fr 1.15fr;gap:12px;margin:17px 0}
-#production .a4-flat-body .casting-panel{padding:10px;border:1px solid var(--a4-wine);border-radius:0;box-shadow:none;background:transparent}
-#production .a4-flat-body .casting-panel h5{margin:0 0 8px;font:700 14px/1.25 var(--digital-mono);color:var(--a4-wine)}
-#production .a4-flat-body .casting-achievements{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;list-style:none;margin:0;padding:0}
-#production .a4-flat-body .casting-achievements li,#production .a4-flat-body .casting-responsibilities li{background:var(--a4-pink);border:1px solid #e1a3b4;border-radius:0;padding:6px;font-size:12px;line-height:1.2}
-#production .a4-flat-body .casting-achievements strong{display:block;color:var(--a4-wine);font:800 clamp(12px,1.65vw,22px)/1.15 var(--digital-mono);margin-bottom:4px}
-#production .a4-cast-labels,#production .a4-cast-pair{display:grid;grid-template-columns:minmax(0,256fr) minmax(0,81fr);gap:clamp(8px,2vw,24px)}
-#production .a4-cast-pair{margin:10px 0 14px}
-#production .a4-flat-feature{margin:18px 0}
-#production .a4-flat-feature .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,24px);margin-top:10px}
+#production .a4-flat-body .casting-dossier{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:18px;margin:12px 0 15px}
+#production .a4-flat-body .casting-panel{padding:0;border:0;background:none;box-shadow:none;min-width:0}
+#production .a4-flat-body .casting-panel h5{margin:0 0 4px;color:var(--a4-wine);font:700 13px/1.15 var(--digital-mono)}
+#production .a4-flat-body .casting-achievements{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0}
+#production .a4-flat-body .casting-achievements li{position:relative;background:var(--a4-pink);border:0;border-radius:0;padding:9px;font-size:clamp(12px,1.36vw,16px);line-height:1.15}
+#production .a4-flat-body .casting-achievements strong{display:block;color:var(--a4-wine);font:800 clamp(16px,2.4vw,27px)/1.12 var(--digital-mono);margin-bottom:3px}
+#production .a4-flat-body .a4-cast-groups{display:grid;grid-template-columns:minmax(0,65fr) minmax(0,35fr);gap:clamp(10px,2vw,19px)}
+#production .a4-cast-group{min-width:0;position:relative}
+#production .a4-shorts-group{padding-left:clamp(10px,2vw,19px);border-left:1px solid var(--a4-wine)}
+#production .a4-cast-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1.6vw,16px);margin-top:12px}
+#production .a4-shorts-group .a4-cast-row{max-width:70%;margin-inline:auto}
+#production .a4-short-spark{--plus-top:4px;--plus-right:4px;--plus-size:16px;--plus-time:4.4s}
+#production .a4-flat-feature{position:relative;margin:14px 0 0}
+#production .a4-feature-spark{--plus-top:5px;--plus-right:3%;--plus-size:16px;--plus-time:3.1s}
+#production .a4-flat-feature .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,4vw,42px);width:88%;margin:9px auto 0}
 #production .a4-flat-body .tile{min-width:0;background:transparent;padding:0;border:0;box-shadow:none}
 #production .a4-flat-body .tile .screen{aspect-ratio:16/9;border:1px solid var(--a4-wine);border-radius:0;box-shadow:none}
 #production .a4-flat-body .short-tile .screen{aspect-ratio:9/16}
-#production .a4-flat-body .video-cover b{background:#b71343;border:1px solid white;color:white;border-radius:0;box-shadow:none}
-#production .a4-flat-body .tile>span{display:block;padding:5px 0 1px;color:#262225;font-size:clamp(12px,1.5vw,17px)}
-#production .a4-flat-body .tile .video-source{color:var(--a4-wine);font:600 12px/1.2 var(--digital-mono)}
-#production .a4-flat-body .a4-executive-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0;padding-top:18px;border-top:1px dashed var(--a4-wine)}
-#production .a4-flat-body .a4-executive-details>div{border:1px solid var(--a4-wine);background:none;box-shadow:none;border-radius:0;padding:0 10px 10px;min-width:0}
-#production .a4-flat-body .a4-executive-details h5{margin:0 -10px 8px;padding:8px 10px;border-bottom:1px solid #aa4663;background:var(--a4-pink);color:var(--a4-wine);font:700 14px/1.2 var(--digital-mono)}
-#production .a4-flat-body .a4-executive-details p{font-size:13px;line-height:1.3}
+#production .a4-flat-body .video-cover b{background:#b20d33;border:1px solid white;color:white;border-radius:0;box-shadow:none}
+#production .a4-flat-body .tile>span{display:block;padding:4px 0 0;color:#241b21;font-size:clamp(12px,1.38vw,16px);line-height:1.2}
+#production .a4-flat-body .tile .video-source{color:var(--a4-wine);font:600 11px/1.2 var(--digital-mono)}
+#production .a4-flat-body .a4-executive-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:11px;margin:14px 0 0;padding-top:15px;border-top:1px dashed var(--a4-wine)}
+#production .a4-flat-body .a4-executive-details>div{border:1px solid var(--a4-wine);background:none;box-shadow:none;border-radius:0;padding:0 8px 8px;min-width:0}
+#production .a4-flat-body .a4-executive-details h5{margin:0 -8px 6px;padding:6px 8px;border-bottom:1px solid #aa4663;background:var(--a4-pink);color:var(--a4-wine);font:700 clamp(11px,1.3vw,16px)/1.17 var(--digital-mono)}
+#production .a4-flat-body .a4-executive-details p{margin:3px 0 6px;font-size:12px;line-height:1.23}
 #production .a4-flat-body .a4-executive-details li{border-radius:0;box-shadow:none}
-#production .a4-flat-tail{margin-top:17px}
-#production .a4-pixels{width:53px;height:auto}
-#music .pa-avatar img{position:static;display:block;width:100%;height:100%;object-fit:cover}
+#production .a4-flat-body .a4-executive-complex{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 7px;margin:0}
+#production .a4-flat-body .a4-executive-complex li{display:flex;gap:5px;align-items:center;background:none;border:0;padding:0;font-size:11px;line-height:1.15}
+#production .a4-flat-body .a4-executive-complex svg{flex:none;color:var(--a4-wine)}
+#production .a4-flat-body .a4-executive-partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin:0}
+#production .a4-flat-body .a4-executive-partners li{display:grid;justify-items:center;align-content:start;text-align:center;gap:4px;padding:0;background:none;border:0;font-size:11px}
+#production .a4-flat-body .a4-executive-partners img{width:28px;height:28px;object-fit:contain}
+#production .a4-flat-tail{margin-top:19px}
+#production .a4-flat-tail .a4-pixels{width:55px;height:auto}
 @media(max-width:720px){
- #production .a4-flat-heading,#production .a4-flat-body .a4-executive-details,#production .a4-flat-body .casting-dossier{grid-template-columns:minmax(0,1fr)}
- #production .a4-flat-heading p{padding:0;border:0}
+ #production .a4-flat-heading,#production .a4-flat-body .casting-dossier,#production .a4-flat-body .a4-executive-details{grid-template-columns:minmax(0,1fr)}
+ #production .a4-flat-heading p{padding:0;border-left:0}
  #production .a4-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
  #production .a4-metrics>div:nth-child(2){border-right:0}
- #production .a4-metrics>div:nth-child(-n+2){border-bottom:1px solid #aa4663}
+ #production .a4-metrics>div:nth-child(-n+2){border-bottom:1px solid #aa4663;padding-bottom:6px}
+ #production .a4-metrics>div:nth-child(n+3){padding-top:6px}
  #production .a4-role-head{flex-wrap:wrap}
  #production .a4-role-head>span:first-of-type{min-width:12px}
- #production .a4-flat-body .tile .video-source{font-size:10px}
+ #production .a4-flat-body .a4-cast-groups{grid-template-columns:minmax(0,1fr)}
+ #production .a4-shorts-group{padding-left:0;border-left:0}
+ #production .a4-shorts-group .a4-cast-row{max-width:70%;margin-inline:0}
+ #production .a4-flat-feature .tiles{width:100%}
 }
 @media(max-width:450px){
  #production .a4-flat-bar{margin-inline:0}
- #production .a4-flat-feature .tiles{grid-template-columns:1fr}
- #production .a4-flat-notes li{flex-basis:100%}
+ #production .a4-flat-body .a4-flat-notes{grid-template-columns:minmax(0,1fr)}
+}
+
+#production .a4-flat-body .a4-flat-notes{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:13px 0}
+#production .a4-flat-body .a4-flat-notes li{align-items:center;gap:9px;padding:0 10px;border-right:1px solid var(--a4-wine)}
+#production .a4-flat-body .a4-flat-notes li:last-child{border-right:0}
+#production .a4-flat-body .a4-flat-notes svg{width:24px;height:24px}
+#production .a4-flat-body .casting-dossier{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+#production .a4-flat-body .casting-panel:nth-child(2){border-left:1px solid var(--a4-wine);padding-left:12px}
+#production .a4-flat-body .casting-achievements li:last-child{background:var(--a4-wine);color:var(--a4-paper)}
+#production .a4-flat-body .casting-achievements li:last-child strong{color:inherit;font-size:clamp(13px,1.95vw,22px)}
+#production .a4-flat-body .casting-achievements li:last-child span{display:block;padding-bottom:8px}
+#production .a4-small-pixels{position:absolute;right:5px;bottom:6px;color:#ed91af;width:12px;height:18px;pointer-events:none}
+#production .a4-metrics>.a4-small-pixels{right:7px;top:50%;transform:translateY(-50%);width:12px;height:34px;color:#bb1749}
+#production .a4-flat-intro>.a4-extra-spark{--plus-top:auto;--plus-right:auto;inset:auto auto 0 0;--plus-size:12px;--plus-color:#e96a97}
+#production .a4-flat-body .short-tile .video-cover img{object-fit:cover}
+#production .a4-flat-body .a4-executive-details .a4-competency{color:var(--a4-wine);font-weight:600;margin:6px 0}
+@media(max-width:720px){
+ #production .a4-flat-body .a4-flat-notes,#production .a4-flat-body .casting-dossier{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #production .a4-flat-body .casting-dossier{grid-template-columns:minmax(0,1fr)}
+ #production .a4-flat-body .casting-panel:nth-child(2){padding:0;border:0}
+ #production .a4-flat-body .a4-flat-notes li{padding:5px}
+ #production .a4-flat-body .a4-flat-notes li:nth-child(2){border-right:0}
 }
 </style><style>
-/* A4 case refinement. All selectors terminate inside the redesigned body. */
-#a4-heading{scroll-margin-top:90px}
-#production .a4-flat-body{--a4-graphite:#282628;--a4-accent:#f5a8bf}
-#production .a4-flat-body .a4-flat-intro{padding-top:15px}
-#production .a4-flat-body .a4-flat-meta{margin-bottom:8px}
-#production .a4-title-decor{position:relative;display:flex;align-items:center;gap:12px;width:fit-content;padding-right:44px;margin-top:8px;color:var(--a4-wine)}
-#production .a4-title-decor .a4-spark{--plus-top:0;--plus-right:22px}
-#production .a4-title-decor .a4-spark+.a4-spark{--plus-top:8px;--plus-right:2px;--plus-color:#e96a97}
-#production .a4-flat-body .a4-metrics{grid-auto-rows:1fr;gap:9px;border:0;background:none;margin-top:16px}
-#production .a4-flat-body .a4-metrics>div{position:relative;background:var(--a4-pink);border:1px solid #e6a1b6;padding:12px}
-#production .a4-flat-body .a4-metrics>div:is(:first-child,:last-child),#production .a4-flat-body .casting-achievements li:last-child{background:var(--a4-graphite);color:var(--a4-paper);border-color:var(--a4-graphite);--plus-color:var(--a4-accent)}
-#production .a4-flat-body .a4-metrics>div:is(:first-child,:last-child) dt,#production .a4-flat-body .casting-achievements li:last-child strong{color:var(--a4-accent)}
-#production .a4-mini-icon{width:20px;height:20px;flex:none;color:var(--a4-wine)}
-#production .a4-metrics .a4-mini-icon{display:block;margin-bottom:8px}
-#production .a4-metrics>div:is(:first-child,:last-child) .a4-mini-icon,#production .casting-achievements li:last-child .a4-mini-icon{color:var(--a4-accent)}
-#production .a4-flat-body .a4-metrics .a4-spark,#production .a4-flat-body .casting-achievements .a4-spark{--plus-top:8px;--plus-right:8px}
-#production .a4-support{display:grid;grid-template-columns:minmax(0,1fr) clamp(90px,18vw,200px);gap:clamp(10px,2vw,24px);align-items:center;margin-top:16px}
-#production .a4-flat-body .a4-flat-notes,#production .a4-flat-body .casting-responsibilities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
-#production .a4-flat-body .a4-flat-notes li,#production .a4-flat-body .casting-responsibilities li{display:flex;gap:8px;align-items:flex-start;border:0;background:none;padding:0;font-size:clamp(13px,1.25vw,16px);line-height:1.35}
-#production .a4-dog{position:relative;aspect-ratio:4/3;margin:0;border:1px solid var(--a4-wine)}
-#production .a4-dog img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 42%}
-#production .a4-dog::after{content:"";position:absolute;inset:5px 5px auto auto;width:12px;height:12px;border-top:1px solid #fff6f3;border-right:1px solid #fff6f3}
-#production .a4-flat-body .a4-role-head .a4-spark,#production .a4-flat-body .a4-case-label .a4-spark,#production .a4-flat-body .a4-feature-head .a4-spark{position:static;flex:none}
-#production .a4-flat-body .casting-dossier{grid-template-columns:minmax(0,1fr);gap:15px}
-#production .a4-flat-body .casting-panel{padding:0;border:0}
-#production .a4-flat-body .casting-achievements li{position:relative;padding:13px;border:0;font-size:clamp(12px,1.4vw,16px)}
-#production .a4-flat-body .casting-achievements strong{font-size:clamp(20px,3.1vw,39px)}
-#production .a4-flat-body .casting-achievements li:last-child strong{font-size:clamp(14px,2.4vw,29px)}
-#production .a4-flat-body .casting-achievements .a4-mini-icon{float:right;margin-left:4px;width:16px}
-#production .a4-case-label,#production .a4-feature-head{display:flex;align-items:center;gap:8px;min-width:0;color:var(--a4-wine)}
-#production .a4-case-label>i:not(.digital-plus),#production .a4-feature-head>span{border-top:1px solid currentColor;flex:1}
-#production .a4-case-label .a4-pixels{width:24px}
-#production .a4-flat-body .a4-executive-details{grid-template-columns:minmax(0,45fr) minmax(0,55fr);grid-template-rows:auto auto;border:0;padding:0}
-#production .a4-flat-body .a4-executive-details>div{position:relative;padding:12px;min-width:0}
-#production .a4-flat-body .a4-executive-details h5{margin:0 0 8px;padding:0;background:none;border:0}
-#production .a4-flat-body .a4-executive-details>div:nth-child(2){background:var(--a4-pink)}
-#production .a4-flat-body .a4-executive-details>div:nth-child(3){grid-column:2;grid-row:1 / 3;background:var(--a4-graphite);color:var(--a4-paper);display:flex;flex-direction:column;justify-content:center;padding-bottom:30px}
-#production .a4-flat-body .a4-executive-details>div:nth-child(3) :is(h5,svg){color:var(--a4-accent)}
-#production .a4-flat-body .a4-executive-details>div:nth-child(3) p{color:inherit}
-#production .a4-flat-body .a4-executive-complex{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:0}
-#production .a4-flat-body .a4-executive-complex li{display:flex;gap:7px;align-items:center;background:none;border:0;color:inherit;padding:0;font-size:clamp(12px,1.35vw,16px)}
-#production .a4-flat-body .a4-executive-complex li svg{flex:none}
-#production .a4-flat-body .a4-executive-details .a4-pixels{position:absolute;right:9px;bottom:8px;width:34px}
-#production .a4-flat-body .a4-executive-details .a4-spark{inset:auto 50px 9px auto;--plus-color:var(--a4-accent)}
-#production .a4-flat-body .a4-executive-partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
-#production .a4-flat-body .a4-executive-partners li{display:grid;justify-items:center;align-content:start;text-align:center;gap:4px;padding:0;background:none;border:0;font-size:clamp(10px,1.2vw,14px)}
-#production .a4-flat-body .a4-executive-partners img{width:28px;height:28px;object-fit:contain}
-#production .a4-feature-head .a4-flat-tag{background:var(--a4-wine);color:var(--a4-paper);border-color:var(--a4-wine)}
-@media(max-width:720px){
- #production .a4-flat-body .a4-executive-details{grid-template-columns:minmax(0,1fr);grid-template-rows:auto}
- #production .a4-flat-body .a4-executive-details>div:nth-child(3){grid-column:auto;grid-row:auto}
- #production .a4-support{grid-template-columns:minmax(0,1fr)}
- #production .a4-dog{width:min(180px,55%)}
- #production .a4-case-label .a4-pixels{display:none}
+@media(min-width:721px){
+ #production .a4-flat-body .a4-dog{margin-top:-36px}
+ #production .a4-flat-body .a4-flat-heading h3{font-size:clamp(29px,6.15vw,76px);letter-spacing:-.045em}
 }
+#production .a4-flat-intro>.a4-extra-spark{bottom:auto;top:clamp(74px,12vw,147px);right:auto;left:-9px}
 </style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#production">PRODUCTION</a><a href="#music">MUSIC</a><a href="#marketing">MARKETING</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="hero-layout"><div class="id"><img src="alisa-profile-final-dec20.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / PRODUCTION <span aria-hidden="true">↗</span></a><a href="#music">02 / MUSIC <span aria-hidden="true">↗</span></a><a href="#marketing">03 / MARKETING <span aria-hidden="true">↗</span></a></div></div></div><section id="education" aria-labelledby="education-heading"><i class="digital-plus" aria-hidden="true"></i><i class="digital-plus" aria-hidden="true"></i>
   <header class="ed-heading"><div>EDUCATION / <b>02</b></div><h2 id="education-heading">Образование</h2><i class="ed-pixels" aria-hidden="true"></i></header>
   <div class="ed-window">
@@ -1378,72 +1370,78 @@ body nav a, #projects .hero-layout .links a, .case-number, .ticker,
   <header class="a4-flat-bar"><span>▪ PROJECT FILE</span><span aria-hidden="true">− ▫ ×</span></header>
   <div class="a4-flat-intro">
     <div class="a4-flat-meta"><span class="a4-flat-tag">PROJECT / 01</span><span class="a4-period">03.2024–09.2025</span></div>
-    <div class="a4-flat-heading"><div class="a4-title-stack"><h3 id="a4-heading">A4 PRODUCTION</h3><div class="a4-title-decor" aria-hidden="true"><svg class="a4-pixels" viewBox="0 0 42 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 0h6v6H6zM18 0h6v6h-6zM30 0h6v6h-6zM0 6h6v6H0zM12 6h6v6h-6zM24 6h6v6h-6zM36 6h6v6h-6z"/></svg><i class="a4-slashes" aria-hidden="true"></i><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:8px;--plus-time:2.8s;--plus-delay:-0.00s"></i><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:12px;--plus-time:4.7s;--plus-delay:-0.73s"></i></div></div><p>YouTube-канал А4 (Влад Бумага) — топ-15 в мире, 90+ млн подписчиков, лидер развлекательного контента СНГ. Медиахолдинг специализируется на создании вирусного развлекательного контента и продакшне полного цикла</p></div><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:15px;--plus-time:3.8s;--plus-delay:-1.46s"></i>
-    <dl class="a4-metrics">
-      <div><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19V5m0 14h18M6 15l4-5 4 2 6-7m-4 0h4v4"/></svg><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:10px;--plus-time:4.1s;--plus-delay:-2.19s"></i><dt>50 → 90 млн</dt><dd>Рост аудитории канала</dd></div>
-      <div><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20v-3a4 4 0 0 1 4-4h3a4 4 0 0 1 4 4v3m2-7a4 4 0 0 1 4 4v3M13 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm4-3a3 3 0 0 1 0 6"/></svg><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:9px;--plus-time:3.2s;--plus-delay:-2.92s"></i><dt>100+ человек</dt><dd>Команда проекта</dd></div>
-      <div><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h12v10H3zM15 10l6-3v10l-6-3"/></svg><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:8px;--plus-time:2.8s;--plus-delay:-3.65s"></i><dt>200+ человек</dt><dd>На съёмочной площадке</dd></div>
-      <div><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18H5zM8 7h8m-8 4h3m2 0h3m-8 5h3m2 0h3"/></svg><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:12px;--plus-time:4.7s;--plus-delay:-0.38s"></i><dt>≤ 4%</dt><dd>Отклонение от запланированной сметы</dd></div>
+    <div class="a4-hero-layout"><div class="a4-flat-heading"><div class="a4-title-stack"><h3 id="a4-heading">A4 PRODUCTION</h3></div><p>YouTube-канал А4 (Влад Бумага) — топ-15 в мире, 90+ млн подписчиков, лидер развлекательного контента СНГ</p></div><figure class="a4-dog"><img src="a4-set.jpg" width="720" height="960" loading="lazy" decoding="async" alt="Алиса с биглем на фоне грузовика A4"></figure></div><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:15px;--plus-time:3.8s;--plus-delay:-1.46s"></i>
+    <i class="digital-plus a4-extra-spark" aria-hidden="true"></i><dl class="a4-metrics">
+      <div><dt>50 → 90 млн</dt><dd>Рост аудитории канала</dd></div>
+      <div><dt>100+ человек</dt><dd>Команда проекта</dd></div>
+      <div><dt>200+ человек</dt><dd>На съёмочной площадке</dd></div>
+      <div><dt>≤ 4%</dt><dd>Отклонение от запланированной сметы</dd></div>
+    <svg class="a4-small-pixels" width="18" height="27" viewBox="0 0 12 18" fill="currentColor" aria-hidden="true" shape-rendering="crispEdges"><path d="M6 0h6v6H6zM0 6h6v6H0zM6 12h6v6H6z"/></svg>
     </dl>
     <div class="a4-support"><ul class="a4-flat-notes">
-      <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v6a4 4 0 0 1-8 0zm0 2H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4m-4 2v5m-4 1h8"/></svg>Внесла вклад в сохранение лидерства по просмотрам в СНГ</li>
-      <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v13H3zm0 4h18M6 4l3 3m4-3 3 3"/></svg>Организовала предпродакшн и продакшн роликов, шортсов, рекламы, экспедиций и мероприятий</li>
-      <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h7l2 2h9v12H3z"/></svg>Сформировала базу подрядчиков</li>
-      <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M8 8l-4 4 4 4m8-8 4 4-4 4"/></svg>Выстроила систему контактов с ключевыми партнёрами индустрии — от владельцев локаций до поставщиков реквизита и услуг</li>
-    </ul><figure class="a4-dog"><img src="a4-set.jpg" width="720" height="960" loading="lazy" decoding="async" alt="Алиса с биглем на фоне грузовика A4"></figure></div>
+      <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v6a4 4 0 0 1-8 0zm0 2H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4m-4 2v5m-4 1h8"/></svg>Лидерство по просмотрам в СНГ</li>
+      <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v13H3zm0 4h18M6 4l3 3m4-3 3 3"/></svg>Продакшн полного цикла</li>
+      <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h7l2 2h9v12H3z"/></svg>База подрядчиков</li>
+      <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l4-5 5 2m11 3-4-5-5 2-4 4 2 2 4-2 5 5-4 4-3-1-2 1-7-6Zm3 1-3 3m17-3 3 3"/></svg>Система контактов с партнёрами индустрии</li>
+    </ul></div>
   </div>
   <div class="a4-flat-casting">
-    <header class="a4-role-head"><h4>Кастинг-директор</h4><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:15px;--plus-time:3.8s;--plus-delay:-1.11s"></i><i class="a4-slashes" aria-hidden="true"></i><span aria-hidden="true"></span><span class="a4-period">03.2024–06.2024</span></header>
+    <header class="a4-role-head"><h4>Кастинг-директор</h4><i class="a4-slashes" aria-hidden="true"></i><span aria-hidden="true"></span><span class="a4-period">03.2024–06.2024</span></header>
     <div class="casting-dossier">
     <div class="casting-panel">
-      <h5>Достижения</h5>
       <ul class="casting-achievements">
         <li><strong>100</strong><span>актёров на одной площадке</span></li>
         <li><strong>100</strong><span>актёров без гонорара</span></li>
-        <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M5 8h14v11H5zM8 12h2m4 0h2m-7 4h6"/></svg><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:9px;--plus-time:3.2s;--plus-delay:-2.57s"></i><strong>CASTING BOT</strong><span>Автоматизация рабочих процессов</span></li>
+        <li><strong>CASTING BOT</strong><span>автоматизация рабочих процессов</span><svg class="a4-small-pixels" width="18" height="27" viewBox="0 0 12 18" fill="currentColor" aria-hidden="true" shape-rendering="crispEdges"><path d="M6 0h6v6H6zM0 6h6v6H0zM6 12h6v6H6z"/></svg></li>
       </ul>
     </div>
     <div class="casting-panel">
-      <h5>Обязанности</h5>
       <ul class="casting-responsibilities">
         <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20v-3a4 4 0 0 1 4-4h3a4 4 0 0 1 4 4v3m2-7a4 4 0 0 1 4 4v3M13 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm4-3a3 3 0 0 1 0 6"/></svg>Массовый кастинг</li>
-        <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l4-6 5 4 5-4 4 6-9 8z"/></svg>Координация и комфорт актёров на площадке</li>
+        <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l4-6 5 4 5-4 4 6-9 8z"/></svg>Координация и комфорт актёров</li>
         <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M8 8l-4 4 4 4m8-8 4 4-4 4"/></svg>Медийные коллаборации</li>
-        <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v13H3zm0 4h18M6 4l3 3m4-3 3 3"/></svg>Нестандартные типажи и специфические навыки</li>
+        <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v13H3zm0 4h18M6 4l3 3m4-3 3 3"/></svg>Нестандартные типажи и навыки</li>
         <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10h.01M17 10h.01m-8 6c2 2 4 2 6 0M3 9l2-5 5 2h4l5-2 2 5v6a9 6 0 0 1-18 0z"/></svg>Кастинг животных</li>
-        <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h7l2 2h9v12H3z"/></svg>Формирование актёрской базы</li>
-        <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zm4 5h8m-8 4h5"/></svg>Оптимизация кастинг-процессов</li>
+        <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h7l2 2h9v12H3z"/></svg>Актёрская база</li>
+        <li><svg class="a4-mini-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zm4 5h8m-8 4h5"/></svg>Оптимизация кастинга</li>
       </ul>
     </div>
   </div>
-    <div class="a4-flat-cast-videos"><div class="a4-cast-labels"><div class="a4-case-label"><span class="a4-flat-tag">Кейсы / Ролики</span><i></i><svg class="a4-pixels" viewBox="0 0 42 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 0h6v6H6zM18 0h6v6h-6zM30 0h6v6h-6zM0 6h6v6H0zM12 6h6v6h-6zM24 6h6v6h-6zM36 6h6v6h-6z"/></svg><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:8px;--plus-time:2.8s;--plus-delay:-3.30s"></i></div><div class="a4-case-label"><span class="a4-flat-tag">Shorts</span><i></i><svg class="a4-pixels" viewBox="0 0 42 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 0h6v6H6zM18 0h6v6h-6zM30 0h6v6h-6zM0 6h6v6H0zM12 6h6v6h-6zM24 6h6v6h-6zM36 6h6v6h-6z"/></svg><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:12px;--plus-time:4.7s;--plus-delay:-0.03s"></i></div></div>
-      <div class="a4-cast-pair"><div class="tile">
+    <div class="a4-flat-cast-videos a4-cast-groups">
+      <div class="a4-cast-group">
+        <span class="a4-flat-tag">Кейсы / Ролики</span>
+        <div class="a4-cast-row"><div class="tile">
         <div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: 100 актёров на одной площадке" data-video="BrEYc7xEWnU"><img src="https://i.ytimg.com/vi/BrEYc7xEWnU/hqdefault.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
         <span>100 актёров на одной площадке</span>
         <a class="video-source" href="https://www.youtube.com/watch?v=BrEYc7xEWnU" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
-      </div><div class="tile short-tile">
-        <div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: Навык: баланс предметов" data-video="OqUWoza0Rlg"><img src="https://i.ytimg.com/vi/OqUWoza0Rlg/hqdefault.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
-        <span>Навык: баланс предметов</span>
-        <a class="video-source" href="https://www.youtube.com/shorts/OqUWoza0Rlg" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
-      </div></div>
-      <div class="a4-cast-pair"><div class="tile">
+      </div><div class="tile">
         <div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: 100 актёров без гонорара" data-video="zIYfV-DwHi4"><img src="https://i.ytimg.com/vi/zIYfV-DwHi4/hqdefault.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
         <span>100 актёров без гонорара</span>
         <a class="video-source" href="https://www.youtube.com/watch?v=zIYfV-DwHi4" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+      </div></div>
+      </div>
+      <div class="a4-cast-group a4-shorts-group">
+        <span class="a4-flat-tag">Shorts</span><i class="digital-plus a4-spark a4-short-spark" aria-hidden="true"></i>
+        <div class="a4-cast-row"><div class="tile short-tile">
+        <div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: Навык: баланс предметов" data-video="OqUWoza0Rlg"><img src="https://i.ytimg.com/vi/OqUWoza0Rlg/hqdefault.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
+        <span>Навык: баланс предметов</span>
+        <a class="video-source" href="https://www.youtube.com/shorts/OqUWoza0Rlg" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
       </div><div class="tile short-tile">
         <div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: Селебрити: Дарья Плужникова" data-video="57H69i9ptxA"><img src="https://i.ytimg.com/vi/57H69i9ptxA/hqdefault.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
         <span>Селебрити: Дарья Плужникова</span>
         <a class="video-source" href="https://www.youtube.com/shorts/57H69i9ptxA" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
       </div></div>
+      </div>
     </div>
   </div>
   <div class="a4-flat-exec">
-    <header class="a4-role-head"><h4>Исполнительный продюсер</h4><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:10px;--plus-time:4.1s;--plus-delay:-1.84s"></i><i class="a4-slashes" aria-hidden="true"></i><span aria-hidden="true"></span><span class="a4-period">06.2024–09.2025</span></header>
+    <header class="a4-role-head"><h4>Исполнительный продюсер</h4><i class="a4-slashes" aria-hidden="true"></i><span aria-hidden="true"></span><span class="a4-period">06.2024–09.2025</span></header>
     
+    <div class="a4-flat-feature"><div class="a4-feature-head"><h5 class="a4-flat-tag">Избранные проекты</h5><i class="digital-plus a4-spark a4-feature-spark" aria-hidden="true"></i></div><div class="tiles "><div class="tile"><div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: Популярный ролик" data-video="XQa2s0lVYtg"><img src="https://i.ytimg.com/vi/XQa2s0lVYtg/hqdefault.jpg" alt="Популярный ролик" loading="lazy"><b aria-hidden="true">▶</b></button></div><span>Популярный ролик</span><a class="video-source" href="https://youtu.be/XQa2s0lVYtg" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div><div class="tile"><div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: 150+ человек на площадке" data-video="KuN1npjDwSw"><img src="https://i.ytimg.com/vi/KuN1npjDwSw/hqdefault.jpg" alt="150+ человек на площадке" loading="lazy"><b aria-hidden="true">▶</b></button></div><span>150+ человек на площадке</span><a class="video-source" href="https://youtu.be/KuN1npjDwSw" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div></div>
     <div class="a4-executive-details">
     <div>
       <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21h20M4 21V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v15m0-13h4a2 2 0 0 1 2 2v11M9 21v-4"/></svg>Локации и согласования</h5>
-      <p>Организация съёмок на крупных объектах. Взаимодействие с государственными учреждениями и ведомствами</p>
+      <p class="a4-competency">Согласования с госучреждениями</p>
       <ul class="a4-executive-locations">
         <li>ВТБ Арена</li>
         <li>Дептранс</li>
@@ -1456,7 +1454,7 @@ body nav a, #projects .hero-layout .links a, .case-number, .ticker,
     </div>
     <div>
       <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 4 1 4-2 4 1 4 1 4-1-1 12-4 3-4-1-3 2-8-7 1-9m4 4 4-4m-5 5 2 2 4-3 7 7m-6-2 4 4m-7-2 3 3"/></svg>Съёмки с крупными компаниями</h5>
-      <p>Привлечение партнёров и согласование условий сотрудничества</p>
+      <p class="a4-competency">Партнёрские сделки</p>
       <ul class="a4-executive-partners">
         <li><img src="https://rskrf.ru/upload/iblock/1d8/e4lap9equhgs2juzr5rraw7xm880kudr.png" width="22" height="22" alt="" referrerpolicy="no-referrer"> Магнит</li>
         <li><img src="https://seeklogo.com/images/B/burger-king-new-2021-logo-F43BDE45C7-seeklogo.com.png" width="22" height="22" alt="" referrerpolicy="no-referrer"> Burger King</li>
@@ -1466,8 +1464,8 @@ body nav a, #projects .hero-layout .links a, .case-number, .ticker,
     </div>
     <div>
       <h5><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="m4 10-1-4 15-4 2 4-16 4m5-2 2-5m3 4 2-5"/></svg>Съёмки повышенной сложности</h5>
-      <p>Организация технически сложных съёмок в условиях повышенного риска. Взаимодействие с экстренными и специализированными службами</p>
-      <svg class="a4-pixels" viewBox="0 0 42 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 0h6v6H6zM18 0h6v6h-6zM30 0h6v6h-6zM0 6h6v6H0zM12 6h6v6h-6zM24 6h6v6h-6zM36 6h6v6h-6z"/></svg><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:10px;--plus-time:4.1s;--plus-delay:-1.49s"></i><ul class="a4-executive-complex">
+      <p class="a4-competency">Съёмки повышенного риска</p>
+      <ul class="a4-executive-complex">
         <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5-2 8-5 8-10V5l-8-3-8 3v7c0 5 3 8 8 10Z"/></svg>Каскадёры</li>
         <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2c1 6 3 8 9 9-6 1-8 3-9 9-1-6-3-8-9-9 6-1 8-3 9-9Z"/><circle cx="19" cy="5" r="2"/></svg>Спецэффекты</li>
         <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 5 7 7 7 13a7 7 0 0 1-14 0c0-3 2-5 4-7 0 3 1 4 2 4 2-3 2-6 1-10Z"/></svg>Пиротехника</li>
@@ -1479,7 +1477,7 @@ body nav a, #projects .hero-layout .links a, .case-number, .ticker,
       </ul>
     </div>
   </div>
-    <div class="a4-flat-feature"><div class="a4-feature-head"><h5 class="a4-flat-tag">Избранные проекты</h5><span></span><i class="a4-slashes" aria-hidden="true"></i><i class="digital-plus a4-spark" aria-hidden="true" style="--plus-size:15px;--plus-time:3.8s;--plus-delay:-0.76s"></i></div><div class="tiles "><div class="tile"><div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: Популярный ролик" data-video="XQa2s0lVYtg"><img src="https://i.ytimg.com/vi/XQa2s0lVYtg/hqdefault.jpg" alt="Популярный ролик" loading="lazy"><b aria-hidden="true">▶</b></button></div><span>Популярный ролик</span><a class="video-source" href="https://youtu.be/XQa2s0lVYtg" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div><div class="tile"><div class="screen video-screen"><button class="video-cover" type="button" aria-label="Смотреть: 150+ человек на площадке" data-video="KuN1npjDwSw"><img src="https://i.ytimg.com/vi/KuN1npjDwSw/hqdefault.jpg" alt="150+ человек на площадке" loading="lazy"><b aria-hidden="true">▶</b></button></div><span>150+ человек на площадке</span><a class="video-source" href="https://youtu.be/KuN1npjDwSw" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div></div>
+    
   </div>
   <div class="a4-flat-tail" aria-hidden="true"><svg class="a4-pixels" viewBox="0 0 42 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 0h6v6H6zM18 0h6v6h-6zM30 0h6v6h-6zM0 6h6v6H0zM12 6h6v6h-6zM24 6h6v6h-6zM36 6h6v6h-6z"/></svg><span></span><i class="a4-slashes" aria-hidden="true"></i></div>
 </div>
