@@ -1128,7 +1128,49 @@ body nav a, #projects .hero-layout .links a, .case-number, .ticker,
 @keyframes digital-breathe { from {opacity:.22} to {opacity:.85} }
 @media(max-width:620px) {.digital-case>.digital-plus,.digital-plus+.digital-plus{display:none}.digital-plus{--plus-size:8px;--plus-right:2.5%}}
 @media(prefers-reduced-motion:reduce) {.digital-plus,.hero .spark{animation:none;opacity:.65}}
-</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&amp;display=swap"></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#production">PRODUCTION</a><a href="#music">MUSIC</a><a href="#marketing">MARKETING</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="hero-layout"><div class="id"><img src="alisa-profile-dec20.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / PRODUCTION <span aria-hidden="true">↗</span></a><a href="#music">02 / MUSIC <span aria-hidden="true">↗</span></a><a href="#marketing">03 / MARKETING <span aria-hidden="true">↗</span></a></div></div></div><section id="education" aria-labelledby="education-heading"><i class="digital-plus" aria-hidden="true"></i><i class="digital-plus" aria-hidden="true"></i>
+</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&amp;display=swap"><style>
+/* Contacts and the transition from Marketing */
+#contacts{--contact-red:#a80e36;--contact-width:1320px;background:#fff9fb;color:var(--contact-red);padding:0 max(4%,calc((100% - var(--contact-width))/2)) clamp(30px,5vw,72px);scroll-margin-top:80px}
+#contacts .contact-transition{position:relative;display:grid;grid-template-columns:clamp(34px,6vw,88px) 1fr auto;align-items:center;gap:8px;min-height:32px}
+#contacts .contact-transition>span{border-top:1px solid currentColor}
+#contacts .contact-pixels{display:block;width:clamp(36px,6vw,70px);height:auto}
+#contacts .contact-transition .contact-pixels{align-self:start;transform:translateY(-42%);width:100%}
+#contacts .contact-label .contact-pixels-light{display:none}
+#contacts .contact-slashes{display:block;width:36px;height:20px;transform:skewX(-29deg);margin-inline:5px;background:none;border-inline:2px solid currentColor;position:relative}
+#contacts .contact-slashes::after{content:"";position:absolute;inset:0 auto 0 calc(50% - 1px);border-left:2px solid currentColor}
+#contacts .contact-stage{position:relative;margin-top:clamp(25px,4vw,60px);padding:clamp(55px,7vw,95px) clamp(28px,4vw,60px) clamp(62px,8vw,108px)}
+#contacts .contact-corners{position:absolute;inset:0;pointer-events:none;background:
+  linear-gradient(currentColor,currentColor) left top/17px 1px,
+  linear-gradient(currentColor,currentColor) left top/1px 17px,
+  linear-gradient(currentColor,currentColor) right top/17px 1px,
+  linear-gradient(currentColor,currentColor) right top/1px 17px,
+  linear-gradient(currentColor,currentColor) left bottom/17px 1px,
+  linear-gradient(currentColor,currentColor) left bottom/1px 17px,
+  linear-gradient(currentColor,currentColor) right bottom/17px 1px,
+  linear-gradient(currentColor,currentColor) right bottom/1px 17px;background-repeat:no-repeat}
+#contacts .contact-card{max-width:none;padding:clamp(18px,3vw,40px);background:#fce5ed;border:1px solid currentColor;box-shadow:none}
+#contacts .contact-card::before{content:none}
+#contacts .contact-label,#contacts .contact-signature{display:flex;align-items:center;justify-content:space-between;gap:12px;font-family:var(--digital-mono);font-size:clamp(11px,1.3vw,16px);font-weight:700}
+#contacts .contact-label .note{font:inherit;color:inherit}
+#contacts .contact-main{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);align-items:stretch;margin-block:clamp(25px,3vw,42px)}
+#contacts .contact-card h2{color:inherit;align-self:center;font-size:clamp(32px,6vw,94px);line-height:1;letter-spacing:-.065em;margin:0}
+#contacts .contact-actions{border-left:1px solid currentColor;padding-left:clamp(18px,5vw,70px);min-width:0}
+#contacts .contact-actions p{font-size:clamp(16px,1.55vw,22px);font-weight:600;line-height:1.3;margin:0 0 20px}
+#contacts .contact-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,2vw,24px);margin:0}
+#contacts .contact-links a{align-items:center;gap:4px;padding:clamp(8px,1.4vw,16px);font-size:clamp(10px,1.3vw,17px);letter-spacing:0;border:1px solid currentColor;box-shadow:none;color:inherit;text-decoration:none}
+#contacts .contact-links a:hover,#contacts .contact-links a:focus-visible{background:var(--contact-red);color:#fff9fb}
+#contacts .contact-signature{border-top:1px dashed currentColor;padding-top:clamp(14px,2vw,26px)}
+#contacts .contact-signature small{font:inherit;letter-spacing:0;border:0;padding:0}
+@media(max-width:720px){
+  #contacts .contact-stage{padding:42px 10px 49px}
+  #contacts .contact-main{grid-template-columns:minmax(0,1fr);gap:18px}
+  #contacts .contact-actions{padding-left:0;border-left:0}
+  #contacts .contact-card h2{font-size:clamp(34px,10vw,62px)}
+  #contacts .contact-slashes{width:24px;height:15px}
+  #contacts .contact-stage>.digital-plus:nth-child(n+5){display:none}
+  #contacts .contact-stage>.digital-plus:nth-child(-n+4){display:block;--plus-top:12px!important}
+}
+</style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#production">PRODUCTION</a><a href="#music">MUSIC</a><a href="#marketing">MARKETING</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="hero-layout"><div class="id"><img src="alisa-profile-final-dec20.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / PRODUCTION <span aria-hidden="true">↗</span></a><a href="#music">02 / MUSIC <span aria-hidden="true">↗</span></a><a href="#marketing">03 / MARKETING <span aria-hidden="true">↗</span></a></div></div></div><section id="education" aria-labelledby="education-heading"><i class="digital-plus" aria-hidden="true"></i><i class="digital-plus" aria-hidden="true"></i>
   <header class="ed-heading"><div>EDUCATION / <b>02</b></div><h2 id="education-heading">Образование</h2><i class="ed-pixels" aria-hidden="true"></i></header>
   <div class="ed-window">
     <div class="ed-bar" aria-hidden="true"><span>−</span><svg viewBox="0 0 32 28" shape-rendering="crispEdges"><path fill="#fcb4c9" stroke="#a80c36" d="M5 10h3V8h4V6h4V4h3v2h4v2h4v2h4v3h-3v3h-3v7h-3v2H11v-2H8v-9H5z"/><path fill="none" stroke="#a80c36" d="M8 13h4v2h4v2h4v-2h4v-2h4v12"/><path stroke="#a80c36" stroke-width="3" d="M28 24v4"/></svg></div>
@@ -1624,7 +1666,20 @@ body nav a, #projects .hero-layout .links a, .case-number, .ticker,
       </div>
     </div>
   </article>
-</section><footer id="contacts"><i class="digital-plus" aria-hidden="true"></i><i class="digital-plus" aria-hidden="true"></i><div class="contact-card"><div class="note">AV / CONTACTS ✳</div><h2>Спасибо!</h2><p>Буду рада присоединиться к команде</p><div class="contact-links"><a href="https://t.me/l1caaaa">TELEGRAM <span>↗</span></a><a href="https://www.instagram.com/l.1caa">INSTAGRAM <span>↗</span></a></div><small>ALISA VOROBEVA / PRODUCER</small></div></footer><script>const bar=document.getElementById('progress');function progress(){bar.style.width=(100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+'%'}addEventListener('scroll',progress,{passive:true});progress();const card=document.querySelector('.id');if(matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').matches){card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect();card.style.transform='rotateX('+((r.top+r.height/2-e.clientY)/18)+'deg) rotateY('+((e.clientX-r.left-r.width/2)/18)+'deg)'});card.addEventListener('pointerleave',()=>card.style.transform='')};</script><script>
+</section><footer id="contacts">
+  <div class="contact-transition" aria-hidden="true"><svg class="contact-pixels" viewBox="0 0 64 16" aria-hidden="true"><path fill="currentColor" d="M8 0h8v8H8zM24 0h8v8h-8zM40 0h8v8h-8zM56 0h8v8h-8zM0 8h8v8H0zM16 8h8v8h-8zM32 8h8v8h-8zM48 8h8v8h-8z"/><path fill="#f3a5bd" d="M8 8h8v8H8zM40 8h8v8h-8z"/><path class="contact-pixels-light" fill="#fff9fb" d="M16 0h8v8h-8zM32 0h8v8h-8zM48 0h8v8h-8z"/></svg><span></span><i class="contact-slashes" aria-hidden="true"></i></div>
+  <div class="contact-stage">
+    <i class="contact-corners" aria-hidden="true"></i><i class="digital-plus" aria-hidden="true" style="--plus-size:19px;--plus-top:12%;--plus-right:80%;--plus-color:#b71343;--plus-time:3.2s;--plus-delay:-1s"></i><i class="digital-plus" aria-hidden="true" style="--plus-size:13px;--plus-top:17%;--plus-right:57%;--plus-color:#e96a97;--plus-time:4.7s;--plus-delay:-2.3s"></i><i class="digital-plus" aria-hidden="true" style="--plus-size:20px;--plus-top:14%;--plus-right:32%;--plus-color:#9e1738;--plus-time:4.1s;--plus-delay:-3s"></i><i class="digital-plus" aria-hidden="true" style="--plus-size:14px;--plus-top:12%;--plus-right:14%;--plus-color:#e96a97;--plus-time:2.8s;--plus-delay:-1.7s"></i><i class="digital-plus" aria-hidden="true" style="--plus-size:15px;--plus-top:35%;--plus-right:98%;--plus-color:#e96a97;--plus-time:4.8s;--plus-delay:-0.4s"></i><i class="digital-plus" aria-hidden="true" style="--plus-size:19px;--plus-top:44%;--plus-right:1%;--plus-color:#b71343;--plus-time:3.6s;--plus-delay:-2.6s"></i><i class="digital-plus" aria-hidden="true" style="--plus-size:14px;--plus-top:64%;--plus-right:98%;--plus-color:#c21e40;--plus-time:4.4s;--plus-delay:-1.8s"></i><i class="digital-plus" aria-hidden="true" style="--plus-size:13px;--plus-top:68%;--plus-right:0%;--plus-color:#e96a97;--plus-time:3.3s;--plus-delay:-1.6s"></i><i class="digital-plus" aria-hidden="true" style="--plus-size:14px;--plus-top:86%;--plus-right:95%;--plus-color:#e96a97;--plus-time:3.9s;--plus-delay:-1s"></i><i class="digital-plus" aria-hidden="true" style="--plus-size:19px;--plus-top:90%;--plus-right:65%;--plus-color:#b71343;--plus-time:4.2s;--plus-delay:-2.7s"></i><i class="digital-plus" aria-hidden="true" style="--plus-size:15px;--plus-top:85%;--plus-right:35%;--plus-color:#9e1738;--plus-time:3.7s;--plus-delay:-2s"></i><i class="digital-plus" aria-hidden="true" style="--plus-size:14px;--plus-top:87%;--plus-right:4%;--plus-color:#e96a97;--plus-time:4.9s;--plus-delay:-3s"></i>
+    <div class="contact-card">
+      <div class="contact-label"><div class="note">AV / CONTACTS <span aria-hidden="true">×</span></div><svg class="contact-pixels" viewBox="0 0 64 16" aria-hidden="true"><path fill="currentColor" d="M8 0h8v8H8zM24 0h8v8h-8zM40 0h8v8h-8zM56 0h8v8h-8zM0 8h8v8H0zM16 8h8v8h-8zM32 8h8v8h-8zM48 8h8v8h-8z"/><path fill="#f3a5bd" d="M8 8h8v8H8zM40 8h8v8h-8z"/><path class="contact-pixels-light" fill="#fff9fb" d="M16 0h8v8h-8zM32 0h8v8h-8zM48 0h8v8h-8z"/></svg></div>
+      <div class="contact-main">
+        <h2>Спасибо!</h2>
+        <div class="contact-actions"><p>Буду рада присоединиться к команде</p><div class="contact-links"><a href="https://t.me/l1caaaa">TELEGRAM <span>↗</span></a><a href="https://www.instagram.com/l.1caa">INSTAGRAM <span>↗</span></a></div></div>
+      </div>
+      <div class="contact-signature"><small>ALISA VOROBEVA / PRODUCER</small><i class="contact-slashes" aria-hidden="true"></i></div>
+    </div>
+  </div>
+</footer><script>const bar=document.getElementById('progress');function progress(){bar.style.width=(100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+'%'}addEventListener('scroll',progress,{passive:true});progress();const card=document.querySelector('.id');if(matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').matches){card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect();card.style.transform='rotateX('+((r.top+r.height/2-e.clientY)/18)+'deg) rotateY('+((e.clientX-r.left-r.width/2)/18)+'deg)'});card.addEventListener('pointerleave',()=>card.style.transform='')};</script><script>
   let activeEmbed;
   function stopOtherVideos(current) {
     document.querySelectorAll('video').forEach(video => { if (video !== current) video.pause(); });
