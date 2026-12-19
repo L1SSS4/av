@@ -1002,7 +1002,7 @@ section > h2:before { width:max-content; max-width:100%; }
 #projects .hero-layout .links a:nth-child(3) { background:#242124; border-color:#242124; }
 #projects .hero-layout .links a:hover { box-shadow:7px 7px #eba2ba; }
 #projects .hero-layout .links a:active { box-shadow:1px 1px #eba2ba; }
-#projects .id img { object-view-box:inset(16% 17% 13% 17%); object-position:center 28%; }
+#projects .id img { object-position:center 27%; }
 @media(max-width:760px) {
   #projects .hero-layout { flex-direction:column; gap:11px; }
   #projects .hero-layout .links { width:min(245px,82vw); gap:9px; }
@@ -1049,7 +1049,43 @@ section > h2:before { width:max-content; max-width:100%; }
   #education .ed-row { grid-template-columns:clamp(78px,24vw,110px) minmax(0,1fr); }
   #education .ed-specialty { grid-column:1/-1; border-left:0; padding:7px 0 0; border-top:1px solid #e8adbf; }
 }
-</style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#production">PRODUCTION</a><a href="#music">MUSIC</a><a href="#marketing">MARKETING</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="hero-layout"><div class="id"><img src="portrait.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / PRODUCTION <span aria-hidden="true">↗</span></a><a href="#music">02 / MUSIC <span aria-hidden="true">↗</span></a><a href="#marketing">03 / MARKETING <span aria-hidden="true">↗</span></a></div></div></div><section id="education" aria-labelledby="education-heading">
+#production article.music-projects{position:relative;padding:0;border:1px solid #a80c36;border-radius:12px;background:#fff3ee;color:#242124;box-shadow:none;transform:none;scroll-margin-top:135px}
+#production article.music-projects::before,#production article.music-projects::after{content:none}
+.mp-bar{display:flex;align-items:center;gap:12px;padding:12px clamp(12px,2.4vw,27px);border-bottom:1px solid #a80c36}
+.mp-bar b{color:#a80c36;font:700 clamp(14px,2vw,24px)/1 monospace;white-space:nowrap}
+#production #mp-heading{margin:0;color:#242124;font:900 italic clamp(16px,3.8vw,46px)/1 'Arial Black',Arial,sans-serif!important;letter-spacing:-.05em;text-transform:uppercase}
+.mp-minus{margin-left:auto}
+.mp-body{position:relative;padding:clamp(12px,2.4vw,27px)}
+.mp-clip{position:absolute;right:5px;top:-12px;width:20px;color:#a80c36;pointer-events:none}
+.mp-top{display:grid;grid-template-columns:minmax(0,20fr) minmax(0,80fr);gap:clamp(10px,2vw,22px)}
+.mp-info{border-right:1px solid #a80c36;padding-right:12px}
+.mp-info strong,.mp-archive-title>span{display:inline-block;border:1px solid currentColor;border-radius:5px;padding:4px 7px;text-transform:uppercase}
+.mp-info strong{color:#a80c36}.mp-info p{margin:12px 0}
+.mp-videos,.mp-photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(7px,1.3vw,14px)}
+#production .mp-video.screen{aspect-ratio:9/16;border:1px solid #cd7794;border-radius:8px;clip-path:none;box-shadow:none;color:#fff4ed;background:#242124;outline:1px solid #e8a7bc;outline-offset:2px}
+.mp-name{position:absolute;top:7px;left:8px;right:8px;z-index:1;margin:0;padding:3px;color:#fff4ed;background:#242124cc;border-radius:3px;font:900 italic clamp(12px,1.5vw,19px)/1.1 Arial,sans-serif;pointer-events:none}
+.mp-name small{display:block;font:500 .72em/1.2 Arial,sans-serif}
+.mp-link{position:absolute;z-index:1;right:5px;bottom:5px;padding:4px 6px;border:1px solid #efb3c5;border-radius:3px;background:#242124;color:#fff4ed;font-size:11px;font-weight:700}
+.mp-video:has(video,iframe) .mp-name{display:none}
+.mp-video:has(video,iframe) .mp-link{top:5px;bottom:auto}
+#production .mp-video .video-cover b{display:grid;place-items:center;width:34px;height:34px;padding:0;border-radius:50%;border:1px solid #fff4ed;background:#242124c9;box-shadow:none}
+.mp-archive{display:grid;grid-template-columns:minmax(105px,.75fr) minmax(0,3fr);gap:14px;margin-top:16px;padding:clamp(10px,1.7vw,18px);border-radius:8px;background:#242124;color:#fff4ed}
+.mp-archive-title{position:relative;border-right:1px solid #d88da6;padding-right:8px}
+.mp-archive h4{margin:0 0 7px;font:900 italic clamp(25px,4vw,49px)/1 Arial,sans-serif}
+.mp-archive-title>span{font-size:11px}
+.mp-photos a{position:relative;display:grid;gap:4px;min-width:0;font:700 12px monospace}
+.mp-photos img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border:1px solid #efb3c5;border-radius:5px}
+.mp-pixels{display:inline-block;flex:none;width:6px;height:6px;background:#a80c36;box-shadow:-6px 6px #df4d7b,-12px 12px #f4a6bd;margin-left:12px}
+.mp-archive-title .mp-pixels{position:absolute;top:0;right:10px}.mp-footer{display:flex;justify-content:space-between;margin-top:8px}
+.mp-slashes{display:inline-block;width:28px;height:14px;transform:skewX(-28deg);background:repeating-linear-gradient(90deg,transparent 0 5px,#a80c36 5px 7px,transparent 7px 9px)}
+.mp-viewer{padding:10px;border:1px solid #efb3c5;border-radius:8px;background:#242124;color:#fff4ed;max-width:94vw}
+.mp-viewer::backdrop{background:#242124ce}.mp-viewer img{display:block;width:min(960px,87vw);height:auto;max-height:76vh;object-fit:contain}
+.mp-viewer>div{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:8px}
+.mp-viewer button{padding:5px 12px;color:#242124;background:#fff4ed;border:1px solid #efb3c5;cursor:pointer}
+.mp-video::before,.mp-photos a::before{content:"";position:absolute;z-index:1;top:4px;left:4px;width:6px;height:6px;border-top:1px solid #fff4ed;border-left:1px solid #fff4ed;pointer-events:none}
+#production .mp-video.screen::before{display:block}
+@media(max-width:650px){.mp-top,.mp-archive{grid-template-columns:minmax(0,1fr)}.mp-info,.mp-archive-title{border-right:0;border-bottom:1px solid #d88da6;padding:0 0 8px}.mp-videos,.mp-photos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#production">PRODUCTION</a><a href="#music">MUSIC</a><a href="#marketing">MARKETING</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="hero-layout"><div class="id"><img src="alisa-profile-bw.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / PRODUCTION <span aria-hidden="true">↗</span></a><a href="#music">02 / MUSIC <span aria-hidden="true">↗</span></a><a href="#marketing">03 / MARKETING <span aria-hidden="true">↗</span></a></div></div></div><section id="education" aria-labelledby="education-heading">
   <header class="ed-heading"><div>EDUCATION / <b>02</b></div><h2 id="education-heading">Образование</h2><i class="ed-pixels" aria-hidden="true"></i></header>
   <div class="ed-window">
     <div class="ed-bar" aria-hidden="true"><span>−</span><svg viewBox="0 0 32 28" shape-rendering="crispEdges"><path fill="#fcb4c9" stroke="#a80c36" d="M5 10h3V8h4V6h4V4h3v2h4v2h4v2h4v3h-3v3h-3v7h-3v2H11v-2H8v-9H5z"/><path fill="none" stroke="#a80c36" d="M8 13h4v2h4v2h4v-2h4v-2h4v12"/><path stroke="#a80c36" stroke-width="3" d="M28 24v4"/></svg></div>
@@ -1208,69 +1244,38 @@ section > h2:before { width:max-content; max-width:100%; }
     </ul>
   </div>
 </div>
-</article><article><div class="case-number">PROJECT / 03</div><h3>Документальные проекты</h3><p></p><div class="tiles "><div class="tile"><div class="screen" aria-label="Место для видео">▷</div><span>Интервью с криминалистом</span></div><div class="tile"><div class="screen" aria-label="Место для видео">▷</div><span>Интервью с Первым музыкальным издательством</span></div><div class="tile"><div class="screen" aria-label="Место для видео">▷</div><span>Документальный фильм об ООН</span></div></div></article><article><div class="case-number">PROJECT / 05</div><h3 id="music-clips">Музыкальные проекты</h3>
-  <span class="project-role">Продюсер</span>
-  <div class="tiles clip-reels">
-    <div class="tile">
-      <h4 class="artist-title" id="igonin">IGONIN <small>(группа НА-НА)</small></h4>
-      <div class="screen video-screen reel-screen">
-        <button class="video-cover local-clip-cover" type="button" data-clip-src="igonin.mp4" data-clip-title="IGONIN" aria-label="Смотреть IGONIN">
+</article><article id="music-clips" class="music-projects" aria-labelledby="mp-heading">
+<header class="mp-bar"><b>05 /</b><h3 id="mp-heading">Музыкальные проекты</h3><i class="mp-pixels" aria-hidden="true"></i><b class="mp-minus" aria-hidden="true">−</b></header>
+<div class="mp-body">
+<svg class="mp-clip" viewBox="0 0 28 38" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M19 11 8 26a3 3 0 0 0 5 4l12-16a6 6 0 0 0-10-7L3 24a9 9 0 0 0 14 11l9-12"/></svg>
+<div class="mp-top"><div class="mp-info"><strong>Продюсер</strong><p>Продюсирование музыкальных релизов: идеи, организация съемки, post production</p><i class="mp-slashes" aria-hidden="true"></i></div>
+<div class="mp-videos"><div class="screen video-screen reel-screen mp-video"><h4 class="mp-name" id="igonin">IGONIN <small>(группа НА-НА)</small></h4><button class="video-cover local-clip-cover" type="button" data-clip-src="igonin.mp4" data-clip-title="IGONIN" aria-label="Смотреть IGONIN">
           <img src="igonin-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b>
-        </button>
-      </div>
-      <div class="local-clip-social-row">
-        <a class="video-source local-clip-social" href="https://www.instagram.com/reel/DVeCPyTyHiv/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал IGONIN в Instagram">
-          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </button><a class="mp-link" href="https://www.instagram.com/reel/DVeCPyTyHiv/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал IGONIN в Instagram">
+          
           <span>LINK</span><span aria-hidden="true">↗</span>
-        </a>
-      </div>
-    </div>
-    <div class="tile">
-      <h4 class="artist-title" id="sainty">SAINTY</h4>
-      <div class="screen video-screen reel-screen">
-        <button class="video-cover local-clip-cover" type="button" data-clip-src="sainty.mp4" data-clip-title="SAINTY" aria-label="Смотреть SAINTY">
+        </a></div>
+<div class="screen video-screen reel-screen mp-video"><h4 class="mp-name" id="sainty">SAINTY</h4><button class="video-cover local-clip-cover" type="button" data-clip-src="sainty.mp4" data-clip-title="SAINTY" aria-label="Смотреть SAINTY">
           <img src="sainty-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b>
-        </button>
-      </div>
-      <div class="local-clip-social-row">
-        <a class="video-source local-clip-social" href="https://www.instagram.com/reel/DWJDGoZIG8q/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал SAINTY в Instagram">
-          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </button><a class="mp-link" href="https://www.instagram.com/reel/DWJDGoZIG8q/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал SAINTY в Instagram">
+          
           <span>LINK</span><span aria-hidden="true">↗</span>
-        </a>
-      </div>
-    </div>
-    <div class="tile">
-      <h4 class="artist-title" id="armodine">ARMODINE</h4>
-      <div class="screen video-screen reel-screen">
-        <button class="video-cover local-clip-cover" type="button" data-clip-src="armodine.mp4" data-clip-title="ARMODINE" aria-label="Смотреть ARMODINE">
+        </a></div>
+<div class="screen video-screen reel-screen mp-video"><h4 class="mp-name" id="armodine">ARMODINE</h4><button class="video-cover local-clip-cover" type="button" data-clip-src="armodine.mp4" data-clip-title="ARMODINE" aria-label="Смотреть ARMODINE">
           <img src="armodine-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b>
-        </button>
-      </div>
-      <div class="local-clip-social-row">
-        <a class="video-source local-clip-social" href="https://www.instagram.com/reel/DSs5FLbjUIO/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал ARMODINE в Instagram">
-          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </button><a class="mp-link" href="https://www.instagram.com/reel/DSs5FLbjUIO/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал ARMODINE в Instagram">
+          
           <span>LINK</span><span aria-hidden="true">↗</span>
-        </a>
-      </div>
-    </div>
-    <div class="tile">
-      <h4 class="artist-title" id="revyline">REVYLINE</h4>
-      <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-reel-src="https://www.instagram.com/reel/DUDY3pMDfqS/embed/" data-clip-title="REVYLINE" aria-label="Смотреть REVYLINE"><img src="ig-DUDY3pMDfqS.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
-      <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://www.instagram.com/reel/DUDY3pMDfqS/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: REVYLINE"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>LINK</span><span aria-hidden="true">↗</span></a></div>
-    </div>
-  </div>
-  <h4 class="clip-gallery-title artist-title" id="lil-li">LIL LI</h4>
-  <div class="clip-gallery" role="group" aria-labelledby="lil-li">
-    <a href="lil-li-1.jpg"><img src="lil-li-1.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Lil li среди розовых шаров"></a>
-    <a href="lil-li-2.jpg"><img src="lil-li-2.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Lil li у микрофона на розовой площадке"></a>
-    <a href="lil-li-3.jpg"><img src="lil-li-3.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Lil li с двумя участницами съёмок в торговом центре"></a>
-    <a href="lil-li-4.jpg"><img src="lil-li-4.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Lil li рядом с чёрным автомобилем"></a>
-    <div class="clip-gallery-controls" hidden>
-      <button type="button" aria-label="Предыдущий кадр" data-photo-step="-1">←</button>
-      <span class="clip-gallery-position" role="status" aria-atomic="true">1 / 4</span>
-      <button type="button" aria-label="Следующий кадр" data-photo-step="1">→</button>
-    </div>
-  </div>
+        </a></div>
+<div class="screen video-screen reel-screen mp-video"><h4 class="mp-name" id="revyline">REVYLINE</h4><button type="button" class="video-cover local-clip-cover" data-reel-src="https://www.instagram.com/reel/DUDY3pMDfqS/embed/" data-clip-title="REVYLINE" aria-label="Смотреть REVYLINE"><img src="ig-DUDY3pMDfqS.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button><a class="mp-link" href="https://www.instagram.com/reel/DUDY3pMDfqS/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: REVYLINE"><span>LINK</span><span aria-hidden="true">↗</span></a></div></div></div>
+<div class="mp-archive"><div class="mp-archive-title"><h4 id="lil-li">LIL LI</h4><i class="mp-pixels" aria-hidden="true"></i><span>Кадры со съёмок</span></div>
+<div class="mp-photos" aria-labelledby="lil-li"><a href="lil-li-1.jpg"><img src="lil-li-1.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Lil li среди розовых шаров"><span aria-hidden="true">01 /</span></a>
+<a href="lil-li-2.jpg"><img src="lil-li-2.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Lil li у микрофона на розовой площадке"><span aria-hidden="true">02 /</span></a>
+<a href="lil-li-3.jpg"><img src="lil-li-3.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Lil li с двумя участницами съёмок в торговом центре"><span aria-hidden="true">03 /</span></a>
+<a href="lil-li-4.jpg"><img src="lil-li-4.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Lil li рядом с чёрным автомобилем"><span aria-hidden="true">04 /</span></a></div></div>
+<div class="mp-footer" aria-hidden="true"><i class="mp-pixels"></i><i class="mp-slashes"></i></div>
+</div>
+<dialog class="mp-viewer" aria-label="Кадры со съёмок LIL LI"><img alt=""><div><button type="button" data-step="-1" aria-label="Предыдущий кадр">←</button><span aria-live="polite"></span><button type="button" data-step="1" aria-label="Следующий кадр">→</button><form method="dialog"><button aria-label="Закрыть">×</button></form></div></dialog>
 </article></section><section id="music"><h2>MUSIC</h2><article class="retro-project retro-imba">
 <div class="retro-imba-lead">
   <div class="retro-imba-copy">
@@ -1296,7 +1301,7 @@ section > h2:before { width:max-content; max-width:100%; }
     <div class="nf-intro">
       <div class="nf-brand">
         <h3 id="nemiga-title">NEMIGA</h3>
-        <span class="pa-tag">CONTENT FACTORY</span>
+        <span class="pa-tag">КОНТЕНТ ЗАВОД</span>
         <span class="pa-pixels" aria-hidden="true"></span>
       </div>
       <p class="nf-description">Организация системного производства контента для социальных сетей</p>
@@ -1576,35 +1581,63 @@ section > h2:before { width:max-content; max-width:100%; }
       </div>
     </div>
   </article>
-</section><footer id="contacts"><div class="contact-card"><div class="note">AV / CONTACTS ✳</div><h2>Спасибо!</h2><p>Буду рада присоединиться к команде</p><div class="contact-links"><a href="https://t.me/l1caaaa">TELEGRAM <span>↗</span></a><a href="https://www.instagram.com/l.1caa">INSTAGRAM <span>↗</span></a></div><small>ALISA VOROBEVA / PRODUCER</small></div></footer><script>const bar=document.getElementById('progress');function progress(){bar.style.width=(100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+'%'}addEventListener('scroll',progress,{passive:true});progress();const card=document.querySelector('.id');if(matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').matches){card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect();card.style.transform='rotateX('+((r.top+r.height/2-e.clientY)/18)+'deg) rotateY('+((e.clientX-r.left-r.width/2)/18)+'deg)'});card.addEventListener('pointerleave',()=>card.style.transform='')};</script><script>document.querySelectorAll('.video-cover[data-video]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.video+'?autoplay=1';f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.replaceWith(f)}));</script><script>
-  const lilGallery = document.querySelector('.clip-gallery');
-  const lilPhotos = Array.from(lilGallery.querySelectorAll(':scope > a'));
-  const lilControls = lilGallery.querySelector('.clip-gallery-controls');
-  const lilPosition = lilControls.querySelector('.clip-gallery-position');
-  let lilCurrentPhoto = 0;
-
-  function showLilPhoto(step) {
-    lilCurrentPhoto = (lilCurrentPhoto + step + lilPhotos.length) % lilPhotos.length;
-    lilPhotos.forEach((photo, index) => {
-      photo.hidden = index !== lilCurrentPhoto;
-    });
-    lilPosition.textContent = (lilCurrentPhoto + 1) + ' / ' + lilPhotos.length;
+</section><footer id="contacts"><div class="contact-card"><div class="note">AV / CONTACTS ✳</div><h2>Спасибо!</h2><p>Буду рада присоединиться к команде</p><div class="contact-links"><a href="https://t.me/l1caaaa">TELEGRAM <span>↗</span></a><a href="https://www.instagram.com/l.1caa">INSTAGRAM <span>↗</span></a></div><small>ALISA VOROBEVA / PRODUCER</small></div></footer><script>const bar=document.getElementById('progress');function progress(){bar.style.width=(100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+'%'}addEventListener('scroll',progress,{passive:true});progress();const card=document.querySelector('.id');if(matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').matches){card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect();card.style.transform='rotateX('+((r.top+r.height/2-e.clientY)/18)+'deg) rotateY('+((e.clientX-r.left-r.width/2)/18)+'deg)'});card.addEventListener('pointerleave',()=>card.style.transform='')};</script><script>
+  let activeEmbed;
+  function stopOtherVideos(current) {
+    document.querySelectorAll('video').forEach(video => { if (video !== current) video.pause(); });
+    if (activeEmbed) {
+      activeEmbed.player.replaceWith(activeEmbed.cover);
+      activeEmbed = null;
+    }
   }
-
-  lilControls.querySelectorAll('[data-photo-step]').forEach(button => {
-    button.addEventListener('click', () => showLilPhoto(Number(button.dataset.photoStep)));
+  document.addEventListener('play', event => {
+    if (event.target instanceof HTMLVideoElement) stopOtherVideos(event.target);
+  }, true);
+  document.querySelectorAll('.video-cover[data-video], .video-cover[data-reel-src]').forEach(cover => {
+    cover.addEventListener('click', () => {
+      stopOtherVideos();
+      const player = document.createElement('iframe');
+      player.src = cover.dataset.reelSrc || 'https://www.youtube-nocookie.com/embed/' + cover.dataset.video + '?autoplay=1';
+      player.title = cover.dataset.clipTitle || cover.getAttribute('aria-label');
+      player.className = cover.dataset.reelSrc ? 'reel-embed-player' : '';
+      player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      player.allowFullscreen = true;
+      cover.replaceWith(player);
+      activeEmbed = { player, cover };
+      player.focus({ preventScroll: true });
+    });
   });
-  lilGallery.addEventListener('keydown', event => {
+</script><script>
+  const frames = [...document.querySelectorAll('.mp-photos a')];
+  const viewer = document.querySelector('.mp-viewer');
+  let frameIndex = 0;
+  let frameTrigger;
+  function showFrame(index) {
+    frameIndex = (index + frames.length) % frames.length;
+    const frame = frames[frameIndex];
+    const image = viewer.querySelector('img');
+    image.src = frame.href;
+    image.alt = frame.querySelector('img').alt;
+    viewer.querySelector('[aria-live]').textContent = (frameIndex + 1) + ' / ' + frames.length;
+  }
+  frames.forEach((frame, index) => frame.addEventListener('click', event => {
+    event.preventDefault();
+    frameTrigger = frame;
+    showFrame(index);
+    viewer.showModal();
+  }));
+  viewer.querySelectorAll('[data-step]').forEach(button => button.addEventListener('click', () => showFrame(frameIndex + Number(button.dataset.step))));
+  viewer.addEventListener('keydown', event => {
     if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
       event.preventDefault();
-      showLilPhoto(event.key === 'ArrowLeft' ? -1 : 1);
+      showFrame(frameIndex + (event.key === 'ArrowLeft' ? -1 : 1));
     }
   });
-  showLilPhoto(0);
-  lilControls.hidden = false;
+  viewer.addEventListener('close', () => frameTrigger?.focus());
 </script><script>
   document.querySelectorAll('.local-clip-cover[data-clip-src]').forEach(cover => {
     cover.addEventListener('click', () => {
+      stopOtherVideos();
       const player = document.createElement('video');
       player.className = 'local-clip-player';
       player.src = cover.dataset.clipSrc;
@@ -1614,18 +1647,6 @@ section > h2:before { width:max-content; max-width:100%; }
       cover.replaceWith(player);
       player.focus({ preventScroll: true });
       player.play().catch(() => {});
-    }, { once: true });
-  });
-</script><script>
-  document.querySelectorAll('.local-clip-cover[data-reel-src]').forEach(cover => {
-    cover.addEventListener('click', () => {
-      const player = document.createElement('iframe');
-      player.className = 'reel-embed-player';
-      player.src = cover.dataset.reelSrc;
-      player.title = cover.dataset.clipTitle;
-      player.allowFullscreen = true;
-      cover.replaceWith(player);
-      player.focus({ preventScroll: true });
     }, { once: true });
   });
 </script></body></html>
