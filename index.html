@@ -22,96 +22,6 @@ section article:nth-of-type(even){padding:42px 24px 26px}
 #marketing article{background:#30242c;border-color:#f8d6e2;box-shadow:5px 5px 0 #86566c;color:white}
 #marketing article:before{content:"▥  CASE FILE";background:#f8d6e2;color:#30242c}
 #marketing article:after{color:#30242c}
-#education{
-  background-color:#FFF1F6;
-  background-image:radial-gradient(#efb9ca 1px,transparent 1px);
-  background-size:16px 16px;
-  padding:clamp(34px,5vw,56px) 20px;
-}
-#education .edu-window {
-  --edu-ink:#690522; --edu-red:#a80c36; --edu-cream:#ffede5;
-  --edu-check:conic-gradient(#a80c36 0 25%,#ffb2c8 0 50%,#eb4a7c 0 75%,transparent 0);
-  width:min(100%,1126px); margin-inline:auto; border:2px solid var(--edu-ink); padding:3px;
-  color:var(--edu-ink); background:linear-gradient(125deg,#fff1e9,#ffe8e5);
-  box-shadow:inset 0 0 0 2px #e97598,4px 4px #ee83a4,5px 5px 0 1px var(--edu-ink),8px 8px #ffc0d2;
-}
-#education .edu-bar {
-  display:flex; align-items:center; gap:9px; padding:6px clamp(7px,1.3vw,15px);
-  background:linear-gradient(100deg,#a00933,#760624 77%); border-bottom:3px solid #ee6b93; color:var(--edu-cream);
-  font:900 italic clamp(14px,2.1vw,24px)/1.1 'Golos Text',Arial,sans-serif; text-transform:uppercase;
-}
-#education .edu-bar svg { width:clamp(20px,3vw,32px); height:auto; }
-#education .edu-controls { display:flex; gap:4px; margin-left:auto; }
-#education .edu-controls b {
-  display:grid; place-items:center; width:clamp(15px,2vw,24px); aspect-ratio:1;
-  background:#ffe5df; border:1px solid #f393ae; color:var(--edu-ink); font:900 14px/1 monospace;
-}
-#education .edu-content { padding:clamp(15px,3.8vw,40px) clamp(13px,4vw,47px) clamp(14px,3vw,28px); }
-#education .edu-lead {
-  display:grid; grid-template-columns:minmax(0,1.48fr) minmax(0,.92fr) minmax(35px,.49fr);
-  align-items:center; gap:clamp(7px,3vw,36px); margin:0 0 clamp(19px,4vw,47px);
-}
-#education .edu-brand { position:relative; isolation:isolate; container-type:inline-size; padding:3% 3% 5%; }
-#education .edu-brand h2 {
-  margin:0; padding:0; border:0; color:var(--edu-ink); font-family:'Arial Black','Golos Text',Arial,sans-serif!important;
-  font-size:clamp(16px,11.8cqi,64px); line-height:.97; font-weight:950!important; font-style:italic; letter-spacing:-.08em;
-  text-transform:uppercase;
-}
-#education .edu-brand h2::before,#education .edu-brand h2::after { content:none; }
-#education .edu-orbit { position:absolute; inset:-5% 0 -12%; width:100%; height:117%; z-index:-1; overflow:visible; color:var(--edu-red); }
-#education .edu-intro {
-  position:relative; margin:0; padding-left:clamp(8px,2vw,25px); color:#421422;
-  font:850 italic clamp(13px,2.25vw,29px)/1.12 'Golos Text',Arial,sans-serif; text-transform:uppercase;
-}
-#education .edu-intro::before { content:""; position:absolute; inset:-4px auto -4px 0; width:1px; background:var(--edu-ink); transform:skewX(-13deg); }
-#education .edu-check { width:100%; height:clamp(10px,2.2vw,24px); background:var(--edu-check) 0 0/24px 100%; transform:skewX(-13deg); }
-#education .edu-cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(15px,3vw,30px); padding:0 9px; }
-#education .edu-school {
-  --edu-cut:polygon(5px 0,calc(100% - 9px) 0,calc(100% - 9px) 6px,100% 6px,100% calc(100% - 8px),calc(100% - 6px) calc(100% - 8px),calc(100% - 6px) 100%,8px 100%,8px calc(100% - 6px),0 calc(100% - 6px),0 9px,5px 9px);
-  --edu-card:linear-gradient(135deg,#fff4ec,#ffe8dc);
-  position:relative; isolation:isolate; display:grid; align-content:start;
-  padding:clamp(13px,2.8vw,29px) clamp(14px,3vw,34px); min-width:0;
-}
-#education .edu-school:nth-child(2) { --edu-card:linear-gradient(135deg,#ffe1e7,#ffbcd0); }
-#education .edu-school::before,#education .edu-school::after {
-  content:""; position:absolute; inset:0; z-index:-1; clip-path:var(--edu-cut); transform:skewX(-11deg);
-}
-#education .edu-school::before { background:var(--edu-ink); }
-#education .edu-school::after { inset:1px; background:var(--edu-card); }
-#education .edu-school { filter:drop-shadow(3px 4px #ae103a) drop-shadow(2px 3px #f381a5); }
-#education .edu-school h3 {
-  display:grid; grid-template-columns:auto minmax(0,1fr); align-items:center;
-  gap:clamp(7px,1.6vw,19px); margin:0; color:#421422;
-}
-#education .edu-abbr {
-  color:var(--edu-red); font:950 italic clamp(36px,6.35vw,86px)/.95 'Arial Black','Golos Text',Arial,sans-serif;
-  letter-spacing:-.08em; white-space:nowrap;
-}
-#education .edu-name {
-  border-left:1px solid var(--edu-ink); padding-left:clamp(7px,1.1vw,14px);
-  font:780 italic clamp(11px,1.5vw,19px)/1.16 'Golos Text',Arial,sans-serif; text-transform:uppercase;
-}
-#education .edu-school p {
-  margin:clamp(9px,1.8vw,20px) 0 0; padding-top:clamp(7px,1.3vw,14px);
-  border-top:1px solid #9a3553; color:#421422; font-size:clamp(13px,1.9vw,22px);
-  font-style:italic; font-weight:720; line-height:1.2;
-}
-#education .edu-star { position:absolute; width:clamp(14px,3vw,35px); height:auto; color:var(--edu-red); }
-#education .edu-star.first { top:-6%; right:8%; }
-#education .edu-star.second { top:-13px; right:6px; width:clamp(12px,2.1vw,24px); }
-#education .edu-band {
-  height:clamp(8px,1.2vw,14px); margin:clamp(20px,3.6vw,40px) auto 0; width:82%; transform:skewX(-15deg);
-  background:repeating-linear-gradient(130deg,transparent 0 9px,#ffe9e2 9px 16px),linear-gradient(90deg,#a30831,#ff5e91 54%,#b30d3e);
-}
-@media (max-width:620px) {
-  #education .edu-lead { grid-template-columns:minmax(0,1.48fr) minmax(0,1fr); gap:8px; }
-  #education .edu-check { display:none; }
-  #education .edu-intro { font-size:clamp(11px,3.25vw,18px); }
-  #education .edu-cards { grid-template-columns:minmax(0,1fr); grid-auto-rows:1fr; gap:14px; padding:0 5px; }
-  #education .edu-school h3 { gap:12px; }
-  #education .edu-name { font-size:clamp(11px,3.3vw,16px); }
-  #education .edu-school p { font-size:clamp(13px,3.8vw,18px); }
-}
 .tile span{font-family:'Golos Text',Arial,sans-serif;font-size:13px;line-height:1.4}
 .screen,#production .screen,#music .screen,#marketing .screen{border:2px solid currentColor;box-shadow:4px 4px 0 #d59eaf;clip-path:polygon(0 6px,6px 6px,6px 0,calc(100% - 6px) 0,calc(100% - 6px) 6px,100% 6px,100% calc(100% - 6px),calc(100% - 6px) calc(100% - 6px),calc(100% - 6px) 100%,6px 100%,6px calc(100% - 6px),0 calc(100% - 6px))}
 .contact-links a{font-family:'Pixelify Sans',monospace;font-size:20px}
@@ -1100,35 +1010,60 @@ section > h2:before { width:max-content; max-width:100%; }
   #projects.hero::before { height:425px; }
   #projects.hero::after { height:465px; }
 }
+#education { --ed-ink:#242124; --ed-red:#a80c36; --ed-paper:#fff4ed; background:#fff6f1; color:var(--ed-ink); padding:clamp(28px,4vw,48px) 6%; }
+#education .ed-heading { position:relative; width:fit-content; max-width:100%; margin-bottom:clamp(14px,2.4vw,27px); }
+#education .ed-heading div { font:700 14px/1.2 'Pixelify Sans',monospace; }
+#education .ed-heading b { color:var(--ed-red); }
+#education .ed-heading h2 {
+  margin:5px 0 0; padding:0 25px 0 0; border:0; color:var(--ed-ink); text-transform:uppercase;
+  font:900 italic clamp(23px,5.1vw,63px)/1 'Arial Black',Arial,sans-serif!important; letter-spacing:-.055em;
+}
+#education .ed-heading h2::before,#education .ed-heading h2::after { content:none; }
+#education .ed-pixels { display:block; width:7px; height:7px; background:#a80c36; box-shadow:-7px 7px #df4d7b,-14px 14px #f4a6bd; }
+#education .ed-heading .ed-pixels { position:absolute; right:0; top:54%; }
+#education .ed-window { border:1px solid var(--ed-red); border-radius:11px; background:var(--ed-paper); }
+#education .ed-bar { position:relative; height:28px; border-bottom:1px solid #ca5377; padding:3px 61px 3px 12px; text-align:right; color:var(--ed-red); }
+#education .ed-bar svg { position:absolute; right:8px; top:-11px; width:45px; background:var(--ed-paper); }
+#education .ed-row {
+  display:grid; grid-template-columns:minmax(74px,.68fr) minmax(0,1.05fr) minmax(0,1.8fr); gap:clamp(10px,2.1vw,26px);
+  align-items:stretch; margin-inline:clamp(12px,2.5vw,28px); padding:clamp(12px,2vw,22px) 0;
+}
+#education .ed-row + .ed-row { border-top:1px solid #ca5377; }
+#education .ed-abbr {
+  position:relative; display:grid; place-items:center; min-height:clamp(70px,10vw,119px); border-radius:8px;
+  background:#ad1539; color:var(--ed-paper); font:900 italic clamp(24px,4.4vw,56px)/1 'Arial Black',Arial,sans-serif; letter-spacing:-.07em;
+}
+#education .ed-row:nth-of-type(3) .ed-abbr { background:var(--ed-ink); }
+#education .ed-abbr::before,#education .ed-abbr::after { content:""; position:absolute; left:7px; width:10px; height:10px; border:solid currentColor; }
+#education .ed-abbr::before { top:7px; border-width:1px 0 0 1px; }
+#education .ed-abbr::after { bottom:7px; border-width:0 0 1px 1px; }
+#education .ed-row h3,#education .ed-specialty { align-content:center; border-left:1px solid #ad3656; padding-left:clamp(9px,2vw,23px); min-width:0; }
+#education .ed-row h3 { margin:0; font-size:clamp(15px,2.05vw,26px); line-height:1.12; font-weight:850!important; }
+#education .ed-specialty span { display:inline-flex; align-items:center; gap:5px; padding:4px 7px; border:1px solid #be4169; border-radius:5px; color:var(--ed-red); background:#ffe5ec; font:700 12px/1 'Pixelify Sans',monospace; text-transform:uppercase; }
+#education .ed-specialty svg { width:17px; }
+#education .ed-specialty p { margin:6px 0 0; font-size:clamp(15px,2.1vw,26px); line-height:1.17; }
+#education .ed-footer { display:flex; justify-content:space-between; align-items:end; padding:0 16px 13px 25px; }
+#education .ed-footer .ed-pixels { transform:translateY(-13px); }
+#education .ed-slashes { width:33px; height:17px; transform:skewX(-28deg); background:repeating-linear-gradient(90deg,transparent 0 6px,#a80c36 6px 8px,transparent 8px 11px); }
+@media(max-width:620px) {
+  #education .ed-row { grid-template-columns:clamp(78px,24vw,110px) minmax(0,1fr); }
+  #education .ed-specialty { grid-column:1/-1; border-left:0; padding:7px 0 0; border-top:1px solid #e8adbf; }
+}
 </style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#production">PRODUCTION</a><a href="#music">MUSIC</a><a href="#marketing">MARKETING</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="hero-layout"><div class="id"><img src="portrait.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / PRODUCTION <span aria-hidden="true">↗</span></a><a href="#music">02 / MUSIC <span aria-hidden="true">↗</span></a><a href="#marketing">03 / MARKETING <span aria-hidden="true">↗</span></a></div></div></div><section id="education" aria-labelledby="education-heading">
-  <div class="edu-window">
-    <div class="edu-bar">
-      <svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="m1 8 15-6 15 6-15 6zM7 11v7l9 4 9-4v-7M3 9v10m-1 1h2"/></svg>
-      <span>Образование</span><span class="edu-controls" aria-hidden="true"><b>−</b><b>□</b><b>×</b></span>
+  <header class="ed-heading"><div>EDUCATION / <b>02</b></div><h2 id="education-heading">Образование</h2><i class="ed-pixels" aria-hidden="true"></i></header>
+  <div class="ed-window">
+    <div class="ed-bar" aria-hidden="true"><span>−</span><svg viewBox="0 0 32 28" shape-rendering="crispEdges"><path fill="#fcb4c9" stroke="#a80c36" d="M5 10h3V8h4V6h4V4h3v2h4v2h4v2h4v3h-3v3h-3v7h-3v2H11v-2H8v-9H5z"/><path fill="none" stroke="#a80c36" d="M8 13h4v2h4v2h4v-2h4v-2h4v12"/><path stroke="#a80c36" stroke-width="3" d="M28 24v4"/></svg></div>
+    <div class="ed-row">
+      <div class="ed-abbr">ИСИ</div>
+      <h3>Институт современного искусства</h3>
+      <div class="ed-specialty"><span><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m2 8 14-6 14 6-14 6zM7 11v7l9 4 9-4v-7"/></svg>Специальность</span><p>Режиссёр театрализованных представлений и праздников</p></div>
     </div>
-    <div class="edu-content">
-      <div class="edu-lead">
-        <div class="edu-brand">
-          <svg class="edu-orbit" viewBox="0 0 450 160" preserveAspectRatio="none" aria-hidden="true"><path d="M103 54c90-48 247-61 307-39 40 14 43 48 16 77M352 121C221 155 32 174 20 130c-3-9 1-19 10-29" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>
-          <svg class="edu-star first" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 0h2v7h2v2h2v2h7v2h-7v2h-2v2h-2v7h-2v-7H9v-2H7v-2H0v-2h7V9h2V7h2z" fill="currentColor"/></svg>
-          <h2 id="education-heading">Моё<br>образование</h2>
-        </div>
-        <p class="edu-intro">Творческая и продюсерская база</p>
-        <span class="edu-check" aria-hidden="true"></span>
-      </div>
-      <div class="edu-cards">
-        <div class="edu-school">
-          <h3><span class="edu-abbr">ИСИ</span><span class="edu-name">Институт современного искусства</span></h3>
-          <p>Режиссёр театрализованных представлений и праздников</p>
-        </div>
-        <div class="edu-school">
-          <svg class="edu-star second" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 0h2v7h2v2h2v2h7v2h-7v2h-2v2h-2v7h-2v-7H9v-2H7v-2H0v-2h7V9h2V7h2z" fill="currentColor"/></svg>
-          <h3><span class="edu-abbr">ГИТР</span><span class="edu-name">Институт кино и телевидения</span></h3>
-          <p>Продюсерство</p>
-        </div>
-      </div>
-      <div class="edu-band" aria-hidden="true"></div>
+    <div class="ed-row">
+      <div class="ed-abbr">ГИТР</div>
+      <h3>Институт кино и телевидения</h3>
+      <div class="ed-specialty"><span><svg viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m2 8 14-6 14 6-14 6zM7 11v7l9 4 9-4v-7"/></svg>Специальность</span><p>Продюсерство</p></div>
     </div>
+    <div class="ed-footer" aria-hidden="true"><i class="ed-pixels"></i><i class="ed-slashes"></i></div>
   </div>
 </section><div class="ticker" aria-hidden="true"><div>PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; PRODUCTION ✳ MUSIC ✳ DIGITAL ✳ MARKETING ✳ &nbsp; </div></div><section id="production"><h2>PRODUCTION</h2><article><div class="case-number">PROJECT / 01</div><div class="a4-intro">
   <div>
