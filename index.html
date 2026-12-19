@@ -1170,6 +1170,71 @@ body nav a, #projects .hero-layout .links a, .case-number, .ticker,
   #contacts .contact-stage>.digital-plus:nth-child(n+5){display:none}
   #contacts .contact-stage>.digital-plus:nth-child(-n+4){display:block;--plus-top:12px!important}
 }
+</style><style>
+/* Flat music case windows */
+#music .mf-window{--mf-wine:#890d32;--mf-red:#b71343;--mf-pink:#fce0e9;--mf-paper:#fff6f3;display:block;position:relative;margin:0 0 38px;padding:0;border:1px solid var(--mf-wine);border-radius:0;background:var(--mf-paper);color:var(--mf-wine);box-shadow:none;transform:none}
+#music .mf-window::before,#music .mf-window::after{content:none}
+#music .mf-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 14px;background:var(--mf-wine);color:var(--mf-paper);font:700 clamp(11px,1.3vw,15px)/1.2 var(--digital-mono);text-transform:uppercase}
+#music .mf-body{padding:clamp(14px,3.4vw,42px)}
+#music .mf-hero{display:flex;align-items:center;justify-content:space-between;gap:clamp(10px,4vw,52px);margin-bottom:clamp(15px,3vw,32px)}
+#music .mf-window h3,#music .mf-window h4,#music .mf-window h5{font-family:var(--digital-mono)!important;font-weight:800!important;margin:0;color:inherit;line-height:1.04;font-style:normal;letter-spacing:-.03em}
+#music .mf-imba-name{display:flex;align-items:center;gap:clamp(9px,3vw,38px);min-width:0}
+#music .mf-imba h3{font-size:clamp(46px,12vw,148px)}
+#music .mf-imba-name span{border-left:1px solid var(--mf-red);padding-left:clamp(9px,3vw,38px);max-width:15ch;font:700 clamp(11px,2.1vw,25px)/1.25 var(--digital-mono);text-transform:uppercase}
+#music .mf-meter{position:relative;display:grid;place-items:center;flex:0 0 27%;min-height:clamp(65px,12vw,130px)}
+#music .mf-meter::after,#music .mf-dark::after{content:"";position:absolute;top:0;right:0;width:14px;height:14px;border-top:1px solid;border-right:1px solid;pointer-events:none}
+#music .mf-eq{width:62%;max-width:148px;fill:currentColor}
+#music .mf-spark:nth-of-type(1){--plus-top:12%;--plus-right:78%;--plus-size:18px;--plus-time:3.1s}
+#music .mf-spark:nth-of-type(2){--plus-top:69%;--plus-right:92%;--plus-size:13px;--plus-time:4.7s}
+#music .mf-spark:nth-of-type(3){--plus-top:86%;--plus-right:68%;--plus-size:12px;--plus-color:#e96a97;--plus-delay:-3.2s}
+#music .mf-role{display:inline-block;padding:8px 15px;background:var(--mf-red);color:var(--mf-paper);font:700 clamp(13px,2.5vw,29px)/1.18 var(--digital-mono);text-transform:uppercase}
+#music .mf-body>p{margin:14px 0 0;color:#282326;font:400 clamp(15px,1.9vw,22px)/1.4 var(--digital-sans)}
+#music .mf-fest .mf-hero h3{max-width:15ch;font-size:clamp(22px,6.1vw,73px);text-transform:uppercase}
+#music .mf-fest .mf-meter{border-left:1px solid var(--mf-red);flex-basis:35%}
+#music .mf-fest .mf-spark:nth-of-type(1){--plus-right:20%}
+#music .mf-fest .mf-spark:nth-of-type(2){--plus-right:6%}
+#music .mf-lineup{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,24px)}
+#music .mf-fest-name{display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative;padding:clamp(14px,2.6vw,34px);background:var(--mf-pink);border:1px solid var(--mf-wine)}
+#music .mf-fest-name h4{font-size:clamp(27px,5vw,62px)}
+#music .mf-fest-name .digital-plus{--plus-top:6px;--plus-right:28%;--plus-size:10px;--plus-delay:-2.7s}
+#music .mf-dark{background:#282628;border-color:#282628;color:var(--mf-paper)}
+#music .mf-dark::after{top:6px;right:6px}
+#music .mf-dark .digital-plus{--plus-color:#f5abc3;--plus-time:4.4s}
+#music .mf-dark .mf-pixels{color:#f5abc3}
+#music .mf-skills{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:clamp(15px,3vw,32px)}
+#music .mf-skills ul{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(5px,1.7vw,22px);list-style:none;padding:0;margin:0}
+#music .mf-skills li{padding:6px clamp(8px,2.7vw,32px);border:1px solid currentColor;font:700 clamp(11px,1.7vw,19px)/1.1 var(--digital-mono);text-transform:uppercase}
+#music .mf-divider,#music .mf-tail{display:flex;align-items:center;gap:clamp(9px,1.7vw,22px)}
+#music .mf-divider{margin:clamp(18px,3.4vw,42px) 0 clamp(12px,2.6vw,28px);padding-top:clamp(15px,2.8vw,30px);border-top:1px dashed var(--mf-red)}
+#music .mf-divider h4{border:1px solid;padding:7px 12px;font-size:clamp(12px,1.8vw,20px);text-transform:uppercase}
+#music .mf-divider>span,#music .mf-tail>span{flex:1;border-top:1px solid currentColor}
+#music .mf-slashes{position:relative;flex:0 0 25px;height:16px;border-inline:2px solid currentColor;transform:skewX(-29deg);margin:0 3px}
+#music .mf-slashes::after{content:"";position:absolute;inset:0 auto 0 50%;border-left:2px solid currentColor}
+#music .mf-pixels{width:clamp(24px,5vw,58px);height:auto;flex-shrink:0}
+#music .mf-tail{margin-top:clamp(15px,3vw,33px)}
+#music .mf-cases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.7vw,19px)}
+#music .mf-case{min-width:0;border:1px solid var(--mf-wine);background:var(--mf-pink);display:flex;flex-direction:column}
+#music .mf-case .screen{position:relative;aspect-ratio:9/16;margin:0;border:0;border-radius:0;box-shadow:none;overflow:hidden;background:#282628}
+#music .mf-case .video-cover{border:0;border-radius:0}
+#music .mf-case .video-cover img{filter:none;opacity:1}
+#music .mf-case .video-cover b{background:var(--mf-red);color:white;border:2px solid var(--mf-paper);border-radius:0;box-shadow:none}
+#music .mf-caption{flex:1;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px;padding:8px}
+#music .mf-caption h5{font-size:clamp(11px,1.25vw,15px);line-height:1.2;overflow-wrap:anywhere;text-transform:uppercase}
+#music .mf-caption .local-clip-social{position:static;display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:5px;border:1px solid currentColor;box-shadow:none;transform:none;border-radius:0;background:transparent;color:var(--mf-wine);font:700 clamp(10px,1vw,13px)/1.1 var(--digital-mono);white-space:nowrap}
+#music .mf-caption .local-clip-social:hover,#music .mf-caption .local-clip-social:focus-visible{background:var(--mf-wine);color:white}
+#music .mf-caption svg{width:12px;height:12px}
+@media(max-width:720px){
+  #music .mf-cases{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #music .mf-lineup{grid-template-columns:minmax(0,1fr)}
+  #music .mf-imba .mf-meter{flex-basis:17%}
+  #music .mf-skills>.mf-pixels{display:none}
+  #music .mf-skills{justify-content:center}
+}
+@media(max-width:400px){
+  #music .mf-caption{grid-template-columns:1fr;justify-items:start}
+  #music .mf-fest .mf-meter{flex-basis:19%}
+  #music .mf-imba h3{font-size:42px}
+}
 </style></head><body><div id='progress' aria-hidden='true'></div><nav><a href="#">AV / PORTFOLIO</a><div><a href="#education">ОБРАЗОВАНИЕ</a><a href="#projects">ПРОЕКТЫ</a><a href="#production">PRODUCTION</a><a href="#music">MUSIC</a><a href="#marketing">MARKETING</a><a href="#contacts">КОНТАКТЫ</a></div></nav><div class="hero" id="projects"><span class="spark one" aria-hidden="true">✳</span><span class="spark two" aria-hidden="true">✧</span><div class="note">✳ PORTFOLIO / PRODUCER ✳</div><div class="hero-layout"><div class="id"><img src="alisa-profile-final-dec20.jpg" alt="Портрет"><div><small>PRODUCER</small><h1>ALISA<br>VOROBEVA</h1><p>ОПЫТ РАБОТЫ В:<br>VIDEO PRODUCTION /<br>МУЗЫКЕ / МАРКЕТИНГЕ / DIGITAL</p></div><span class="barcode" aria-hidden="true"></span></div><div class="links"><a href="#production">01 / PRODUCTION <span aria-hidden="true">↗</span></a><a href="#music">02 / MUSIC <span aria-hidden="true">↗</span></a><a href="#marketing">03 / MARKETING <span aria-hidden="true">↗</span></a></div></div></div><section id="education" aria-labelledby="education-heading"><i class="digital-plus" aria-hidden="true"></i><i class="digital-plus" aria-hidden="true"></i>
   <header class="ed-heading"><div>EDUCATION / <b>02</b></div><h2 id="education-heading">Образование</h2><i class="ed-pixels" aria-hidden="true"></i></header>
   <div class="ed-window">
@@ -1361,26 +1426,22 @@ body nav a, #projects .hero-layout .links a, .case-number, .ticker,
 <div class="mp-footer" aria-hidden="true"><i class="mp-pixels"></i><i class="mp-slashes"></i></div>
 </div>
 <dialog class="mp-viewer" aria-label="Кадры со съёмок LIL LI"><img alt=""><div><button type="button" data-step="-1" aria-label="Предыдущий кадр">←</button><span aria-live="polite"></span><button type="button" data-step="1" aria-label="Следующий кадр">→</button><form method="dialog"><button aria-label="Закрыть">×</button></form></div></dialog>
-</article></section><section id="music"><i class="digital-plus" aria-hidden="true"></i><i class="digital-plus" aria-hidden="true"></i><h2>MUSIC</h2><article class="digital-case retro-project retro-imba"><i class="digital-plus" aria-hidden="true"></i>
-<div class="retro-imba-lead">
-  <div class="retro-imba-copy">
-    <div class="retro-imba-title">
-      <div class="retro-orbit"><h3 id="imba" class="retro-wordmark">IMBA</h3><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 0h2v8h2v2h9v3h-9v2h-2v9h-2v-9H9v-2H0v-3h9V8h2z"/></svg></div>
-      <span class="retro-agency">Музыкальное агентство</span>
-    </div>
-    <div class="retro-role-line"><svg class="retro-wave" viewBox="0 0 120 44" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M2 20v4m5-7v10m5-14v18m5-25v32m5-30v28m5-24v20m5-31v42m5-29v16m5-23v30m5-24v18m5-27v36m5-25v14m5-22v30m5-25v20m5-23v26m5-34v42m5-29v16m5-22v28m5-21v14m5-26v38m5-27v16m5-12v8m5-6v4"/></svg><span>Контент-продюсер</span><b aria-hidden="true">❯❯❯</b></div>
-    <p>Разработка контент-стратегий, генерация креативных идей, продюсирование и реализация видеоконтента для артистов</p>
+</article></section><section id="music"><i class="digital-plus" aria-hidden="true"></i><i class="digital-plus" aria-hidden="true"></i><h2>MUSIC</h2><article class="mf-window mf-imba" aria-labelledby="imba">
+<header class="mf-bar"><span>♫ MUSIC AGENCY</span><span aria-hidden="true">− ▫ ×</span></header>
+<div class="mf-body">
+  <div class="mf-hero">
+    <div class="mf-imba-name"><h3 id="imba">IMBA</h3><span>Музыкальное агентство</span></div>
+    <div class="mf-meter"><svg class="mf-eq" viewBox="0 0 94 46" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="42" width="11" height="4"/><rect x="0" y="35" width="11" height="4"/><rect x="0" y="28" width="11" height="4"/><rect x="20" y="42" width="11" height="4"/><rect x="20" y="35" width="11" height="4"/><rect x="20" y="28" width="11" height="4"/><rect x="20" y="21" width="11" height="4"/><rect x="20" y="14" width="11" height="4"/><rect x="40" y="42" width="11" height="4"/><rect x="40" y="35" width="11" height="4"/><rect x="40" y="28" width="11" height="4"/><rect x="60" y="42" width="11" height="4"/><rect x="60" y="35" width="11" height="4"/><rect x="60" y="28" width="11" height="4"/><rect x="60" y="21" width="11" height="4"/><rect x="60" y="14" width="11" height="4"/><rect x="60" y="7" width="11" height="4"/><rect x="60" y="0" width="11" height="4"/><rect x="80" y="42" width="11" height="4"/><rect x="80" y="35" width="11" height="4"/><rect x="80" y="28" width="11" height="4"/><rect x="80" y="21" width="11" height="4"/></svg><i class="digital-plus mf-spark" aria-hidden="true"></i><i class="digital-plus mf-spark" aria-hidden="true"></i><i class="digital-plus mf-spark" aria-hidden="true"></i></div>
   </div>
-  <div class="retro-imba-art" aria-hidden="true"><svg class="retro-headphones" viewBox="0 0 160 148" aria-hidden="true" shape-rendering="crispEdges">
-<path fill="#f795b1" stroke="#690522" stroke-width="4" d="M22 93V56h6V38h10V25h13V16h17V9h31v7h17v9h13v13h9v19h5v37h-15V57h-6V42h-10V31h-15v-6H70v6H55v11H45v15h-6v36Z"/>
-<path fill="#a50838" d="M28 52h10V36h12V24h19v-8h29v8h18v10h10v13h7V36h-8V25h-13V16H99V9H68v7H51v9H38v13H28Z"/>
-<path fill="#cc2459" stroke="#690522" stroke-width="4" d="M17 79h18v7h9v37h-9v10H17v-6H9V88h8ZM112 81h23v8h10v36h-8v10h-23v-7h-8V91h6Z"/>
-<path fill="#ffb5c9" stroke="#690522" stroke-width="3" d="M22 88h13v9h5v22h-7v7H20v-8h-4V97h6Zm99 2h13v8h6v22h-7v8h-14v-7h-6V99h8Z"/>
-<path fill="#fff0eb" d="M119 100h11v15h-11zM22 98h7v16h-7zM67 28h23v4H67z"/>
-</svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 0h2v8h2v2h9v3h-9v2h-2v9h-2v-9H9v-2H0v-3h9V8h2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 0h2v8h2v2h9v3h-9v2h-2v9h-2v-9H9v-2H0v-3h9V8h2z"/></svg></div>
-</div>
-<h4 class="retro-divider"><span>Кейсы / Артисты</span></h4>
-<div class="tiles vertical retro-cases"><div class="tile"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-basta.mp4" data-clip-title="Баста, Elena Jaya" aria-label="Смотреть: Баста, Elena Jaya"><img src="imba-basta-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSGX27ffu/" target="_blank" rel="noopener noreferrer" aria-label="Баста и Elena Jaya в TikTok">LINK <span aria-hidden="true">↗</span></a></div><h4 class="artist-title imba-artist-title">Баста, Elena Jaya</h4></div><div class="tile"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-1.mp4" data-clip-title="Асия" aria-label="Смотреть: Асия"><img src="imba-1-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://www.instagram.com/share/EHsA61X38" target="_blank" rel="noopener noreferrer" aria-label="Асия в Instagram">LINK <span aria-hidden="true">↗</span></a></div><h4 class="artist-title imba-artist-title">Асия</h4></div><div class="tile"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-2.mp4" data-clip-title="Степан" aria-label="Смотреть: Степан"><img src="imba-2-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSGXYFRCA/" target="_blank" rel="noopener noreferrer" aria-label="Степан в TikTok">LINK <span aria-hidden="true">↗</span></a></div><h4 class="artist-title imba-artist-title">Степан</h4></div><div class="tile"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-3.mp4" data-clip-title="TaRi" aria-label="Смотреть: TaRi"><img src="imba-3-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSGXY4Lp2/" target="_blank" rel="noopener noreferrer" aria-label="TaRi в TikTok">LINK <span aria-hidden="true">↗</span></a></div><h4 class="artist-title imba-artist-title">TaRi</h4></div></div></article><article id="nemiga" class="digital-case nemiga-content" aria-labelledby="nemiga-title"><i class="digital-plus" aria-hidden="true"></i>
+  <div class="mf-role">Контент-продюсер</div>
+  <p>Разработка контент-стратегий, генерация креативных идей, продюсирование и реализация видеоконтента для артистов</p>
+  <div class="mf-divider"><h4>Кейсы / Артисты</h4><i class="mf-slashes" aria-hidden="true"></i><span aria-hidden="true"></span></div>
+  <div class="mf-cases"><div class="mf-case"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-basta.mp4" data-clip-title="Баста, Elena Jaya" aria-label="Смотреть: Баста, Elena Jaya"><img src="imba-basta-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="mf-caption"><h5>Баста, Elena Jaya</h5><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSGX27ffu/" target="_blank" rel="noopener noreferrer" aria-label="Баста и Elena Jaya в TikTok">LINK <span aria-hidden="true">↗</span></a></div></div>
+<div class="mf-case"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-1.mp4" data-clip-title="Асия" aria-label="Смотреть: Асия"><img src="imba-1-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="mf-caption"><h5>Асия</h5><a class="video-source local-clip-social" href="https://www.instagram.com/share/EHsA61X38" target="_blank" rel="noopener noreferrer" aria-label="Асия в Instagram">LINK <span aria-hidden="true">↗</span></a></div></div>
+<div class="mf-case"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-2.mp4" data-clip-title="Степан" aria-label="Смотреть: Степан"><img src="imba-2-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="mf-caption"><h5>Степан</h5><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSGXYFRCA/" target="_blank" rel="noopener noreferrer" aria-label="Степан в TikTok">LINK <span aria-hidden="true">↗</span></a></div></div>
+<div class="mf-case"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-clip-src="imba-3.mp4" data-clip-title="TaRi" aria-label="Смотреть: TaRi"><img src="imba-3-original-cover.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="mf-caption"><h5>TaRi</h5><a class="video-source local-clip-social" href="https://vt.tiktok.com/ZSGXY4Lp2/" target="_blank" rel="noopener noreferrer" aria-label="TaRi в TikTok">LINK <span aria-hidden="true">↗</span></a></div></div></div>
+  <div class="mf-tail" aria-hidden="true"><svg class="mf-pixels" viewBox="0 0 42 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 0h6v6H6zM18 0h6v6h-6zM30 0h6v6h-6zM0 6h6v6H0zM12 6h6v6h-6zM24 6h6v6h-6zM36 6h6v6h-6z"/></svg><span></span><i class="mf-slashes" aria-hidden="true"></i></div>
+</div></article><article id="nemiga" class="digital-case nemiga-content" aria-labelledby="nemiga-title"><i class="digital-plus" aria-hidden="true"></i>
   <header class="pa-bar"><span>PROJECT / <b>03</b></span><b aria-hidden="true">−</b></header>
   <div class="pa-content">
     <div class="nf-intro">
@@ -1442,71 +1503,25 @@ body nav a, #projects .hero-layout .links a, .case-number, .ticker,
     </div>
     <div class="nf-footer" aria-hidden="true"><span class="nf-plus">+</span><span class="pa-slices"></span></div>
   </div>
-</article><article id="music-festivals" class="digital-case retro-project retro-festival"><i class="digital-plus" aria-hidden="true"></i>
-<header class="fest-titlebar">
-  <span aria-hidden="true">♫</span><h3>Музыкальные фестивали</h3>
-  <span class="fest-controls" aria-hidden="true"><b>−</b><b>×</b></span>
-</header>
-<div class="fest-lineup">
-  <h4 class="fest-name plus"><span>PLUS ONE</span>
-    <svg class="fest-orbit" viewBox="0 0 250 155" aria-hidden="true" fill="none">
-      <path d="M95 38C161 0 235-10 237 25M9 123C-6 153 38 172 106 139" stroke="#a80c36" stroke-width="4"/>
-      <path d="M37 139C80 141 169 111 231 38" stroke="#ffede5" stroke-width="4"/>
-      <path d="m237 9 4 14 12 3-12 4-4 14-4-14-12-4 12-3z" fill="#ffede5" stroke="#a80c36" stroke-width="1"/>
-    </svg>
-  </h4>
-  <span class="fest-star" aria-hidden="true">✦</span>
-  <h4 class="fest-name"><span>СЕЛЕКТА</span>
-    <svg class="fest-burst" viewBox="0 0 80 80" aria-hidden="true"><path fill="#85062b" d="m45 0-5 34 31-15-24 23 33 8-35 2 12 27-22-22-12 21 4-26-27 4 24-13L8 18l24 17z"/></svg>
-  </h4>
-</div>
-<ul class="fest-skills"><li><span>Идеи</span></li><li><span>Съёмки</span></li><li><span>Монтаж</span></li></ul>
-<h4 class="fest-divider"><span>Видеокейсы</span></h4>
-<div class="tiles vertical retro-cases">
-    <div class="tile">
-      <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-reel-src="https://www.instagram.com/reel/DVEYP6mCPTw/embed/" data-clip-title="DJ Podlesnov &amp; DJ S.A.Y" aria-label="Смотреть DJ Podlesnov &amp; DJ S.A.Y"><img src="ig-DVEYP6mCPTw.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
-      <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://www.instagram.com/reel/DVEYP6mCPTw/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: DJ Podlesnov &amp; DJ S.A.Y"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>LINK</span><span aria-hidden="true">↗</span></a></div>
-      <h4 class="artist-title festival-artist-title">DJ Podlesnov &amp; DJ S.A.Y</h4>
-    </div>
-    <div class="tile">
-      <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-reel-src="https://www.instagram.com/reel/DUlSKdOERFb/embed/" data-clip-title="DJ Mos (диджей-школа UPPERCUTS)" aria-label="Смотреть DJ Mos (диджей-школа UPPERCUTS)"><img src="ig-DUlSKdOERFb.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
-      <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://www.instagram.com/reel/DUlSKdOERFb/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: DJ Mos (диджей-школа UPPERCUTS)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>LINK</span><span aria-hidden="true">↗</span></a></div>
-      <h4 class="artist-title festival-artist-title">DJ Mos (диджей-школа UPPERCUTS)</h4>
-    </div>
-    <div class="tile">
-      <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-reel-src="https://www.instagram.com/reel/DUVqIVUiPYA/embed/" data-clip-title="Vita Samurai" aria-label="Смотреть Vita Samurai"><img src="ig-DUVqIVUiPYA.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
-      <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://www.instagram.com/reel/DUVqIVUiPYA/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: Vita Samurai"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>LINK</span><span aria-hidden="true">↗</span></a></div>
-      <h4 class="artist-title festival-artist-title">Vita Samurai</h4>
-    </div>
-    <div class="tile">
-      <div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-reel-src="https://www.instagram.com/reel/DWMZ67cjN6x/embed/" data-clip-title="DJ Viktor Strogonov" aria-label="Смотреть DJ Viktor Strogonov"><img src="ig-DWMZ67cjN6x.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div>
-      <div class="local-clip-social-row"><a class="video-source local-clip-social" href="https://www.instagram.com/reel/DWMZ67cjN6x/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: DJ Viktor Strogonov"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>LINK</span><span aria-hidden="true">↗</span></a></div>
-      <h4 class="artist-title festival-artist-title">DJ Viktor Strogonov</h4>
-    </div>
+</article><article id="music-festivals" class="mf-window mf-fest" aria-labelledby="mf-festival-title">
+<header class="mf-bar"><span>Музыкальные фестивали</span><span aria-hidden="true">− ▫ ×</span></header>
+<div class="mf-body">
+  <div class="mf-hero">
+    <h3 id="mf-festival-title">Музыкальные фестивали</h3>
+    <div class="mf-meter"><svg class="mf-eq" viewBox="0 0 94 46" aria-hidden="true" shape-rendering="crispEdges"><rect x="0" y="42" width="11" height="4"/><rect x="0" y="35" width="11" height="4"/><rect x="0" y="28" width="11" height="4"/><rect x="20" y="42" width="11" height="4"/><rect x="20" y="35" width="11" height="4"/><rect x="20" y="28" width="11" height="4"/><rect x="20" y="21" width="11" height="4"/><rect x="20" y="14" width="11" height="4"/><rect x="40" y="42" width="11" height="4"/><rect x="40" y="35" width="11" height="4"/><rect x="40" y="28" width="11" height="4"/><rect x="60" y="42" width="11" height="4"/><rect x="60" y="35" width="11" height="4"/><rect x="60" y="28" width="11" height="4"/><rect x="60" y="21" width="11" height="4"/><rect x="60" y="14" width="11" height="4"/><rect x="60" y="7" width="11" height="4"/><rect x="60" y="0" width="11" height="4"/><rect x="80" y="42" width="11" height="4"/><rect x="80" y="35" width="11" height="4"/><rect x="80" y="28" width="11" height="4"/><rect x="80" y="21" width="11" height="4"/></svg><i class="digital-plus mf-spark" aria-hidden="true"></i><i class="digital-plus mf-spark" aria-hidden="true"></i><i class="digital-plus mf-spark" aria-hidden="true"></i></div>
   </div>
-<div class="fest-footer" aria-hidden="true">
-  <svg class="fest-globe" viewBox="0 0 92 58" fill="none" stroke="currentColor" stroke-width="1.7">
-    <g transform="rotate(-8 46 29)"><ellipse cx="46" cy="29" rx="43" ry="25"/><ellipse cx="46" cy="29" rx="26" ry="25"/><ellipse cx="46" cy="29" rx="11" ry="25"/><path d="M3 29h86M13 13q33 15 66 0M13 45q33-15 66 0"/></g>
-  </svg>
-  <svg class="fest-wave" viewBox="0 0 120 44" fill="none" stroke="currentColor" stroke-width="2">
-    <path d="M2 20v4m5-7v10m5-14v18m5-25v32m5-30v28m5-24v20m5-31v42m5-29v16m5-23v30m5-27v24m5-29v34m5-21v8m5-22v36m5-27v18m5-21v24m5-29v34m5-25v16m5-21v26m5-13v5m5-12v14m5-10v6m5-4v2"/>
-  </svg>
-  <span class="fest-rule"></span><span class="fest-star">✦</span>
-  <svg class="fest-badge" viewBox="0 0 165 136">
-    <path d="M133 2h30l-48 59-23-8z" fill="#a90c35" stroke="#65051f" stroke-width="2"/>
-    <path d="m145 2-43 55" stroke="#eb5080" stroke-width="3"/>
-    <rect x="14" y="46" width="115" height="85" rx="10" fill="#c83765" stroke="#65051f" stroke-width="3"/>
-    <rect x="19" y="49" width="105" height="77" rx="7" fill="#ffacc4" stroke="#ffdde6" stroke-width="3"/>
-    <rect x="58" y="48" width="28" height="7" rx="3.5" fill="#65051f"/>
-    <g fill="#ffede5" stroke="#65051f" stroke-width="2"><rect x="91" y="26" width="23" height="17" rx="6" transform="rotate(32 102 34)"/><path d="M79 52c-4 4-11-2-8-7l19-16c4-3 10 2 7 6z"/><circle cx="92" cy="34" r="2"/></g>
-    <text x="71" y="82" text-anchor="middle" fill="#850727" font-family="Arial, sans-serif" font-size="16" font-style="italic" font-weight="900">BACKSTAGE</text>
-    <path fill="#fff0e8" d="M27 92h89v26H27z"/>
-    <path stroke="#65051f" stroke-width="1.1" d="M31 96v18m3-18v18m2-18v18m6-18v18m2-18v18m3-18v18m6-18v18m3-18v18m3-18v18m2-18v18m6-18v18m2-18v18m5-18v18m3-18v18m2-18v18m6-18v18m6-18v18m2-18v18m3-18v18m6-18v18m2-18v18m2-18v18m5-18v18"/>
-    <path stroke="#65051f" stroke-width="2.4" d="M39 96v18m11-18v18m14-18v18m8-18v18m10-18v18m6-18v18m12-18v18m9-18v18"/>
-  </svg>
-</div>
-<span class="fest-corner top" aria-hidden="true"></span><span class="fest-corner bottom" aria-hidden="true"></span>
-</article><article id="personal-tiktok" class="digital-case personal-account" aria-labelledby="pa-heading"><i class="digital-plus" aria-hidden="true"></i>
+  <div class="mf-lineup">
+    <div class="mf-fest-name mf-dark"><h4>PLUS ONE</h4><svg class="mf-pixels" viewBox="0 0 42 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 0h6v6H6zM18 0h6v6h-6zM30 0h6v6h-6zM0 6h6v6H0zM12 6h6v6h-6zM24 6h6v6h-6zM36 6h6v6h-6z"/></svg><i class="digital-plus" aria-hidden="true"></i></div>
+    <div class="mf-fest-name"><h4>СЕЛЕКТА</h4><svg class="mf-pixels" viewBox="0 0 42 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 0h6v6H6zM18 0h6v6h-6zM30 0h6v6h-6zM0 6h6v6H0zM12 6h6v6h-6zM24 6h6v6h-6zM36 6h6v6h-6z"/></svg><i class="digital-plus" aria-hidden="true"></i></div>
+  </div>
+  <div class="mf-skills"><svg class="mf-pixels" viewBox="0 0 42 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 0h6v6H6zM18 0h6v6h-6zM30 0h6v6h-6zM0 6h6v6H0zM12 6h6v6h-6zM24 6h6v6h-6zM36 6h6v6h-6z"/></svg><ul><li>Идеи</li><li>Съёмки</li><li>Монтаж</li></ul><svg class="mf-pixels" viewBox="0 0 42 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 0h6v6H6zM18 0h6v6h-6zM30 0h6v6h-6zM0 6h6v6H0zM12 6h6v6h-6zM24 6h6v6h-6zM36 6h6v6h-6z"/></svg></div>
+  <div class="mf-divider"><h4>Видеокейсы</h4><i class="mf-slashes" aria-hidden="true"></i><span aria-hidden="true"></span></div>
+  <div class="mf-cases"><div class="mf-case"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-reel-src="https://www.instagram.com/reel/DVEYP6mCPTw/embed/" data-clip-title="DJ Podlesnov &amp; DJ S.A.Y" aria-label="Смотреть DJ Podlesnov &amp; DJ S.A.Y"><img src="ig-DVEYP6mCPTw.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="mf-caption"><h5>DJ Podlesnov &amp; DJ S.A.Y</h5><a class="video-source local-clip-social" href="https://www.instagram.com/reel/DVEYP6mCPTw/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: DJ Podlesnov &amp; DJ S.A.Y"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>LINK</span><span aria-hidden="true">↗</span></a></div></div>
+<div class="mf-case"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-reel-src="https://www.instagram.com/reel/DUlSKdOERFb/embed/" data-clip-title="DJ Mos (диджей-школа UPPERCUTS)" aria-label="Смотреть DJ Mos (диджей-школа UPPERCUTS)"><img src="ig-DUlSKdOERFb.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="mf-caption"><h5>DJ Mos (диджей-школа UPPERCUTS)</h5><a class="video-source local-clip-social" href="https://www.instagram.com/reel/DUlSKdOERFb/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: DJ Mos (диджей-школа UPPERCUTS)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>LINK</span><span aria-hidden="true">↗</span></a></div></div>
+<div class="mf-case"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-reel-src="https://www.instagram.com/reel/DUVqIVUiPYA/embed/" data-clip-title="Vita Samurai" aria-label="Смотреть Vita Samurai"><img src="ig-DUVqIVUiPYA.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="mf-caption"><h5>Vita Samurai</h5><a class="video-source local-clip-social" href="https://www.instagram.com/reel/DUVqIVUiPYA/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: Vita Samurai"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>LINK</span><span aria-hidden="true">↗</span></a></div></div>
+<div class="mf-case"><div class="screen video-screen reel-screen"><button type="button" class="video-cover local-clip-cover" data-reel-src="https://www.instagram.com/reel/DWMZ67cjN6x/embed/" data-clip-title="DJ Viktor Strogonov" aria-label="Смотреть DJ Viktor Strogonov"><img src="ig-DWMZ67cjN6x.jpg" alt="" loading="lazy"><b aria-hidden="true">▶</b></button></div><div class="mf-caption"><h5>DJ Viktor Strogonov</h5><a class="video-source local-clip-social" href="https://www.instagram.com/reel/DWMZ67cjN6x/" target="_blank" rel="noopener noreferrer" aria-label="Оригинал в Instagram: DJ Viktor Strogonov"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>LINK</span><span aria-hidden="true">↗</span></a></div></div></div>
+  <div class="mf-tail" aria-hidden="true"><svg class="mf-pixels" viewBox="0 0 42 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M6 0h6v6H6zM18 0h6v6h-6zM30 0h6v6h-6zM0 6h6v6H0zM12 6h6v6h-6zM24 6h6v6h-6zM36 6h6v6h-6z"/></svg><span></span><i class="mf-slashes" aria-hidden="true"></i></div>
+</div></article><article id="personal-tiktok" class="digital-case personal-account" aria-labelledby="pa-heading"><i class="digital-plus" aria-hidden="true"></i>
   <header class="pa-bar"><span>PROJECT / <b>04</b></span><b aria-hidden="true">−</b></header>
   <div class="pa-content">
     <div class="pa-intro">
